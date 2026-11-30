@@ -12,9 +12,9 @@ window.A2_SETTINGS = {
    "passMark": ""
   },
   "2": {
-   "lesson": false,
-   "slides": false,
-   "homework": false,
+   "lesson": true,
+   "slides": true,
+   "homework": true,
    "due": "",
    "note": "",
    "passMark": ""
