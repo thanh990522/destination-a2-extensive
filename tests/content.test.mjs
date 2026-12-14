@@ -33,7 +33,7 @@ function checkItem(it, where) {
 test('the programme keeps the 42 Units, 14 Reviews and lists the built Units', () => {
   assert.equal(C.units.length, 42); assert.equal(C.reviews.length, 14);
   C.units.forEach((u, i) => { assert.equal(u[0], i + 1); assert.equal(u.length, 10); });
-  assert.deepEqual([...C.built], [1, 2, 3, 4, 5, 6, 7, 8, 9, 101, 102, 103]);
+  assert.deepEqual([...C.built], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 101, 102, 103, 104]);
   assert.match(C.units[0][2], /Present simple/); assert.match(C.units[1][2], /Present continuous/); assert.match(C.units[2][2], /Family and friends/);
 });
 
@@ -183,4 +183,79 @@ test('Review 3 book score counts current answers, doubles C and excludes extra p
   answers['exC-3'] = 'wrong';
   delete answers['exF-1'];
   assert.deepEqual(score(), { earned: 47, total: 50, answered: 43, count: 44 });
+});
+
+test('Units 10–14 follow the printed exercises, with separate listening for class and homework', () => {
+  const expected = [
+    [10, 43, 'ABC', 'DEF'],
+    [11, 46, 'ABC', 'DEF'],
+    [12, 49, 'ABC', 'DEF', 'GHI'],
+    [13, 55, 'ABC', 'DEF'],
+    [14, 58, 'ABCD', 'EFG']
+  ];
+  const recordings = new Set();
+  for (const [n, start, ...pages] of expected) {
+    const u = ctx.window.A2_UNITS[n], h = ctx.window.A2_HOMEWORK[n];
+    const exercises = Array.from(u.cards.filter(c => c.book), c => [c.book, c.page]);
+    assert.deepEqual(exercises, pages.flatMap((letters, i) => [...letters].map(l => [l, start + i])));
+    assert.equal(u.cards.filter(c => c.type === 'listen').length, 2);
+    assert.equal(u.cards.filter(c => c.type === 'read' && c.stage === 'read').length, 2);
+    assert.ok(u.cards.find(c => c.type === 'gap' && c.roles.length === 2));
+    assert.ok(u.cards.find(c => c.type === 'speak' && c.record && c.timer && c.rubric));
+    assert.deepEqual(Array.from(h.parts, p => p.items?.length || p.type), [10, 10, 8, 9, 'writing', 'speaking']);
+    assert.equal(h.parts[2].audio.length, 2);
+    for (const audio of [...Object.values(u.audio), ...Object.values(h.audio)]) {
+      assert.ok(!recordings.has(audio.src), audio.src);
+      recordings.add(audio.src);
+    }
+    for (const c of [...u.cards, ...h.parts]) {
+      if (c.type === 'pairs') {
+        assert.deepEqual([...c.right].sort(), Array.from(c.items, i => i.a).sort());
+        assert.equal(new Set(c.right).size, c.items.length);
+      }
+      for (const it of c.items || []) {
+        if (c.type === 'read' || c.id === 'reading') assert.ok(it.ev || it.a === 'Not given');
+        assert.ok((it.q?.match(/___/g) || []).length <= 1, 'use cloze for multiple gaps');
+      }
+    }
+  }
+  assert.equal(recordings.size, 20);
+});
+
+test('Review 4 follows pp. 52–53 with a separate 50-mark book total', () => {
+  const ui = { window: {}, location: { search: '?u=104' }, URLSearchParams, document: { addEventListener() {} } };
+  vm.createContext(ui);
+  for (const name of ['core', 'cards']) vm.runInContext(read('assets/js/' + name + '.js'), ui);
+  const { A2 } = ui.window;
+  const U = ctx.window.A2_UNITS[104], H = ctx.window.A2_HOMEWORK[104];
+  assert.deepEqual(Array.from(U.cards.filter(c => c.book), c => [c.book, c.page, c.numStart, c.items.length]), [
+    ['A', 52, 1, 8], ['B', 52, 9, 12], ['C', 52, 21, 7],
+    ['D', 53, 28, 8], ['E', 53, 36, 7], ['F', 53, 43, 8]
+  ]);
+  for (const s of ['grammar', 'vocab']) {
+    const extra = U.cards.filter(c => c.stage === s && !c.book);
+    assert.deepEqual(Array.from(extra, c => c.items.length), [10, 10, 10]);
+  }
+  assert.deepEqual(Array.from(H.parts, p => p.id), ['grammar', 'vocab']);
+  const prompts = [...U.cards, ...H.parts].flatMap(c => (c.items || []).filter(i => i.q).map(i => norm(i.q)));
+  assert.equal(new Set(prompts).size, prompts.length);
+  const answers = Object.fromEntries(Object.entries(A2.itemsIndex(U)).map(([id, it]) => [id, keys(it)[0]]));
+  assert.equal(A2.bookScore(U, answers).earned, 50);
+  answers['xg1-1'] = 'wrong';
+  answers['exE-1'] = 'wrong';
+  delete answers['exF-8'];
+  assert.deepEqual({ ...A2.bookScore(U, answers) }, { earned: 48, total: 50, answered: 49, count: 50 });
+  const F = A2.renderCard(U.cards.find(c => c.id === 'exF'), U, 'lesson');
+  assert.match(F, /aria-label="Gap 43"/);
+  assert.match(F, /aria-label="Gap 50"/);
+  const u14 = ctx.window.A2_UNITS[14];
+  const gaps = A2.renderCard(u14.cards.find(c => c.id === 'exC'), u14, 'slide');
+  assert.match(gaps, /<sup>5e<\/sup>/);
+  assert.match(gaps, /aria-label="Gap 6d"/);
+  const badge = {}, label = { textContent: '36' }, classList = { toggle() {} };
+  const left = { dataset: { ml: 'exE-1' }, querySelector: sel => sel === '.num' ? label : {}, classList };
+  const right = { dataset: { mr: 'reply' }, querySelector: () => badge, classList };
+  const box = { querySelectorAll: sel => sel === '[data-ml]' ? [left] : [right] };
+  A2.paintPairs({ querySelectorAll: () => [box] }, { ans: { 'exE-1': 'reply' } });
+  assert.equal(badge.textContent, '36');
 });

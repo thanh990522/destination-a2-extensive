@@ -14,9 +14,15 @@ window.COURSE = {
   7,
   8,
   9,
+  10,
+  11,
+  12,
+  13,
+  14,
   101,
   102,
-  103
+  103,
+  104
  ],
  "principles": [
   [
@@ -44,7 +50,7 @@ window.COURSE = {
    "Writing rehearses or follows the speaking task. Use a model, a short plan, a checklist and a revision step."
   ]
  ],
- "note": "Units 1–9 and Reviews 1–3 are complete (Units with lessons, slides and homework; Reviews with the book review, extra challenge exercises and a 100-question homework). Units 10–42 keep the programme plan; their listening topics are briefs until a real recording is selected and checked.",
+ "note": "Units 1–14 and Reviews 1–4 are complete. Each Unit includes a lesson, slides and six homework parts. Each Review includes book exercises, extra practice and 100 homework questions. Units 15–42 are planned.",
  "units": [
   [
    1,
@@ -161,7 +167,7 @@ window.COURSE = {
    "Things I have done",
    "Experiences and past participles",
    "A personal experiences list",
-   "Life experiences",
+   "ELLLO Sound Grammar B1-07 (Travel and food experiences) (verified)",
    "Find shared experiences",
    "A short experience profile",
    42
@@ -173,7 +179,7 @@ window.COURSE = {
    "Recent changes",
    "The Unit’s time markers and experience language",
    "A progress update",
-   "Recent achievements or changes",
+   "ELLLO Sound Grammar B1-20 (A meeting and a report) (verified)",
    "Exchange news and ask follow-ups",
    "A progress update",
    45
@@ -185,7 +191,7 @@ window.COURSE = {
    "A better place to learn",
    "The Unit’s school words and lexical categories",
    "A school information page",
-   "School life and learning routines",
+   "ELLLO Sound Grammar A1-10 (A helpful teacher), Views #354 (Cat remembers high school) (verified)",
    "Plan an ideal school day",
    "A school-day proposal",
    48
@@ -197,7 +203,7 @@ window.COURSE = {
    "Plans and predictions",
    "Plans, intentions and prediction cues",
    "Messages about weekend plans",
-   "Intentions and decisions",
+   "ELLLO Sound Grammar A2-04 (A company picnic), A2-05 (A camping trip) (verified)",
    "Agree on a weekend plan",
    "A plan with simple predictions",
    54
@@ -209,7 +215,7 @@ window.COURSE = {
    "Whose is it?",
    "Personal belongings and reference words",
    "A lost-property notice",
-   "People and their belongings",
+   "ELLLO Sound Grammar A1-17 (A jacket), A1-10 (Keys and a wallet) (verified)",
    "Solve a lost-property problem",
    "A lost-property message",
    57
@@ -555,7 +561,7 @@ window.COURSE = {
   "Book Review 1 (pp. 16–17) + extra vocabulary and grammar challenges · homework: 50 vocabulary + 50 grammar questions.",
   "Book Review 2 (pp. 28–29) + extra grammar and vocabulary challenges · homework: 50 grammar + 50 vocabulary questions.",
   "Book Review 3 (pp. 40–41) · 44 questions, 50 marks · extra vocabulary and grammar challenges · 100 homework questions.",
-  "Discuss school experiences and a recent achievement.",
+  "Book Review 4 (pp. 52–53) · 50 marks · extra grammar and vocabulary challenges · 100 homework questions.",
   "Discuss a suitable job and make a plan.",
   "Arrange a shopping trip with a timetable and rules.",
   "Explain a tradition and how something is made.",

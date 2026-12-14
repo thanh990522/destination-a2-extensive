@@ -108,10 +108,10 @@
 
   R.cloze = (c) => {
     let i = 0;
-    const html = md(c.text).replace(/\[(\d+)[a-z]?\]/g, (m, label) => {
+    const html = md(c.text).replace(/\[(\d+[a-z]?)\]/g, (m, label) => {
       const it = c.items[i]; const id = `${c.id}-${++i}`; it.t = 'gap';
       const w = Math.max(6, Math.min(16, Math.max(...A2.answers(it).map(a => String(a).length)) + 2));
-      return `<span class="item cz" data-item="${id}"><sup>${label}</sup><input class="gap" data-q="${id}" style="width:${w}ch" autocomplete="off" spellcheck="false" aria-label="Gap ${i}">${it.hint ? `<em class="czh">(${esc(it.hint)})</em>` : ''}<button class="eye mini" type="button" data-eye="${id}" aria-label="Show answer ${i}" aria-expanded="false">${A2.eye}</button><span class="ans inline" id="ans-${id}" hidden><b>${md(A2.shown(it))}</b></span></span>`;
+      return `<span class="item cz" data-item="${id}"><sup>${label}</sup><input class="gap" data-q="${id}" style="width:${w}ch" autocomplete="off" spellcheck="false" aria-label="Gap ${label}">${it.hint ? `<em class="czh">(${esc(it.hint)})</em>` : ''}<button class="eye mini" type="button" data-eye="${id}" aria-label="Show answer ${label}" aria-expanded="false">${A2.eye}</button><span class="ans inline" id="ans-${id}" hidden><b>${md(A2.shown(it))}</b></span></span>`;
     });
     return `${lead(c)}${bank(c)}<div class="set" data-set="${c.id}"><div class="cloze ${c.style || 'letter'}">${c.textTitle ? `<p class="cz-title">${md(c.textTitle)}</p>` : ''}<p>${c.style === 'dialogue' ? html.replace(/(<br>)+/g, '</p><p>') : html.replace(/<br><br>/g, '</p><p>')}</p></div>${A2.checkBar(c.id, c.items.length)}</div>${transfer(c)}${note(c)}`;
   };
@@ -244,7 +244,12 @@
   A2.paintPairs = (root, store) => {
     root.querySelectorAll('[data-pairs]').forEach(box => {
       const used = {};
-      box.querySelectorAll('[data-ml]').forEach((li, i) => { const v = store.ans[li.dataset.ml]; const ch = li.querySelector('[data-chosen]'); ch.textContent = v ? '→ ' + v : ''; li.classList.toggle('done', !!v); if (v) used[v] = i + 1; });
+      box.querySelectorAll('[data-ml]').forEach(li => {
+        const v = store.ans[li.dataset.ml];
+        li.querySelector('[data-chosen]').textContent = v ? '→ ' + v : '';
+        li.classList.toggle('done', !!v);
+        if (v) used[v] = li.querySelector('.num').textContent;
+      });
       box.querySelectorAll('[data-mr]').forEach(b => { const n = used[b.dataset.mr]; b.classList.toggle('used', !!n); b.querySelector('.pr-n').textContent = n || ''; });
     });
   };

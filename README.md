@@ -22,10 +22,18 @@ Giảng viên: **Mr. Hà Chí Thanh**
 | 8 · Trying something new | Grammar | Imperative · to-infinitive / -ing · see / hear + object + V / V-ing · **bài tập sách A–F (tr. 34–35) trích nguyên văn** | 32 (= 32 slide) | 130+ | ELLLO A2-17, Views 1504 |
 | 9 · A club for everyone | Vocabulary | Sport · **bài tập sách A–I (tr. 37–39) trích nguyên văn** | 42 (= 42 slide) | 135+ | ELLLO A2-034, Views 927 |
 | **Review 3** · Units 7–9 | Review | **Bài A–F (tr. 40–41, câu 1–44)** · từ vựng thể thao, quá khứ tiếp diễn, câu mệnh lệnh và dạng động từ · 3 bài Extra mỗi phần | 14 (= 14 slide) | 109 + 100 homework | – |
+| [10 · Things I have done](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=10) | Grammar | Present perfect 1 · A–F · tr. 43–44 | 30 | 112 | ELLLO B1-07 |
+| [11 · Recent changes](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=11) | Grammar | Present perfect 2 · A–F · tr. 46–47 | 30 | 95 | ELLLO B1-20 |
+| [12 · A better place to learn](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=12) | Vocabulary | Schools · A–I · tr. 49–51 | 43 | 129 | ELLLO A1-10, Views 354 |
+| **[Review 4](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=104)** · Units 10–12 | Review | A–F · tr. 52–53 · 50 điểm sách, 3 bài Extra mỗi phần | 14 | 110 + 100 homework | – |
+| [13 · Plans and predictions](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=13) | Grammar | will and be going to · A–F · tr. 55–56 | 30 | 109 | ELLLO A2-04, A2-05 |
+| [14 · Whose is it?](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=14) | Grammar | Pronouns and possessive determiners · A–G · tr. 58–59 | 31 | 140 | ELLLO A1-17, A1-10 |
 
 [Review 3](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=103) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=103) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=103). Mục **Finish** tính điểm từ câu trả lời hiện tại của học viên. Mỗi câu đúng ở bài C được 2 điểm, các câu khác được 1 điểm. Tổng điểm sách là 50, tách riêng 65 câu Extra.
 
-Mỗi Unit có: **bài học** (`lesson.html?u=1`), **slide trình chiếu 16:9** (`slides.html?u=1`) dùng cùng dữ liệu, và **homework 6 phần** (`homework.html?u=1`). Units 10–42 có sẵn khung chương trình (xem `PROGRAMME.md`).
+[Review 4](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=104) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=104) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=104). Phần Grammar (A–B) đứng trước Vocabulary (C–F). Mỗi câu sách đúng được 1 điểm. Điểm sách tính riêng với 60 câu luyện thêm.
+
+Mỗi Unit có: **bài học** (`lesson.html?u=1`), **slide trình chiếu 16:9** (`slides.html?u=1`) dùng cùng dữ liệu, và **homework 6 phần** (`homework.html?u=1`). Units 15–42 có sẵn khung chương trình (xem `PROGRAMME.md`).
 
 ## Cách phân bổ trong mỗi Unit
 
