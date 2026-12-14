@@ -90,6 +90,14 @@ window.A2_SETTINGS = {
    "due": "",
    "note": "",
    "passMark": ""
+  },
+  "103": {
+   "lesson": false,
+   "slides": false,
+   "homework": false,
+   "due": "",
+   "note": "",
+   "passMark": ""
   }
  }
 };

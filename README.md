@@ -21,8 +21,11 @@ Giảng viên: **Mr. Hà Chí Thanh**
 | 7 · An unexpected interruption | Grammar | Past continuous · when / while / as · **bài tập sách A–F (tr. 31–32) trích nguyên văn** | 32 (= 32 slide) | 129 | ELLLO Sound Grammar B2-11 |
 | 8 · Trying something new | Grammar | Imperative · to-infinitive / -ing · see / hear + object + V / V-ing · **bài tập sách A–F (tr. 34–35) trích nguyên văn** | 32 (= 32 slide) | 130+ | ELLLO A2-17, Views 1504 |
 | 9 · A club for everyone | Vocabulary | Sport · **bài tập sách A–I (tr. 37–39) trích nguyên văn** | 42 (= 42 slide) | 135+ | ELLLO A2-034, Views 927 |
+| **Review 3** · Units 7–9 | Review | **Bài A–F (tr. 40–41, câu 1–44)** · từ vựng thể thao, quá khứ tiếp diễn, câu mệnh lệnh và dạng động từ · 3 bài Extra mỗi phần | 14 (= 14 slide) | 109 + 100 homework | – |
 
-Mỗi Unit có: **bài học** (`lesson.html?u=1`), **slide trình chiếu 16:9** (`slides.html?u=1`) dùng cùng dữ liệu, và **homework 6 phần** (`homework.html?u=1`). Units 4–42 có sẵn khung chương trình (xem `PROGRAMME.md`).
+[Review 3](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=103) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=103) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=103). Mục **Finish** tính điểm từ câu trả lời hiện tại của học viên. Mỗi câu đúng ở bài C được 2 điểm, các câu khác được 1 điểm. Tổng điểm sách là 50, tách riêng 65 câu Extra.
+
+Mỗi Unit có: **bài học** (`lesson.html?u=1`), **slide trình chiếu 16:9** (`slides.html?u=1`) dùng cùng dữ liệu, và **homework 6 phần** (`homework.html?u=1`). Units 10–42 có sẵn khung chương trình (xem `PROGRAMME.md`).
 
 ## Cách phân bổ trong mỗi Unit
 

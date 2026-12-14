@@ -53,7 +53,7 @@
         : `<div class="slide sk-${sk} type-${c.type}">${A2.cardHead(c, U, s.part)}<div class="slide-body"><div class="fit">${A2.renderCard(c, U, 'slide', s.part)}</div></div>${foot()}</div>`;
     }
     deck.innerHTML = html;
-    q.restore(); A2.restoreCommon(deck, store);
+    q.restore(); A2.restoreCommon(deck, store, U);
     document.getElementById('pos').textContent = `${cur + 1} / ${slides.length}`;
     document.getElementById('bar').style.width = ((cur + 1) / slides.length) * 100 + '%';
     history.replaceState(null, '', `?u=${n}#s=${cur + 1}`);

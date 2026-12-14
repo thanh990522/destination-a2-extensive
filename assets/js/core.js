@@ -141,7 +141,7 @@
   };
   A2.shown = item => item.show || A2.answers(item)[0] || '';
   A2.optionsOf = item => item.o || [];
-  const gradable = item => !['open', 'say'].includes(item.t);
+  A2.points = item => ['open', 'say'].includes(item.t) ? 0 : (item.points ?? 1);
 
   /* ---------- spread correct answers evenly over A/B/C (book exercises keep the book’s order) ---------- */
   const PAT = { 2: [0, 1, 1, 0, 1, 0, 0, 1], 3: [1, 0, 2, 2, 1, 0, 0, 2, 1], 4: [2, 0, 3, 1, 1, 3, 0, 2] };
@@ -272,9 +272,12 @@
     const scope = root.querySelector(`[data-set="${CSS.escape(setId)}"]`) || root;
     let ok = 0, total = 0;
     scope.querySelectorAll('.item[data-item]').forEach(li => {
-      const id = li.dataset.item, item = itemsById[id]; if (!item || !gradable(item)) return;
-      total++; const good = A2.isCorrect(item, store.ans[id]);
-      li.classList.toggle('ok', good); li.classList.toggle('bad', !good); if (good) ok++;
+      const id = li.dataset.item, item = itemsById[id];
+      const points = item && A2.points(item);
+      if (!points) return;
+      const good = A2.isCorrect(item, store.ans[id]);
+      total += points;
+      li.classList.toggle('ok', good); li.classList.toggle('bad', !good); if (good) ok += points;
     });
     const sc = root.querySelector(`[data-score="${CSS.escape(setId)}"]`);
     if (sc && total) sc.textContent = `${ok} / ${total}`;

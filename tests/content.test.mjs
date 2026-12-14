@@ -33,7 +33,7 @@ function checkItem(it, where) {
 test('the programme keeps the 42 Units, 14 Reviews and lists the built Units', () => {
   assert.equal(C.units.length, 42); assert.equal(C.reviews.length, 14);
   C.units.forEach((u, i) => { assert.equal(u[0], i + 1); assert.equal(u.length, 10); });
-  assert.deepEqual([...C.built], [1, 2, 3, 4, 5, 6, 7, 8, 9, 101, 102]);
+  assert.deepEqual([...C.built], [1, 2, 3, 4, 5, 6, 7, 8, 9, 101, 102, 103]);
   assert.match(C.units[0][2], /Present simple/); assert.match(C.units[1][2], /Present continuous/); assert.match(C.units[2][2], /Family and friends/);
 });
 
@@ -121,7 +121,9 @@ for (const n of C.built.filter(n => n > 100)) {
       assert.ok(cs.slice(firstExtra).length >= 2, st + ': extra challenge exercises');
     });
     const bookItems = U.cards.filter(c => c.book).reduce((s, c) => s + c.items.length, 0);
-    assert.equal(bookItems, 50, 'the book review has 50 questions');
+    assert.equal(bookItems, n === 103 ? 44 : 50, 'keep the printed question count');
+    const bookMarks = U.cards.filter(c => c.book).flatMap(c => c.items).reduce((sum, item) => sum + (item.points ?? 1), 0);
+    assert.equal(bookMarks, 50, 'each review is marked out of 50');
     let numbered = 1;
     U.cards.filter(c => c.book).forEach(c => { assert.equal(c.numStart, numbered, c.id + ' keeps the book numbering'); numbered += c.items.length; });
     U.cards.forEach(c => (c.items || []).forEach((it, i) => { if (c.type === 'cloze') assert.ok(keys(it).length); else checkItem(it, `${c.id}-${i + 1}`); }));
@@ -139,4 +141,46 @@ test('settings and icons are consistent', () => {
   assert.ok(S.passMark >= 50 && S.passMark <= 100);
   for (const [k, v] of Object.entries(S.units)) { assert.ok((+k >= 1 && +k <= 42) || (+k >= 101 && +k <= 114)); ['lesson', 'slides', 'homework'].forEach(f => assert.equal(typeof v[f], 'boolean')); }
   for (const f of Object.values(ctx.window.A2_ICONS)) assert.ok(existsSync(new URL('../assets/icons/' + f, import.meta.url)), f);
+});
+
+test('Review 3 follows pp. 40–41 and preserves the numbers of the eight gaps in F', () => {
+  const U = ctx.window.A2_UNITS[103];
+  assert.equal(U.cards.length, 14);
+  assert.equal(new Set(U.cards.map(c => c.id)).size, 14);
+  const book = [...U.cards.filter(c => c.book)];
+  assert.deepEqual(book.map(c => [c.book, c.page, c.numStart, c.items.length]), [
+    ['A', 40, 1, 6], ['B', 40, 7, 6], ['C', 40, 13, 6],
+    ['D', 41, 19, 10], ['E', 41, 29, 8], ['F', 41, 37, 8]
+  ]);
+  for (const c of book) assert.ok(c.items.every(i => (i.points ?? 1) === (c.book === 'C' ? 2 : 1)));
+  assert.deepEqual(Array.from(book[5].text.matchAll(/\[(\d+)\]/g), m => +m[1]), [37, 38, 39, 40, 41, 42, 43, 44]);
+  const extras = U.cards.filter(c => c.items && !c.book);
+  assert.equal(extras.filter(c => c.stage === 'vocab').length, 3);
+  assert.equal(extras.filter(c => c.stage === 'grammar').length, 3);
+  const H = ctx.window.A2_HOMEWORK[103];
+  assert.deepEqual([...H.parts.map(p => p.id)], ['vocab', 'grammar']);
+  const prompts = [...U.cards, ...H.parts].flatMap(c => (c.items || []).filter(i => i.q).map(i => norm(i.q)));
+  assert.equal(new Set(prompts).size, prompts.length, 'no repeated prompts');
+  const file = read('assets/data/homework/hw103.js');
+  const raw = file.slice(file.indexOf('= ', file.indexOf('window.')) + 2, file.lastIndexOf(';'));
+  assert.deepEqual(JSON.parse(raw), JSON.parse(JSON.stringify(H)), 'editable homework JSON');
+});
+
+test('Review 3 book score counts current answers, doubles C and excludes extra practice', () => {
+  const ui = { window: {}, location: { search: '?u=103' }, URLSearchParams, document: { addEventListener() {} } };
+  vm.createContext(ui);
+  for (const name of ['core', 'cards']) vm.runInContext(read(`assets/js/${name}.js`), ui);
+  const { A2 } = ui.window;
+  const U = ctx.window.A2_UNITS[103], answers = {};
+  const score = () => ({ ...A2.bookScore(U, answers) });
+  assert.deepEqual(score(), { earned: 0, total: 50, answered: 0, count: 44 });
+  for (const [id, it] of Object.entries(A2.itemsIndex(U))) answers[id] = keys(it)[0];
+  assert.deepEqual(score(), { earned: 50, total: 50, answered: 44, count: 44 });
+  answers['exC-2'] = "didn't win";
+  answers['exF-8'] = 'to play';
+  answers['xv2-1'] = 'wrong';
+  assert.equal(score().earned, 50);
+  answers['exC-3'] = 'wrong';
+  delete answers['exF-1'];
+  assert.deepEqual(score(), { earned: 47, total: 50, answered: 43, count: 44 });
 });

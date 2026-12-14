@@ -45,7 +45,7 @@
     main.innerHTML = `<section class="stage-head sk-${st.skill}"><div class="stage-art">${ic(st.icon, 'xl')}</div><div><p class="kicker">STAGE ${idx + 1} OF ${U.stages.length} · ${esc(((A2.SKILL[st.skill] || [''])[0]).toUpperCase())}</p><h1>${md(st.name)}</h1><p class="lead">${md(st.caption || '')}</p></div></section>
       ${cards.map(c => `<section class="card sk-${A2.stageOf(U, c.stage).skill} type-${c.type}" id="${c.id}">${c.type === 'cover' ? '' : A2.cardHead(c, U)}<div class="card-body">${A2.renderCard(c, U, 'lesson')}</div></section>`).join('')}
       <nav class="stage-nav">${idx > 0 ? `<button class="btn ghost" data-stage="${U.stages[idx - 1].id}">← ${md(U.stages[idx - 1].name)}</button>` : '<span></span>'}${idx < U.stages.length - 1 ? `<button class="btn" data-stage="${U.stages[idx + 1].id}">Next: ${md(U.stages[idx + 1].name)} →</button>` : `<a class="btn y" href="homework.html?u=${n}">Go to homework →</a>`}</nav>`;
-    q.restore(); A2.restoreCommon(main, store);
+    q.restore(); A2.restoreCommon(main, store, U);
     document.querySelectorAll('.stages [data-stage]').forEach(b => b.classList.toggle('on', b.dataset.stage === st.id));
     if (focus) { window.scrollTo({ top: 0 }); main.focus({ preventScroll: true }); }
     history.replaceState(null, '', `?u=${n}#${st.id}`);

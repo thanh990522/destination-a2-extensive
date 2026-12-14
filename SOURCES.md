@@ -1,14 +1,15 @@
 # Source register
 
-Checked on 14 November 2026.
+Initial check on 14 November 2026. Review 3 checked on 14 December 2026.
 
 ## Supplied book
 
 **English Exam Preparation: Grammar and Vocabulary, Level A2** (Macmillan, eds. Maria Verbitskaya, Malcolm Mann, Steve Taylore-Knowles), supplied as `Des_A2_English_Print_Clear.pdf`. The PDF is not part of this repository.
 
-- Units 1–6 were inspected page by page: Unit 1 (pages 6–8), Unit 2 (pages 9–11), Unit 3 (pages 12–15), Unit 4 (pages 18–20), Unit 5 (pages 21–23), Unit 6 (pages 24–27), Review 1 (pages 16–17), Review 2 (pages 28–29), Unit 7 (pages 30–32), Unit 8 (pages 33–35), Unit 9 (pages 36–39).
+- Units 1–9 were inspected page by page: Unit 1 (pages 6–8), Unit 2 (pages 9–11), Unit 3 (pages 12–15), Unit 4 (pages 18–20), Unit 5 (pages 21–23), Unit 6 (pages 24–27), Review 1 (pages 16–17), Review 2 (pages 28–29), Unit 7 (pages 30–32), Unit 8 (pages 33–35), Unit 9 (pages 36–39), Review 3 (pages 40–41).
 - Grammar scope (forms, uses, helpful hints, watch-out notes, the stative-verb list) and the Unit 3 word lists by category follow the book.
 - **Units 1–6** follow the teacher’s instruction to use the book directly: the grammar theory and word lists (with Vietnamese explanations added) and the book exercises are **quoted exactly**, including instructions and word boxes: Unit 1 A–F (pages 7–8), Unit 2 A–F (pages 10–11), Unit 3 A–I (pages 13–15), Unit 4 A–F (pages 19–20), Unit 5 A–F (pages 22–23), Unit 6 A–I (pages 25–27), Review 1 A–F (pages 16–17, questions 1–50), Review 2 A–F (pages 28–29, questions 1–50), Unit 7 A–F (pages 31–32), Unit 8 A–F (pages 34–35), Unit 9 A–I (pages 37–39). Two adaptations for the screen: Unit 3 exercise F (crossword) is shown as its numbered Across/Down clues without the grid, and Unit 3 exercise D (matching) is shown as two tap-to-match columns in the book’s order. The instructions of Unit 3 H and I read “grammatically and in meaning” as printed. Stray scanning marks before some instructions (“EH”, “DD”, “iF |”, “a”, “(D)”) are left out. Unit 6 A keeps its three word boxes, each above its own three sentences; Unit 6 G shows each anagram under its gap. Review 2 D begins with a stray “y” before “fill in the gaps”; the “F” instruction’s two sentences are both kept. Unit 8 C (one coach’s talk) is split into its ten choices; Unit 9 E items 1 and 3 have two choices each, shown as combined options; Unit 9 I starts with a stray “And |”, left out. Unit 7 theory: the first two examples of “actions in progress at a particular time” are partly cut off in the scan; the visible parts are used. The answer keys were written for this course (the book pages have no key).
+- **Review 3** follows printed pages 40–41 (PDF pages 38–39). A–C keep the word prompts, word box and sentence pairs. A retains the two spellings of Tarasov’s first name as printed. D and E keep the order of the choices. F keeps the continuous text and gaps 37–44. The stray “[1” before the instruction is omitted. Questions 13–18 earn two marks each. The 38 other questions earn one each. The answer key and short explanations were written for this course.
 - All reading texts, skill tasks, writing models, the Review “Extra” challenge exercises and all homework are newly written.
 - The book is copyrighted by its publisher. The site is public on GitHub Pages: keep the copied book material for students who use the book, and consider closing lessons in the admin page when they are not in use.
 

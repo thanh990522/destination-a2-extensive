@@ -94,7 +94,7 @@
 
   R.practice = (c, U, mode, part) => {
     const items = range(c, part);
-    const graded = items.filter(i => !['say', 'open'].includes(i.t)).length;
+    const graded = items.reduce((sum, item) => sum + A2.points(item), 0);
     return `${lead(c)}${bank(c)}${example(c)}<div class="set" data-set="${setId(c, part)}">${A2.renderItems(items, c.id, { offset: part ? part.from : 0, numStart: c.numStart, cols: c.cols, matchOptions: c.matchOptions, abc: c.abc })}${graded ? A2.checkBar(setId(c, part), graded) : ''}</div>${transfer(c)}${note(c)}`;
   };
 
@@ -167,7 +167,8 @@
         ${mode === 'lesson' ? `<div class="row"><button type="button" class="btn sm ghost" data-dl="${c.id}">⬇ Download my text</button></div>` : ''}${note(c)}</div></div>`;
 
   R.wrap = (c, U) => `<div class="wrap-card"><div class="cando"><h3>${ic('🏆', 'sm')} I can…</h3>${(c.cando || []).map((x, i) => `<label><input type="checkbox" data-tick="${c.id}-${i}"> ${md(x)}</label>`).join('')}</div>
-      <div class="next">${c.book ? `<div class="task">${ic('📘', 'sm')}<p><b>Book practice</b><br>${md(c.book)}</p></div>` : ''}
+      <div class="next">${c.bookScore ? `<div class="task">${ic('📘', 'sm')}<p><b>Book score · A–F</b><br><span data-book-score></span></p></div>` : ''}
+      ${c.book ? `<div class="task">${ic('📘', 'sm')}<p><b>Book practice</b><br>${md(c.book)}</p></div>` : ''}
       <a class="btn y big" href="${A2.base}homework.html?u=${U.n}">${ic('🏠', 'xs')} Open ${A2.name(U.n)} homework</a>
       ${c.extra ? `<p class="note">${md(c.extra)}</p>` : ''}</div></div>`;
 
@@ -247,7 +248,27 @@
       box.querySelectorAll('[data-mr]').forEach(b => { const n = used[b.dataset.mr]; b.classList.toggle('used', !!n); b.querySelector('.pr-n').textContent = n || ''; });
     });
   };
-  A2.restoreCommon = (root, store) => {
+  // Use current answers, including edits and resets, even if a card was never checked.
+  A2.bookScore = (U, answers) => {
+    let earned = 0, total = 0, answered = 0, count = 0;
+    for (const c of U.cards) {
+      if (!c.book || !c.items) continue;
+      c.items.forEach((item, i) => {
+        const value = answers[`${c.id}-${i + 1}`];
+        count++;
+        if (String(value ?? '').trim()) answered++;
+        total += A2.points(item);
+        if (A2.isCorrect(item, value)) earned += A2.points(item);
+      });
+    }
+    return { earned, total, answered, count };
+  };
+  A2.restoreCommon = (root, store, U) => {
+    const score = root.querySelector('[data-book-score]');
+    if (score && U) {
+      const { earned, total, answered, count } = A2.bookScore(U, store.ans);
+      score.textContent = `${earned} / ${total} marks · ${answered} of ${count} answered`;
+    }
     A2.paintPairs(root, store);
     root.querySelectorAll('[data-draft]').forEach(d => { const v = (store.drafts || {})[d.dataset.draft]; if (v) { d.value = v; const wc = root.querySelector(`[data-wc="${CSS.escape(d.dataset.draft)}"]`); if (wc) wc.textContent = A2.words(v) + ' words'; } });
     root.querySelectorAll('[data-tick]').forEach(t => { t.checked = !!(store.ticks || {})[t.dataset.tick]; });

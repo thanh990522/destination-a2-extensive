@@ -15,7 +15,8 @@ window.COURSE = {
   8,
   9,
   101,
-  102
+  102,
+  103
  ],
  "principles": [
   [
@@ -43,7 +44,7 @@ window.COURSE = {
    "Writing rehearses or follows the speaking task. Use a model, a short plan, a checklist and a revision step."
   ]
  ],
- "note": "Units 1–9 and Reviews 1–2 are complete (Units with lessons, slides and homework; Reviews with the book review, extra challenge exercises and a 100-question homework). Units 10–42 keep the programme plan; their listening topics are briefs until a real recording is selected and checked.",
+ "note": "Units 1–9 and Reviews 1–3 are complete (Units with lessons, slides and homework; Reviews with the book review, extra challenge exercises and a 100-question homework). Units 10–42 keep the programme plan; their listening topics are briefs until a real recording is selected and checked.",
  "units": [
   [
    1,
@@ -553,7 +554,7 @@ window.COURSE = {
  "reviews": [
   "Book Review 1 (pp. 16–17) + extra vocabulary and grammar challenges · homework: 50 vocabulary + 50 grammar questions.",
   "Book Review 2 (pp. 28–29) + extra grammar and vocabulary challenges · homework: 50 grammar + 50 vocabulary questions.",
-  "Explain an incident during a sports activity.",
+  "Book Review 3 (pp. 40–41) · 44 questions, 50 marks · extra vocabulary and grammar challenges · 100 homework questions.",
   "Discuss school experiences and a recent achievement.",
   "Discuss a suitable job and make a plan.",
   "Arrange a shopping trip with a timetable and rules.",

@@ -63,7 +63,7 @@
           ${conf.note ? `<p class="note">${ic('📌', 'xs')}<span><b>Teacher’s note:</b> ${esc(conf.note)}</span></p>` : ''}</div>
           <div class="hw-progress"><div class="ring" style="--p:${Math.round((done / total) * 100)}"><b>${done}/${total}</b><small>parts done</small></div></div></section>
         ${H.parts.map(partHtml).join('')}
-        <section class="hw-final ${store.done ? 'ok' : ''}">${store.done ? `${ic('🏆', 'xl')}<h2>Homework complete!</h2><p>Great work. Your teacher can see your results.</p>` : `${ic('🚩', 'lg')}<h2>${passedAuto}/${autoParts.length} checked parts passed</h2><p>Pass every checked part and send your writing to finish.</p>`}</section>
+        <section class="hw-final ${store.done ? 'ok' : ''}">${store.done ? `${ic('🏆', 'xl')}<h2>Homework complete!</h2><p>Great work. Your teacher can see your results.</p>` : `${ic('🚩', 'lg')}<h2>${passedAuto}/${autoParts.length} checked parts passed</h2><p>${A2.isReview(n) ? 'Pass both parts to finish this review.' : 'Pass every checked part and send your writing to finish.'}</p>`}</section>
       </main>`;
     const main = root.querySelector('.hw');
     q = A2.bindQuestions(main, store, itemsById, save);
