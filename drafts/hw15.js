@@ -1,13 +1,50 @@
-/* DRAFT · Homework for Unit 15. Done: reading, writing, speaking.
-   Missing: vocabulary and word formation (book word lists) and listening. */
+/* DRAFT · Homework for Unit 15. Done: listening, reading, writing, speaking.
+   Missing: vocabulary and word formation (book word lists). */
 window.A2_HOMEWORK[15] = {
  "unit": 15,
  "title": "A job that suits me",
  "unitTitle": "Vocabulary · Work",
  "heading": "Unit 15 ==homework==",
  "intro": "Complete all six parts. Check your answers in Parts 1–4, send your writing in Part 5 and record your voice in Part 6.",
- "audio": {},
+ "audio": {
+  "hw": {
+   "src": "https://elllo.org/Audio/1ME-A2BEG/A2-040-HAZAL-WHAT-IS-YOUR-JOB.mp3",
+   "page": "https://elllo.org/video/A2BEG/A2-040-HAZAL-WHAT-IS-YOUR-JOBmp4.htm",
+   "length": "0:59",
+   "title": "What is your job?",
+   "level": "A2",
+   "provider": "ELLLO One Minute English A2-040",
+   "speakers": "Hazal"
+  },
+  "hw2": {
+   "src": "https://elllo.org/Audio/SoundGrammar/A2-Audio4x/A2-08-1-Adjectives.mp3",
+   "page": "https://elllo.org/book/A2/A2-08-Adjectives.html",
+   "length": "0:38",
+   "title": "A long way to work",
+   "level": "A2",
+   "provider": "ELLLO Sound Grammar A2-08 · Conversation 1",
+   "speakers": "A man and a woman"
+  }
+ },
  "parts": [
+  {
+   "id": "listening",
+   "title": "Listening",
+   "icon": "🎧",
+   "instructions": "Listen twice to each clip. Answer 1–4 for the first clip and 5–8 for the second.",
+   "audio": ["hw", "hw2"],
+   "glossary": "activity (hoạt động), commute (đường đi làm), crowded (đông đúc), I don’t mind (mình không phiền)",
+   "items": [
+    { "q": "What is Hazal’s job?", "o": ["English teacher", "Personal trainer", "Film maker"], "a": "English teacher" },
+    { "q": "Which skills does she teach?", "o": ["Reading, writing and speaking", "Only speaking", "Drawing and singing"], "a": "Reading, writing and speaking" },
+    { "q": "Which class activity does she NOT talk about?", "o": ["Going on a trip", "Watching films", "Listening to music"], "a": "Going on a trip" },
+    { "q": "Why does she teach English?", "o": ["She likes helping people", "She wants a lot of money", "Her mother is a teacher"], "a": "She likes helping people" },
+    { "q": "What does the woman say about her new job?", "o": ["It’s interesting", "It’s boring", "It’s too hard"], "a": "It’s interesting" },
+    { "q": "How long does it take her to get to work?", "o": ["An hour", "Half an hour", "Two hours"], "a": "An hour" },
+    { "q": "Her journey to work is ___.", "o": ["long and expensive", "short and cheap", "short but expensive"], "a": "long and expensive" },
+    { "q": "Why doesn’t she take the bus?", "o": ["It’s slow and crowded", "It’s too expensive", "There isn’t a bus"], "a": "It’s slow and crowded" }
+   ]
+  },
   {
    "id": "reading",
    "title": "Reading (B1)",

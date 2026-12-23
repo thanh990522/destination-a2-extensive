@@ -1,6 +1,6 @@
 /* DRAFT · Unit 15 · A job that suits me · Work
-   Done: warm-up, two readings, speaking, writing (newly written content).
-   Missing: word sets and book exercises (pp. 60–63), listening 1–2, quick check and wrap. */
+   Done: warm-up, two listenings, two readings, speaking, writing (newly written content).
+   Missing: word sets and book exercises (pp. 60–63), quick check and wrap. */
 window.A2_UNITS[15] = {
  "n": 15,
  "type": "Vocabulary",
@@ -13,7 +13,26 @@ window.A2_UNITS[15] = {
   "Choose a suitable job and explain why.",
   "Write a simple job enquiry."
  ],
- "audio": {},
+ "audio": {
+  "a1": {
+   "src": "https://elllo.org/Audio/SoundGrammar/A2-Audio4x/A2-01-1-Present-Simple-Job.mp3",
+   "page": "https://elllo.org/book/A2/A2-01-Present-Simple.html",
+   "length": "0:33",
+   "title": "What do you do?",
+   "level": "A2",
+   "provider": "ELLLO Sound Grammar A2-01 · Conversation 1",
+   "speakers": "A man and a woman"
+  },
+  "a2": {
+   "src": "https://elllo.org/Audio/SoundGrammar/A2-Audio4x/A2-11-2-Adverbs-of-Degree-Job.mp3",
+   "page": "https://elllo.org/book/A2/A2-11-Adverbs-of-Degree.html",
+   "length": "0:39",
+   "title": "A new job",
+   "level": "A2",
+   "provider": "ELLLO Sound Grammar A2-11 · Conversation 2",
+   "speakers": "A man and a woman"
+  }
+ },
  "stages": [
   {
    "id": "start",
@@ -21,6 +40,20 @@ window.A2_UNITS[15] = {
    "icon": "👋",
    "name": "Welcome",
    "caption": "What job suits you?"
+  },
+  {
+   "id": "l1",
+   "skill": "listening",
+   "icon": "🎧",
+   "name": "Listening 1",
+   "caption": "What do you do?"
+  },
+  {
+   "id": "l2",
+   "skill": "listening",
+   "icon": "🎧",
+   "name": "Listening 2",
+   "caption": "A new job"
   },
   {
    "id": "read",
@@ -81,6 +114,97 @@ window.A2_UNITS[15] = {
     }
    ],
    "art": ["👩‍⚕️", "👨‍🍳", "🧰"]
+  },
+  {
+   "id": "l1-w",
+   "stage": "l1",
+   "type": "words",
+   "title": "Before you listen · ==What do you do?==",
+   "tag": "Listening 1 · key words",
+   "words": [
+    ["🏢", "company", "/ˈkʌmpəni/", "noun", "công ty", "She works for a big **company**."],
+    ["🎨", "design", "/dɪˈzaɪn/", "verb", "thiết kế", "I **design** posters."],
+    ["💻", "software", "/ˈsɒftweə/", "noun", "phần mềm", "This **software** is new."],
+    ["🖥️", "office", "/ˈɒfɪs/", "noun", "văn phòng", "Dad’s **office** is small."],
+    ["🌆", "downtown", "/ˌdaʊnˈtaʊn/", "adv", "ở trung tâm thành phố", "The shop is **downtown**."],
+    ["🚌", "get to work", "/ɡet tə wɜːk/", "phrase", "đi đến chỗ làm", "How do you **get to work**?"]
+   ]
+  },
+  {
+   "id": "l1-det",
+   "stage": "l1",
+   "type": "listen",
+   "title": "What do you do?",
+   "tag": "Listening 1 · while listening",
+   "audio": "a1",
+   "task": "Listen and complete the notes. Use one word for each gap.",
+   "items": [
+    { "q": "She works at a ___ company.", "a": ["tech", "technology"] },
+    { "q": "Her job: she designs ___.", "a": "software" },
+    { "q": "Does she like her job?", "o": ["Yes, she does", "No, she doesn’t", "She doesn’t say"], "a": "Yes, she does" },
+    { "q": "Where is her office?", "o": ["Downtown", "Near her house", "In her home"], "a": "Downtown" },
+    { "q": "She goes to work by ___.", "a": "bus" },
+    { "q": "The man says **Same here!** What does he mean?", "o": ["He doesn’t have a car either", "He works downtown too", "He designs software too"], "a": "He doesn’t have a car either", "why": "She has just said **I don’t have a car**." }
+   ]
+  },
+  {
+   "id": "l1-say",
+   "stage": "l1",
+   "type": "talk",
+   "title": "Your turn · What do you do?",
+   "tag": "Listening 1 · post-listening",
+   "lead": "Ask a partner. Give a full answer and ask one more question.",
+   "items": [
+    { "q": "Who works in your family?", "frame": "My ___ works at ___.", "model": "My mum works at a hospital." },
+    { "q": "How does that person get to work?", "frame": "He / She goes by ___.", "model": "She goes by motorbike." },
+    { "q": "Would you like to design software?", "frame": "Yes / No, because ___.", "model": "No, because I don’t like sitting all day." }
+   ]
+  },
+  {
+   "id": "l2-w",
+   "stage": "l2",
+   "type": "words",
+   "title": "Before you listen · ==A new job==",
+   "tag": "Listening 2 · key words",
+   "words": [
+    ["💰", "pay", "/peɪ/", "noun", "tiền lương", "The **pay** is good."],
+    ["😫", "stressful", "/ˈstresfəl/", "adj", "căng thẳng", "Exams can be **stressful**."],
+    ["🎁", "benefits", "/ˈbenɪfɪts/", "noun", "phúc lợi, chế độ đãi ngộ", "The job has good **benefits**."],
+    ["🏖️", "vacation", "/vəˈkeɪʃən/", "noun", "kỳ nghỉ", "Our **vacation** is in July."],
+    ["🧑‍🤝‍🧑", "coworker", "/ˈkəʊˌwɜːkə/", "noun", "đồng nghiệp", "My **coworkers** are friendly."],
+    ["😕", "regret", "/rɪˈɡret/", "noun", "sự hối tiếc", "I have no **regrets**."]
+   ]
+  },
+  {
+   "id": "l2-det",
+   "stage": "l2",
+   "type": "listen",
+   "title": "A new job",
+   "tag": "Listening 2 · while listening",
+   "audio": "a2",
+   "task": "Compare her new job and her old job. Choose the correct answer.",
+   "items": [
+    { "q": "The pay in the new job is ___.", "o": ["much better", "about the same", "a bit worse"], "a": "much better" },
+    { "q": "The new job is more stressful.", "a": "True", "o": ["True", "False"], "fixed": true },
+    { "q": "The benefits are ___.", "o": ["about the same", "much better", "much worse"], "a": "about the same" },
+    { "q": "Her vacation time is now ___.", "o": ["longer", "shorter", "the same"], "a": "longer" },
+    { "q": "Her new coworkers are unfriendly.", "a": "False", "o": ["True", "False"], "fixed": true, "why": "She says **Everyone is nice**." },
+    { "q": "What does she miss?", "o": ["Her friends", "Her old boss", "Her old holidays"], "a": "Her friends" },
+    { "q": "Does she regret changing jobs?", "o": ["No, she’s happier now", "Yes, very much", "She isn’t sure"], "a": "No, she’s happier now" }
+   ]
+  },
+  {
+   "id": "l2-say",
+   "stage": "l2",
+   "type": "talk",
+   "title": "Your turn · A new job",
+   "tag": "Listening 2 · post-listening",
+   "lead": "Ask a partner. Give a full answer and ask one more question.",
+   "items": [
+    { "q": "What makes a job stressful?", "frame": "A job is stressful when ___.", "model": "A job is stressful when you have too much work." },
+    { "q": "Which is more important: good pay or nice coworkers?", "frame": "I think ___ is more important because ___.", "model": "I think nice coworkers are more important because we see them every day." },
+    { "q": "Which would you rather have: a long holiday or high pay?", "frame": "I’d rather have ___ because ___.", "model": "I’d rather have a long holiday because I like travelling." }
+   ]
   },
   {
    "id": "r-w1",
