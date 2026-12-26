@@ -170,7 +170,7 @@
       <div class="next">${c.bookScore ? `<div class="task">${ic('📘', 'sm')}<p><b>Book score · ${bookRange(U)}</b><br><span data-book-score></span></p></div>` : ''}
       ${c.book ? `<div class="task">${ic('📘', 'sm')}<p><b>Book practice</b><br>${md(c.book)}</p></div>` : ''}
       <a class="btn y big" href="${A2.base}homework.html?u=${U.n}">${ic('🏠', 'xs')} Open ${A2.name(U.n)} homework</a>
-      ${c.extra ? `<p class="note">${md(c.extra)}</p>` : ''}</div></div>`;
+      ${c.extra ? `<p class="note"><span>${md(c.extra)}</span></p>` : ''}</div></div>`;
 
   A2.renderCard = (c, U, mode, part) => (R[c.type] ? R[c.type](c, U, mode, part) : `<p>Unknown card type: ${esc(c.type)}</p>`);
   A2.renderDivider = R.divider;

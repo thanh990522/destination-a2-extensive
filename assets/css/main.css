@@ -212,7 +212,7 @@ u{text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underli
 .draft{width:100%;border:2px solid var(--line);border-radius:14px;padding:12px;font-size:16px;line-height:1.6;resize:vertical;background:#FFFEFA}
 .draft:focus{outline:none;border-color:var(--k)}
 .checklist,.cando{display:grid;gap:6px;background:#F8FAFF;border-radius:14px;padding:12px 14px;margin-top:12px}
-.checklist label,.cando label{display:flex;gap:8px;align-items:flex-start;font-weight:600;cursor:pointer}.checklist input,.cando input{width:18px;height:18px;margin-top:3px;accent-color:var(--k)}
+.checklist label,.cando label{display:flex;gap:8px;align-items:flex-start;font-weight:600;cursor:pointer}.checklist input,.cando input{flex:none;width:18px;height:18px;margin-top:3px;accent-color:var(--k)}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .wrap-card{display:grid;grid-template-columns:1.2fr 1fr;gap:16px}.wrap-card .next{display:grid;gap:12px;align-content:start}
 .divider{display:flex;gap:30px;align-items:center}
