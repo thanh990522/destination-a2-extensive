@@ -33,7 +33,7 @@ function checkItem(it, where) {
 test('the programme keeps the 42 Units, 14 Reviews and lists the built Units', () => {
   assert.equal(C.units.length, 42); assert.equal(C.reviews.length, 14);
   C.units.forEach((u, i) => { assert.equal(u[0], i + 1); assert.equal(u.length, 10); });
-  assert.deepEqual([...C.built], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 101, 102, 103, 104]);
+  assert.deepEqual([...C.built], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 101, 102, 103, 104, 105, 106]);
   assert.match(C.units[0][2], /Present simple/); assert.match(C.units[1][2], /Present continuous/); assert.match(C.units[2][2], /Family and friends/);
 });
 
@@ -121,7 +121,7 @@ for (const n of C.built.filter(n => n > 100)) {
       assert.ok(cs.slice(firstExtra).length >= 2, st + ': extra challenge exercises');
     });
     const bookItems = U.cards.filter(c => c.book).reduce((s, c) => s + c.items.length, 0);
-    assert.equal(bookItems, n === 103 ? 44 : 50, 'keep the printed question count');
+    assert.equal(bookItems, { 103: 44, 105: 42, 106: 42 }[n] ?? 50, 'keep the printed question count');
     const bookMarks = U.cards.filter(c => c.book).flatMap(c => c.items).reduce((sum, item) => sum + (item.points ?? 1), 0);
     assert.equal(bookMarks, 50, 'each review is marked out of 50');
     let numbered = 1;
@@ -185,13 +185,17 @@ test('Review 3 book score counts current answers, doubles C and excludes extra p
   assert.deepEqual(score(), { earned: 47, total: 50, answered: 43, count: 44 });
 });
 
-test('Units 10–14 follow the printed exercises, with separate listening for class and homework', () => {
+test('Units 10–18 follow the printed exercises, with separate listening for class and homework', () => {
   const expected = [
     [10, 43, 'ABC', 'DEF'],
     [11, 46, 'ABC', 'DEF'],
     [12, 49, 'ABC', 'DEF', 'GHI'],
     [13, 55, 'ABC', 'DEF'],
-    [14, 58, 'ABCD', 'EFG']
+    [14, 58, 'ABCD', 'EFG'],
+    [15, 61, 'ABC', 'DEF', 'GHI'],
+    [16, 67, 'ABC', 'DEF'],
+    [17, 70, 'ABCD', 'EFG'],
+    [18, 73, 'ABC', 'DEFG', 'HIJK']
   ];
   const recordings = new Set();
   for (const [n, start, ...pages] of expected) {
@@ -219,7 +223,7 @@ test('Units 10–14 follow the printed exercises, with separate listening for cl
       }
     }
   }
-  assert.equal(recordings.size, 20);
+  assert.equal(recordings.size, 36);
 });
 
 test('Review 4 follows pp. 52–53 with a separate 50-mark book total', () => {
@@ -252,6 +256,9 @@ test('Review 4 follows pp. 52–53 with a separate 50-mark book total', () => {
   const gaps = A2.renderCard(u14.cards.find(c => c.id === 'exC'), u14, 'slide');
   assert.match(gaps, /<sup>5e<\/sup>/);
   assert.match(gaps, /aria-label="Gap 6d"/);
+  const u15 = ctx.window.A2_UNITS[15], hear = u15.cards.find(c => c.id === 'l2-det');
+  assert.match(A2.renderCard(hear, u15, 'slide'), /class="items cols/, 'two listening columns on the slide');
+  assert.doesNotMatch(A2.renderCard(hear, u15, 'lesson'), /class="items cols/, 'one listening column in the lesson');
   const badge = {}, label = { textContent: '36' }, classList = { toggle() {} };
   const left = { dataset: { ml: 'exE-1' }, querySelector: sel => sel === '.num' ? label : {}, classList };
   const right = { dataset: { mr: 'reply' }, querySelector: () => badge, classList };
@@ -259,3 +266,36 @@ test('Review 4 follows pp. 52–53 with a separate 50-mark book total', () => {
   A2.paintPairs({ querySelectorAll: () => [box] }, { ans: { 'exE-1': 'reply' } });
   assert.equal(badge.textContent, '36');
 });
+
+for (const [n, pages, rows, double] of [
+  [105, 'pp. 64–65', [['A', 64, 1, 6], ['B', 64, 7, 9], ['C', 64, 16, 10], ['D', 65, 26, 9], ['E', 65, 35, 8]], 'E'],
+  [106, 'pp. 76–77', [['A', 76, 1, 6], ['B', 76, 7, 8], ['C', 76, 15, 6], ['D', 77, 21, 8], ['E', 77, 29, 8], ['F', 77, 37, 6]], 'D']
+]) {
+  test(`Review ${n - 100} follows ${pages}: 42 questions, 50 marks, exercise ${double} counts double`, () => {
+    const ui = { window: {}, location: { search: '?u=' + n }, URLSearchParams, document: { addEventListener() {} } };
+    vm.createContext(ui);
+    for (const name of ['core', 'cards']) vm.runInContext(read('assets/js/' + name + '.js'), ui);
+    const { A2 } = ui.window;
+    const U = ctx.window.A2_UNITS[n], H = ctx.window.A2_HOMEWORK[n];
+    const book = U.cards.filter(c => c.book);
+    assert.deepEqual(Array.from(book, c => [c.book, c.page, c.numStart, c.items.length]), rows);
+    for (const c of book) assert.ok(c.items.every(i => (i.points ?? 1) === (c.book === double ? 2 : 1)), c.id + ' marks');
+    for (const s of ['vocab', 'grammar']) {
+      const extra = U.cards.filter(c => c.stage === s && !c.book);
+      assert.deepEqual(Array.from(extra, c => c.items.length), [10, 10, 10]);
+    }
+    assert.deepEqual(Array.from(H.parts, p => p.id), ['vocab', 'grammar']);
+    const prompts = [...U.cards, ...H.parts].flatMap(c => (c.items || []).filter(i => i.q).map(i => norm(i.q)));
+    assert.equal(new Set(prompts).size, prompts.length, 'no repeated prompts');
+    const answers = Object.fromEntries(Object.entries(A2.itemsIndex(U)).map(([id, it]) => [id, keys(it)[0]]));
+    assert.deepEqual({ ...A2.bookScore(U, answers) }, { earned: 50, total: 50, answered: 42, count: 42 });
+    answers['xg1-1'] = 'wrong';
+    answers[`ex${double}-1`] = 'wrong';
+    delete answers['exA-1'];
+    assert.deepEqual({ ...A2.bookScore(U, answers) }, { earned: 47, total: 50, answered: 41, count: 42 });
+    assert.ok(A2.renderCard(U.cards.find(c => c.type === 'wrap'), U, 'lesson').includes(`Book score · A–${rows.at(-1)[0]}`), 'Finish names the exercises of this Review');
+    const file = read(`assets/data/homework/hw${n}.js`);
+    const raw = file.slice(file.indexOf('= ', file.indexOf('window.')) + 2, file.lastIndexOf(';'));
+    assert.deepEqual(JSON.parse(raw), JSON.parse(JSON.stringify(H)), 'editable homework JSON');
+  });
+}

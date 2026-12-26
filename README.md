@@ -28,12 +28,22 @@ Giảng viên: **Mr. Hà Chí Thanh**
 | **[Review 4](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=104)** · Units 10–12 | Review | A–F · tr. 52–53 · 50 điểm sách, 3 bài Extra mỗi phần | 14 | 110 + 100 homework | – |
 | [13 · Plans and predictions](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=13) | Grammar | will and be going to · A–F · tr. 55–56 | 30 | 109 | ELLLO A2-04, A2-05 |
 | [14 · Whose is it?](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=14) | Grammar | Pronouns and possessive determiners · A–G · tr. 58–59 | 31 | 140 | ELLLO A1-17, A1-10 |
+| [15 · A job that suits me](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=15) | Vocabulary | Work · A–I · tr. 61–63 | 43 | 127 | ELLLO A2-01, A2-11 |
+| **[Review 5](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=105)** · Units 13–15 | Review | A–E · tr. 64–65 · 42 câu, 50 điểm sách, 3 bài Extra mỗi phần | 13 | 102 + 100 homework | – |
+| [16 · A plan that works](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=16) | Grammar | Present simple and present continuous for the future · A–F · tr. 67–68 | 30 | 119 | ELLLO A2-14, A1-15 |
+| [17 · Everyday rules and advice](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=17) | Grammar | Modal verbs · A–G · tr. 70–71 | 31 | 108 | ELLLO B1-05, B1-08 |
+| [18 · A useful purchase](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=18) | Vocabulary | Shopping · A–K · tr. 73–75 | 44 | 135 | ELLLO A1-11, A2-20 |
+| **[Review 6](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=106)** · Units 16–18 | Review | A–F · tr. 76–77 · 42 câu, 50 điểm sách, 3 bài Extra mỗi phần | 14 | 102 + 100 homework | – |
 
 [Review 3](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=103) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=103) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=103). Mục **Finish** tính điểm từ câu trả lời hiện tại của học viên. Mỗi câu đúng ở bài C được 2 điểm, các câu khác được 1 điểm. Tổng điểm sách là 50, tách riêng 65 câu Extra.
 
 [Review 4](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=104) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=104) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=104). Phần Grammar (A–B) đứng trước Vocabulary (C–F). Mỗi câu sách đúng được 1 điểm. Điểm sách tính riêng với 60 câu luyện thêm.
 
-Mỗi Unit có: **bài học** (`lesson.html?u=1`), **slide trình chiếu 16:9** (`slides.html?u=1`) dùng cùng dữ liệu, và **homework 6 phần** (`homework.html?u=1`). Units 15–42 có sẵn khung chương trình (xem `PROGRAMME.md`).
+[Review 5](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=105) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=105) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=105). Phần Vocabulary (A, B, E) đứng trước Grammar (C–D). Bài E giữ số câu 35–42 của sách. Mỗi câu đúng ở bài E được 2 điểm, các câu khác được 1 điểm. Tổng điểm sách là 50, tính riêng với 60 câu luyện thêm.
+
+[Review 6](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=106) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=106) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=106). Phần Vocabulary (A, B, E, F) đứng trước Grammar (C–D). Số câu giữ đúng như sách. Mỗi câu đúng ở bài D (câu 21–28) được 2 điểm, các câu khác được 1 điểm. Tổng điểm sách là 50, tính riêng với 60 câu luyện thêm.
+
+Mỗi Unit có: **bài học** (`lesson.html?u=1`), **slide trình chiếu 16:9** (`slides.html?u=1`) dùng cùng dữ liệu, và **homework 6 phần** (`homework.html?u=1`). Units 19–42 có sẵn khung chương trình (xem `PROGRAMME.md`).
 
 ## Cách phân bổ trong mỗi Unit
 

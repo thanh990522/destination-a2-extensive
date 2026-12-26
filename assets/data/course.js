@@ -19,10 +19,16 @@ window.COURSE = {
   12,
   13,
   14,
+  15,
+  16,
+  17,
+  18,
   101,
   102,
   103,
-  104
+  104,
+  105,
+  106
  ],
  "principles": [
   [
@@ -50,7 +56,7 @@ window.COURSE = {
    "Writing rehearses or follows the speaking task. Use a model, a short plan, a checklist and a revision step."
   ]
  ],
- "note": "Units 1–14 and Reviews 1–4 are complete. Each Unit includes a lesson, slides and six homework parts. Each Review includes book exercises, extra practice and 100 homework questions. Units 15–42 are planned.",
+ "note": "Units 1–18 and Reviews 1–6 are complete. Each Unit includes a lesson, slides and six homework parts. Each Review includes book exercises, extra practice and 100 homework questions. Units 19–42 are planned.",
  "units": [
   [
    1,
@@ -227,7 +233,7 @@ window.COURSE = {
    "A job that suits me",
    "The Unit’s work words, phrases and word families",
    "Short job advertisements",
-   "Work routines and job preferences",
+   "ELLLO Sound Grammar A2-01 (What do you do?), A2-11 (A new job) (verified)",
    "Choose a suitable job and explain why",
    "A simple job enquiry",
    60
@@ -239,7 +245,7 @@ window.COURSE = {
    "A plan that works",
    "Timetables and arrangements",
    "An event schedule and messages",
-   "Arrangements and timetables",
+   "ELLLO Sound Grammar A2-14 (Dinner plans), A1-15 (Bus times) (verified)",
    "Arrange a meeting around a timetable",
    "A meeting confirmation",
    66
@@ -251,7 +257,7 @@ window.COURSE = {
    "Everyday rules and advice",
    "The modals and meanings taught in the Unit",
    "A rules and advice page",
-   "Everyday problems and suggestions",
+   "ELLLO Sound Grammar B1-05 (Feeling sick), B1-08 (A summer camp job) (verified)",
    "Give advice and discuss rules",
    "A short advice message",
    69
@@ -263,7 +269,7 @@ window.COURSE = {
    "A useful purchase",
    "The Unit’s shopping words and lexical categories",
    "Product information and receipts",
-   "A shop conversation",
+   "ELLLO Sound Grammar A1-11 (Buying things for the kitchen), A2-20 (Ordering at a café) (verified)",
    "Ask for information and make a purchase",
    "A product enquiry",
    72
@@ -562,8 +568,8 @@ window.COURSE = {
   "Book Review 2 (pp. 28–29) + extra grammar and vocabulary challenges · homework: 50 grammar + 50 vocabulary questions.",
   "Book Review 3 (pp. 40–41) · 44 questions, 50 marks · extra vocabulary and grammar challenges · 100 homework questions.",
   "Book Review 4 (pp. 52–53) · 50 marks · extra grammar and vocabulary challenges · 100 homework questions.",
-  "Discuss a suitable job and make a plan.",
-  "Arrange a shopping trip with a timetable and rules.",
+  "Book Review 5 (pp. 64–65) · 42 questions, 50 marks · extra vocabulary and grammar challenges · 100 homework questions.",
+  "Book Review 6 (pp. 76–77) · 42 questions, 50 marks · extra vocabulary and grammar challenges · 100 homework questions.",
   "Explain a tradition and how something is made.",
   "Plan clothes and supplies for an event.",
   "Compare places and give a recommendation.",

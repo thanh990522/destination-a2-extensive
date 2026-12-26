@@ -139,7 +139,7 @@ u{text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underli
 .ipa{color:var(--muted);font-size:14px}.word-vi{margin:2px 0;font-weight:800;color:#B45309}.word-ex{margin:3px 0 0;font-size:14.5px;color:var(--ink);font-style:italic}
 
 /* grammar */
-.grammar{display:grid;gap:14px}
+.grammar{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
 .tbl{overflow:auto;border-radius:14px;border:2px solid var(--line)}
 .gform h4{margin:0 0 8px;font-size:17px;color:var(--k)}
 .gform table{border-collapse:collapse;width:100%;font-size:15.5px}
@@ -234,6 +234,7 @@ u{text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underli
   .card-body{padding:8px 12px 16px}.card-head{padding:14px 12px 2px}.card-head h2{font-size:21px}
   .stage-head{padding:18px}.stage-head::after{display:none}.stage-head h1{font-size:26px}.stage-art .ic{width:56px;height:56px}
   .words{grid-template-columns:1fr}.item{padding:10px}.eye{width:34px;height:34px}
+  .gform table{font-size:14px}.gform th,.gform td{padding:8px 7px}
   .float{font-size:14px;padding:7px 10px}
 }
 @media print{.topbar,.stages,.stage-nav,.checkbar,.eye{display:none!important}.lesson{display:block}.card{break-inside:avoid;box-shadow:none}}
@@ -338,7 +339,7 @@ u{text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underli
 .pr{display:flex;align-items:center;gap:8px;text-align:left;border:2px solid var(--sky2);background:#fff;border-radius:14px;padding:10px 12px;font-weight:700;color:var(--navy);cursor:pointer}
 .pr:hover{border-color:var(--blue)}.pr i{font-style:normal;font-weight:900;color:var(--k)}.pr.used{background:var(--sky);border-color:var(--blue)}
 .pr-n{margin-left:auto;background:var(--navy);color:var(--yellow);border-radius:50%;width:24px;height:24px;display:grid;place-items:center;font-size:12px;font-weight:900;flex:none}.pr-n:empty{display:none}
-@media (max-width:700px){.pairs,.grammar.two{grid-template-columns:1fr}.gf-row{grid-template-columns:1fr}}
+@media (max-width:700px){.pairs,.grammar.two{grid-template-columns:minmax(0,1fr)}.gf-row{grid-template-columns:1fr}}
 
 /* evidence highlight in reading texts */
 .evi{border-radius:4px;transition:background .2s}

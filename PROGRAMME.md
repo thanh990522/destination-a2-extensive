@@ -6,14 +6,14 @@ Teacher: **Mr. Hà Chí Thanh**
 
 One book Unit = one integrated learning Unit. The book’s number, order and language scope stay the same. Every Unit adds a familiar situation and all four skills, with speaking throughout. Pacing is flexible: the programme is organised by Unit, not by session.
 
-### Vocabulary Units (model: Units 3, 6, 9 and 12)
+### Vocabulary Units (model: Units 3, 6, 9, 12, 15 and 18)
 Follow the categories that the book Unit actually uses (Unit 3: nouns, verbs and phrasal verbs, phrases, adjectives and adverbs, word formation). Each category is taught with **flip cards** (3–8 items per slide, Vietnamese meaning and example on the back), and is followed at once by **the book’s own exercises for that category, quoted exactly** (Unit 3: A–B after nouns, C–D after verbs, E after phrases, F–G after adjectives and adverbs, H–I after the word-family tables). Then the skills, each with its own pre-stage words.
 
-### Grammar Units (model: Units 1, 2, 4, 5, 7, 8, 10, 11, 13 and 14)
+### Grammar Units (model: Units 1, 2, 4, 5, 7, 8, 10, 11, 13, 14, 16 and 17)
 Teach the whole grammar of the Unit first from the book’s theory page (sentence formulas in highlighted frames, uses, helpful hints, watch-out notes, a Vietnamese box), then do the **book’s own grammar exercises, quoted exactly** (Unit 1: A–F, pp. 7–8; Unit 2: A–F, pp. 10–11), then move to the skills. New words are taught in the **pre-stage of each skill** (pre → while → post), not in a separate vocabulary block. One card = one slide.
 
 ### Reviews (model: Review 1)
-Book review exercises only, quoted exactly and numbered as in the book (Review 1: A–F, questions 1–50, pp. 16–17). The vocabulary exercises come first and are followed by **three extra challenge exercises for vocabulary** (word families in a text, tricky-word multiple choice, key-word sentence transformation); then the grammar exercises, followed by **three extra challenge exercises for grammar** (simple or continuous text, error correction, question formation). No skills block. Homework has two auto-checked parts only: **50 vocabulary questions** and **50 grammar questions**, grouped in labelled sections. Reviews keep the book’s order: Review 2 starts with grammar (A–B) and then vocabulary (C–F), so its grammar extra comes first. Review 3 (pp. 40–41) starts with vocabulary (A–C) followed by grammar (D–F). Its 44 questions carry 50 marks because questions 13–18 earn two marks each. The Finish card totals the book answers separately from the six extra exercises. Review 4 (pp. 52–53) starts with grammar (A–B) followed by vocabulary (C–F), with three extra challenges per section. Each of its 50 book answers earns one mark. Reviews use the numbers 101–114 inside the site (Review 1 = 101).
+Book review exercises only, quoted exactly and numbered as in the book (Review 1: A–F, questions 1–50, pp. 16–17). The vocabulary exercises come first and are followed by **three extra challenge exercises for vocabulary** (word families in a text, tricky-word multiple choice, key-word sentence transformation); then the grammar exercises, followed by **three extra challenge exercises for grammar** (simple or continuous text, error correction, question formation). No skills block. Homework has two auto-checked parts only: **50 vocabulary questions** and **50 grammar questions**, grouped in labelled sections. Reviews keep the book’s order: Review 2 starts with grammar (A–B) and then vocabulary (C–F), so its grammar extra comes first. Review 3 (pp. 40–41) starts with vocabulary (A–C) followed by grammar (D–F). Its 44 questions carry 50 marks because questions 13–18 earn two marks each. The Finish card totals the book answers separately from the six extra exercises. Review 4 (pp. 52–53) starts with grammar (A–B) followed by vocabulary (C–F), with three extra challenges per section. Each of its 50 book answers earns one mark. Reviews 5 (pp. 64–65) and 6 (pp. 76–77) place all vocabulary exercises first, then all grammar exercises. The book prints some vocabulary exercises after the grammar (E in Review 5, E–F in Review 6); they keep their question numbers. Each Review has 42 questions and 50 marks: questions 35–42 in Review 5 and 21–28 in Review 6 earn two marks each. Reviews use the numbers 101–114 inside the site (Review 1 = 101).
 
 ### Skills
 - **Listening**: a real recording on the closest topic (checked script and audio). Key words are taught first on flip cards; then one detail task and a speaking follow-up with suggested structures. Task types vary across a Unit (note completion, True/False, multiple choice, “Who…?”).
@@ -157,6 +157,17 @@ Book review exercises only, quoted exactly and numbered as in the book (Review 1
 | 13 · 30 slides | Will and be going to, A–F | A picnic and a camping trip | A group chat and a birthday checklist | Negotiate a weekend outing → send an invitation with a backup plan |
 | 14 · 31 slides | Pronouns and possessive determiners, A–G | A jacket, keys and a wallet | A found-item notice and a story about two caps | Run a lost-property desk → write a notice with a private ownership check |
 
+**Units 15–18 and Reviews 5–6**
+
+| Unit | Book | Listening | Reading | Speaking → writing |
+| --- | --- | --- | --- | --- |
+| 15 · 43 slides | Work, A–I | Two people’s jobs and a new job | Four job adverts and a night baker’s day | Choose a job for a friend, weekend job interview → write a job enquiry |
+| Review 5 · 13 slides | A, B and E, then C–D | — | — | 42 book questions (50 marks), 60 additional questions, 100 homework questions |
+| 16 · 30 slides | Present simple and present continuous for the future, A–F | Dinner plans and bus times | An Open Day programme and Saturday messages | Find an hour for a poster, plan a trip around bus times → confirm a meeting |
+| 17 · 31 slides | Modal verbs, A–G | Feeling sick and a summer camp job | Swimming-pool rules and an advice page | Ask about museum rules, run an advice desk → write an advice message |
+| 18 · 44 slides | Shopping, A–K | Buying things for the kitchen and ordering at a café | A product page with a receipt and a second-hand bike story | Choose a gift, buy something and solve a problem → write a product enquiry |
+| Review 6 · 14 slides | A, B, E and F, then C–D | — | — | 42 book questions (50 marks), 60 additional questions, 100 homework questions |
+
 Each new Unit has two classroom recordings, two different homework recordings and two original classroom readings. Each writing model is followed by a 70–90 word task. Homework includes 37 automatically marked answers, an 80–100 word text and a one-minute recording.
 
 ## Homework
@@ -165,7 +176,7 @@ Six parts per Unit: four auto-checked parts (vocabulary, grammar or word formati
 
 ## Full Unit map
 
-The interactive Programme page contains the complete mapping of book focus, language preparation and four-skill outcomes. The table below gives the Unit context and main speaking product. Units 1–14 and Reviews 1–4 are built. Listening topics for Units 15–42 are planning notes.
+The interactive Programme page contains the complete mapping of book focus, language preparation and four-skill outcomes. The table below gives the Unit context and main speaking product. Units 1–18 and Reviews 1–6 are built. Listening topics for Units 19–42 are planning notes.
 
 | Unit | Source focus | Context | Reading | Listening topic | Speaking outcome | Writing outcome |
 | --- | --- | --- | --- | --- | --- | --- |

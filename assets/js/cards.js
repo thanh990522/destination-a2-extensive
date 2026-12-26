@@ -116,12 +116,13 @@
     return `${lead(c)}${bank(c)}<div class="set" data-set="${c.id}"><div class="cloze ${c.style || 'letter'}">${c.textTitle ? `<p class="cz-title">${md(c.textTitle)}</p>` : ''}<p>${c.style === 'dialogue' ? html.replace(/(<br>)+/g, '</p><p>') : html.replace(/<br><br>/g, '</p><p>')}</p></div>${A2.checkBar(c.id, c.items.length)}</div>${transfer(c)}${note(c)}`;
   };
 
+  /* cols: 'slide' = two columns on the slide only; the lesson column is too narrow for them */
   R.listen = (c, U, mode, part) => {
     const a = U.audio[c.audio];
     const items = range(c, part);
     return `<div class="split listen">
       <div class="side">${A2.player(a, c.audio)}</div>
-      <div class="main">${c.task ? `<p class="lead">${md(c.task)}</p>` : lead(c)}<div class="set" data-set="${setId(c, part)}">${A2.renderItems(items, c.id, { offset: part ? part.from : 0, cols: c.cols })}${A2.checkBar(setId(c, part), items.filter(i => !['say', 'open'].includes(i.t)).length)}</div>${transfer(c)}${note(c)}</div></div>`;
+      <div class="main">${c.task ? `<p class="lead">${md(c.task)}</p>` : lead(c)}<div class="set" data-set="${setId(c, part)}">${A2.renderItems(items, c.id, { offset: part ? part.from : 0, cols: c.cols === 'slide' ? mode === 'slide' : c.cols })}${A2.checkBar(setId(c, part), items.filter(i => !['say', 'open'].includes(i.t)).length)}</div>${transfer(c)}${note(c)}</div></div>`;
   };
 
   R.read = (c, U, mode, part) => {
@@ -166,8 +167,10 @@
         ${c.checklist ? `<div class="checklist"><b>Checklist</b>${c.checklist.map((x, i) => `<label><input type="checkbox" data-tick="${c.id}-${i}"> ${md(x)}</label>`).join('')}</div>` : ''}
         ${mode === 'lesson' ? `<div class="row"><button type="button" class="btn sm ghost" data-dl="${c.id}">⬇ Download my text</button></div>` : ''}${note(c)}</div></div>`;
 
+  /* letters of the book exercises in this Review, e.g. A–E */
+  const bookRange = U => { const l = U.cards.filter(c => c.book).map(c => c.book).sort(); return `${l[0]}–${l[l.length - 1]}`; };
   R.wrap = (c, U) => `<div class="wrap-card"><div class="cando"><h3>${ic('🏆', 'sm')} I can…</h3>${(c.cando || []).map((x, i) => `<label><input type="checkbox" data-tick="${c.id}-${i}"> ${md(x)}</label>`).join('')}</div>
-      <div class="next">${c.bookScore ? `<div class="task">${ic('📘', 'sm')}<p><b>Book score · A–F</b><br><span data-book-score></span></p></div>` : ''}
+      <div class="next">${c.bookScore ? `<div class="task">${ic('📘', 'sm')}<p><b>Book score · ${bookRange(U)}</b><br><span data-book-score></span></p></div>` : ''}
       ${c.book ? `<div class="task">${ic('📘', 'sm')}<p><b>Book practice</b><br>${md(c.book)}</p></div>` : ''}
       <a class="btn y big" href="${A2.base}homework.html?u=${U.n}">${ic('🏠', 'xs')} Open ${A2.name(U.n)} homework</a>
       ${c.extra ? `<p class="note">${md(c.extra)}</p>` : ''}</div></div>`;
