@@ -6,10 +6,10 @@ window.A2_UNITS[1] = {
   n: 1, type: 'Grammar', title: 'My day, my neighbourhood',
   focus: 'Present simple · there is / there are · it’s',
   book: 'Destination A2 · Unit 1 · pages 6–8',
-  goals: ['Use the present simple, **there is / there are** and **it’s** correctly.', 'Understand two real conversations about a day and a hometown.', 'Read two texts about streets and neighbourhoods for details.', 'Meet a neighbour, make a plan and write a welcome message.'],
+  goals: ['Use the present simple, **there is / there are** and **it’s** correctly.', 'Understand two real conversations about a day and a hometown.', 'Read two texts about streets and neighbourhoods for details.', 'Meet a neighbour, make a plan and write a paragraph about your neighbourhood.'],
   audio: {
     day: { title: 'My Day', speakers: 'Natalie and Todd', level: 'A2', length: '4:12', provider: 'ELLLO Views #1554', src: 'https://elllo.org/Audio/A1551/1554-Nat-Verbs-Schedule.mp3', page: 'https://elllo.org/english/1551/1554-Nat-Verbs-Schedule.htm' },
-    town: { title: 'My Hometown', speakers: 'Sarah and John', level: 'A2', length: '2:34', provider: 'ELLLO Views #1571', src: 'https://www.elllo.org/Audio/A1551/1571-John-There-is-are-Hometowns.mp3', page: 'https://www.elllo.org/english/1551/1571-Sarah-There-is-are-Hometowns.htm' }
+    town: { title: 'My Hometown', speakers: 'Sarah and John', level: 'A2', length: '2:34', provider: 'ELLLO Views #1571', src: 'https://elllo.org/Audio/A1551/1571-John-There-is-are-Hometowns.mp3', page: 'https://www.elllo.org/english/1551/1571-Sarah-There-is-are-Hometowns.htm' }
   },
   stages: [
     { id: 'start', skill: 'start', icon: '👋', name: 'Welcome', caption: 'Meet the Unit and talk about your life.' },
@@ -18,7 +18,7 @@ window.A2_UNITS[1] = {
     { id: 'l2', skill: 'listening', icon: '🏞️', name: 'Listening 2: My Hometown', caption: 'Pre-listening words → main idea → details → speaking.' },
     { id: 'read', skill: 'reading', icon: '📖', name: 'Reading: My street', caption: 'Two texts, from easier to harder. Pre-reading words, then read for details.' },
     { id: 'speak', skill: 'speaking', icon: '💬', name: 'Speaking: Meet a neighbour', caption: 'Useful phrases → information gap → role play.' },
-    { id: 'write', skill: 'writing', icon: '✍️', name: 'Writing: A welcome message', caption: 'Model text → plan, write and check.' },
+    { id: 'write', skill: 'writing', icon: '✍️', name: 'Writing: My neighbourhood', caption: 'Model paragraph → plan, write and check.' },
     { id: 'review', skill: 'review', icon: '🏁', name: 'Review', caption: 'Unit check, can-do list and homework.' }
   ],
   cards: [
@@ -138,7 +138,7 @@ window.A2_UNITS[1] = {
         ['🍽️', 'canteen', '/kænˈtiːn/', 'noun', 'căng tin', 'We eat in the school **canteen**.'],
         ['💲', 'cheap', '/tʃiːp/', 'adjective', 'rẻ', 'Lunch is **cheap**: only $3.'],
         ['😴', 'tired', '/ˈtaɪəd/', 'adjective', 'mệt', 'I’m **tired** after work.']] },
-    { id: 'l1-det', stage: 'l1', type: 'listen', audio: 'day', tag: 'Listening 1 · while listening', title: 'Listen for ==details==', task: 'Listen twice. Choose the answers.', cols: true,
+    { id: 'l1-det', stage: 'l1', type: 'listen', audio: 'day', tag: 'Listening 1 · while listening', title: 'Listen for ==details==', task: 'Listen twice. Choose the answers.',
       items: [
         { q: 'Natalie wakes up at about…', o: ['6.00', '7.00', '7.30'], a: '7.00' },
         { q: 'She gets out of bed at about…', o: ['7.00', '7.30', '8.00'], a: '7.30' },
@@ -166,7 +166,7 @@ window.A2_UNITS[1] = {
         ['🌲', 'forest', '/ˈfɒrɪst/', 'noun', 'rừng', 'There are lots of **forests**.'],
         ['🍂', 'season', '/ˈsiːzn/', 'noun', 'mùa', 'My hometown has four **seasons**.'],
         ['❄️', 'snow', '/snəʊ/', 'noun', 'tuyết', 'In winter, there is a lot of **snow**.']] },
-    { id: 'l2-det', stage: 'l2', type: 'listen', audio: 'town', tag: 'Listening 2 · while listening', title: 'Listen for ==details==', task: 'Listen twice. Choose the answers.', cols: true,
+    { id: 'l2-det', stage: 'l2', type: 'listen', audio: 'town', tag: 'Listening 2 · while listening', title: 'Listen for ==details==', task: 'Listen twice. Choose the answers.',
       items: [
         { q: 'About how many people live there?', o: ['8,000', '18,000', '80,000'], a: '80,000' },
         { q: 'How many movie theatres are there?', o: ['two', 'three', 'four'], a: 'three' },
@@ -266,18 +266,18 @@ window.A2_UNITS[1] = {
       model: ['**A:** Hi! I’m Nam. I live at number 12. I’m new here.', '**B:** Nice to meet you, Nam. I’m Thu. Welcome!', '**A:** Thanks. Is there a café near here?', '**B:** Yes, there are two. The Green Café is next to the bank. It’s about five minutes on foot.', '**A:** What do you usually do at weekends?', '**B:** I often go to the library on Saturday morning. It’s quiet and it’s free.', '**A:** I love reading too! Would you like to go together?', '**B:** Sure. Let’s meet outside the building at nine. See you then!'] },
 
     /* ---------- WRITING ---------- */
-    { id: 'w-model', stage: 'write', type: 'read', tag: 'Writing · pre-writing', title: 'Look at ==a model message==', lead: 'Read Mai’s message. Answer the questions.', textTitle: 'Hi Sam,', textIcon: '✉️', numbered: false,
-      text: ['Welcome to our neighbourhood! I’m Mai. I live near the park and I work at a small shop. I usually get up at six and walk to work. I don’t work on Sundays.', 'There is a library on our street, and there are two cafés near it. The library opens at nine. It’s quiet, and it’s easy to walk there. I often read there at weekends.', 'Do you like books? Let’s meet at the library at ten on Sunday. See you soon!', 'Mai'],
+    { id: 'w-model', stage: 'write', type: 'read', tag: 'Writing · pre-writing', title: 'Look at ==a model paragraph==', lead: 'A paragraph has a **topic sentence**, **details** and a **closing sentence**. Find them in the model.', textTitle: 'My neighbourhood', textIcon: '🏘️', numbered: false,
+      text: ['I live in a small, friendly neighbourhood near the river. There is a market at the end of my street. It opens at five every morning, so my street is often noisy. There are also three food stalls, and they sell delicious noodles. On the other side of the street, there is a little park. My grandfather usually walks there before breakfast, and I often play badminton there with my friends after school. My neighbours are kind, and they always say hello. I love my neighbourhood because it’s never boring.'],
       items: [
-        { q: 'Which sentence describes Mai’s routine?', o: ['I usually get up at six and walk to work.', 'There is a library on our street.', 'See you soon!'], a: 'I usually get up at six and walk to work.' },
-        { q: 'Which places on her street does Mai describe?', o: ['a library and two cafés', 'a park and a cinema', 'a supermarket and a bank'], a: 'a library and two cafés' },
-        { q: 'Which question does Mai ask?', o: ['Do you like books?', 'Where do you live?', 'What do you do?'], a: 'Do you like books?' },
-        { q: 'What does Mai suggest?', o: ['meeting at the library on Sunday', 'going to a café on Saturday', 'walking in the park'], a: 'meeting at the library on Sunday' }] },
-    { id: 'w-task', stage: 'write', type: 'write', tag: 'Writing · task', title: 'Write ==a welcome message==',
-      task: 'A new neighbour has moved into your street. Write a message of **80–100 words** to welcome them.',
-      plan: ['Greet and introduce yourself.', 'Describe your routine (present simple + one adverb).', 'Describe two or three places (there is / there are, it / they, it’s).', 'Ask a question and suggest a meeting.', 'Say goodbye.'],
-      model: ['Hi Sam,', 'Welcome to our neighbourhood! I’m Mai. I live near the park and I work at a small shop. I usually get up at six and walk to work. I don’t work on Sundays.', 'There is a library on our street, and there are two cafés near it. The library opens at nine. It’s quiet, and it’s easy to walk there. I often read there at weekends.', 'Do you like books? Let’s meet at the library at ten on Sunday. See you soon!', 'Mai'],
-      checklist: ['I use the present simple correctly (he/she/it + -s).', 'I use a frequency adverb in the right place.', 'I use there is / there are and then it / they.', 'I use it’s for weather, time, distance or a situation.', 'I ask a question and suggest a time and place.', 'My message has 80–100 words.'],
+        { q: 'Which sentence is the topic sentence?', o: ['I live in a small, friendly neighbourhood near the river.', 'There is a market at the end of my street.', 'My neighbours are kind, and they always say hello.'], a: 'I live in a small, friendly neighbourhood near the river.', ev: 'I live in a small, friendly neighbourhood near the river.' },
+        { q: 'Why is the street often noisy?', o: ['The market opens very early.', 'Children play badminton there.', 'The neighbours sing at night.'], a: 'The market opens very early.', ev: 'It opens at five every morning, so my street is often noisy.' },
+        { q: 'In “they sell delicious noodles”, who are “they”?', o: ['the food stalls', 'the neighbours', 'the writer’s friends'], a: 'the food stalls', ev: 'There are also three food stalls, and they sell delicious noodles.' },
+        { q: 'What does the closing sentence give?', o: ['an opinion and a reason', 'a new place', 'a question for the reader'], a: 'an opinion and a reason', ev: 'I love my neighbourhood because it’s never boring.' }] },
+    { id: 'w-task', stage: 'write', type: 'write', tag: 'Writing · task', title: 'Write about ==your neighbourhood==',
+      task: 'Write **one short paragraph** (**80–100 words**) about **your neighbourhood**. Describe two or three places and say how you feel about living there.',
+      plan: ['**Topic sentence:** say where you live and what it is like. *I live in a … neighbourhood near …*', '**Places:** describe two or three places. *There is … It … / There are … They …*', '**People:** say what you or your neighbours usually do there.', '**Closing sentence:** give your opinion and one reason. *I like my neighbourhood because …*'],
+      model: ['My neighbourhood', 'I live in a small, friendly neighbourhood near the river. There is a market at the end of my street. It opens at five every morning, so my street is often noisy. There are also three food stalls, and they sell delicious noodles. On the other side of the street, there is a little park. My grandfather usually walks there before breakfast, and I often play badminton there with my friends after school. My neighbours are kind, and they always say hello. I love my neighbourhood because it’s never boring.'],
+      checklist: ['My first sentence says what the paragraph is about.', 'I use there is / there are and then it / they.', 'I use the present simple correctly (he / she / it + -s).', 'I use two frequency adverbs in the right place.', 'I use and, but, so or because to join my ideas.', 'I write one paragraph with 80–100 words.'],
       min: 80, max: 100, draft: true },
 
     /* ---------- REVIEW ---------- */
@@ -294,6 +294,6 @@ window.A2_UNITS[1] = {
         { q: '___ about two kilometres to the station.', o: ['It’s', 'There’s', 'There are'], a: 'It’s' },
         { q: 'Students eat lunch in the school…', o: ['canteen', 'lake', 'mall'], a: 'canteen' }] },
     { id: 'u-wrap', stage: 'review', type: 'wrap', tag: 'Review', title: 'What can you ==do now==?',
-      cando: ['I can use the present simple, there is / there are and it’s.', 'I can talk about my routine and say how often I do things.', 'I can understand the main idea and details of two real conversations.', 'I can read a message and find information.', 'I can meet a new neighbour and agree on a plan.', 'I can write a short welcome message.'] }
+      cando: ['I can use the present simple, there is / there are and it’s.', 'I can talk about my routine and say how often I do things.', 'I can understand the main idea and details of two real conversations.', 'I can read a message and find information.', 'I can meet a new neighbour and agree on a plan.', 'I can write a short paragraph about my neighbourhood.'] }
   ]
 };

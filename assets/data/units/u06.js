@@ -7,7 +7,7 @@ window.A2_UNITS[6] = {
   n: 6, type: 'Vocabulary', title: 'An enjoyable weekend',
   focus: 'Leisure time',
   book: 'Destination A2 · Unit 6 · pages 24–27',
-  goals: ['Name free-time activities, music, films and clubs.', 'Use verbs, phrasal verbs and phrases like take up, hang out with, be good at.', 'Build word families (photograph → photographer → photography).', 'Understand real speakers, choose an activity together and recommend a weekend plan.'],
+  goals: ['Name free-time activities, music, films and clubs.', 'Use verbs, phrasal verbs and phrases like take up, hang out with, be good at.', 'Build word families (photograph → photographer → photography).', 'Understand real speakers, choose an activity together and write a paragraph about your free time.'],
   audio: {
     naomi: { title: 'Free time in Wales', speakers: 'Naomi and Dai', level: 'A2', length: '3:09', provider: 'ELLLO Views #928', src: 'https://elllo.org/Audio/A0901/928-Noami-FreeTime.mp3', page: 'https://elllo.org/english/0901/T928-Naomi-FreeTime.htm' },
     mari: { title: 'Films, books and concerts', speakers: 'Mari and Ron', level: 'A2', length: '2:30', provider: 'ELLLO Views #918', src: 'https://elllo.org/Audio/A0901/918A-Mari-Media32.mp3', page: 'https://elllo.org/english/0901/T918-Mari-Media.htm' }
@@ -23,7 +23,7 @@ window.A2_UNITS[6] = {
     { id: 'l2', skill: 'listening', icon: '🎬', name: 'Listening 2: Films, books and concerts', caption: 'Pre-listening words → true or false → speaking.' },
     { id: 'read', skill: 'reading', icon: '📌', name: 'Reading: What’s on?', caption: 'Two texts, from easier to harder. Pre-reading words, then read for details.' },
     { id: 'speak', skill: 'speaking', icon: '🗣️', name: 'Speaking: Choose together', caption: 'Suggesting phrases → weekend planner information gap → plan a weekend.' },
-    { id: 'write', skill: 'writing', icon: '✍️', name: 'Writing: A recommendation', caption: 'Model text → plan, write and check.' },
+    { id: 'write', skill: 'writing', icon: '✍️', name: 'Writing: My favourite free-time activity', caption: 'Model paragraph → plan, write and check.' },
     { id: 'review', skill: 'review', icon: '🏁', name: 'Review', caption: 'Unit check, can-do list and homework.' }
   ],
   cards: [
@@ -232,7 +232,7 @@ window.A2_UNITS[6] = {
         ['⏳', 'spare time', '/speə taɪm/', 'noun', 'thời gian rảnh (= free time)', 'What do you do in your **spare time**?'],
         ['🏕️', 'go camping', '/ɡəʊ ˈkæmpɪŋ/', 'phrase', 'đi cắm trại', 'Sometimes we **go camping**.'],
         ['👔', 'uniform', '/ˈjuːnɪfɔːm/', 'noun', 'đồng phục', 'Do you have to wear a **uniform**?']] },
-    { id: 'l1-det', stage: 'l1', type: 'listen', audio: 'naomi', tag: 'Listening 1 · while listening', title: 'Choose the ==correct answer==', task: 'Listen twice. Choose the answers.', cols: true,
+    { id: 'l1-det', stage: 'l1', type: 'listen', audio: 'naomi', tag: 'Listening 1 · while listening', title: 'Choose the ==correct answer==', task: 'Listen twice. Choose the answers.',
       items: [
         { q: 'How old is Naomi?', o: ['eleven', 'eight', 'thirteen'], a: 'eleven' },
         { q: 'Which instruments does she play?', o: ['the piano and the violin', 'the guitar and the drums', 'the piano and the guitar'], a: 'the piano and the violin' },
@@ -259,7 +259,7 @@ window.A2_UNITS[6] = {
         ['👰', 'bridesmaid', '/ˈbraɪdzmeɪd/', 'noun', 'phù dâu', 'She was a **bridesmaid** 27 times!'],
         ['📚', 'non-fiction', '/ˌnɒnˈfɪkʃn/', 'noun', 'sách phi hư cấu (chuyện thật)', 'I usually read **non-fiction**.'],
         ['🎭', 'musical', '/ˈmjuːzɪkl/', 'noun', 'nhạc kịch', 'I like to see **musicals**.']] },
-    { id: 'l2-det', stage: 'l2', type: 'listen', audio: 'mari', tag: 'Listening 2 · while listening', title: 'True or ==False==?', task: 'Listen twice. Are the sentences true or false?', cols: true,
+    { id: 'l2-det', stage: 'l2', type: 'listen', audio: 'mari', tag: 'Listening 2 · while listening', title: 'True or ==False==?', task: 'Listen twice. Are the sentences true or false?',
       items: [
         { q: 'Mari watches the news in the morning.', o: ['True', 'False'], a: 'True' },
         { q: 'She has a favourite TV show.', o: ['True', 'False'], a: 'False' },
@@ -360,18 +360,18 @@ window.A2_UNITS[6] = {
       model: ['**A:** When are you free this weekend?', '**B:** Saturday afternoon and all day Sunday.', '**A:** Do you fancy going skateboarding on Saturday afternoon?', '**B:** Hmm, I’m not good at skateboarding. How about riding our bikes around the lake?', '**A:** That sounds great! I love being outdoors. And on Sunday?', '**B:** Why don’t we go to the cinema? There’s a new comedy.', '**A:** I’d rather watch something exciting, but OK, comedies are fun too.', '**B:** OK, let’s meet at the lake at three on Saturday, and at the cinema at seven on Sunday.'] },
 
     /* ---------- WRITING ---------- */
-    { id: 'w-model', stage: 'write', type: 'read', tag: 'Writing · pre-writing', title: 'Look at ==a model recommendation==', lead: 'Read the post. Answer the questions.', textTitle: 'Try this weekend: the Camera Club!', textIcon: '📷', numbered: false,
-      text: ['Are you bored at weekends? Why don’t you join the Camera Club at the Community Centre? I took it up recently and I really enjoy myself there. Last Saturday we visited the flower market and took photos of the sellers. The teacher showed us how to use light, and my photos improved a lot!', 'You don’t need an expensive camera – a phone is fine. It’s free for members and only 30,000 VND for non-members. Come along, it’s great fun!'],
+    { id: 'w-model', stage: 'write', type: 'read', tag: 'Writing · pre-writing', title: 'Look at ==a model paragraph==', lead: 'A paragraph has a **topic sentence**, **details** and a **closing sentence**. Find them in the model.', textTitle: 'My favourite free-time activity', textIcon: '🎸', numbered: false,
+      text: ['My favourite free-time activity is playing the guitar. I took it up last year because my cousin is in a rock band, and I wanted to play like him. I’m not very good at it yet, but I practise every evening. At weekends, I hang out with my friends An and Vy. An plays the drums, Vy sings, and we really enjoy ourselves. Recently, we performed at a small school concert. Playing music is exciting, and it helps me relax. That’s why I’m never bored in my free time.'],
       items: [
-        { q: 'Which phrase makes a suggestion?', o: ['Why don’t you join', 'I took it up', 'my photos improved'], a: 'Why don’t you join', ev: 'Why don’t you join the Camera Club at the Community Centre?' },
-        { q: 'Which phrasal verb means “start a new hobby”?', o: ['took it up', 'come along', 'hang out'], a: 'took it up', ev: 'I took it up recently' },
-        { q: 'What did the club do last Saturday?', o: ['They visited the flower market.', 'They went to a concert.', 'They bought new cameras.'], a: 'They visited the flower market.', ev: 'Last Saturday we visited the flower market and took photos of the sellers.' },
-        { q: 'What practical information does the writer give?', o: ['the price', 'the teacher’s phone number', 'the bus times'], a: 'the price', ev: 'It’s free for members and only 30,000 VND for non-members.' }] },
-    { id: 'w-task', stage: 'write', type: 'write', tag: 'Writing · task', title: 'Write ==a recommendation==',
-      task: 'Write a post (**70–90 words**) for your class group recommending a weekend activity you did recently.',
-      plan: ['Start with a question: Are you bored at weekends?', 'Suggest the activity: Why don’t you …? / How about …?', 'Say what you did there recently (past simple).', 'Give practical information: where, when, price.', 'Finish with an invitation: Come along!'],
-      model: ['Try this weekend: the Camera Club!', 'Are you bored at weekends? Why don’t you join the Camera Club at the Community Centre? I took it up recently and I really enjoy myself there. Last Saturday we visited the flower market and took photos of the sellers. The teacher showed us how to use light, and my photos improved a lot!', 'You don’t need an expensive camera – a phone is fine. It’s free for members and only 30,000 VND for non-members. Come along, it’s great fun!'],
-      checklist: ['I make a suggestion (Why don’t you … / How about …-ing).', 'I use at least five words from the Unit.', 'I use one phrasal verb (take up, hang out with, go out…).', 'I use the past simple for what I did.', 'I give where, when and the price.', 'My post has 70–90 words.'],
+        { q: 'What does the topic sentence do?', o: ['It names the activity.', 'It invites a friend.', 'It gives the price.'], a: 'It names the activity.', ev: 'My favourite free-time activity is playing the guitar.' },
+        { q: 'Which phrasal verb means “started a new hobby”?', o: ['took it up', 'hang out', 'dress up'], a: 'took it up', ev: 'I took it up last year' },
+        { q: 'Which word shows that the concert was not long ago?', o: ['Recently', 'really', 'yet'], a: 'Recently', ev: 'Recently, we performed at a small school concert.' },
+        { q: 'Which words start the closing sentence?', o: ['That’s why', 'At weekends', 'I’m not very good'], a: 'That’s why', ev: 'That’s why I’m never bored in my free time.' }] },
+    { id: 'w-task', stage: 'write', type: 'write', tag: 'Writing · task', title: 'Write about ==your favourite free-time activity==',
+      task: 'Write **one short paragraph** (**70–90 words**) about **your favourite free-time activity**.',
+      plan: ['**Topic sentence:** name the activity. *My favourite free-time activity is …*', '**The start:** say when you took it up and why.', '**Now:** say how often you do it, who with and if you are good at it.', '**Reasons:** give two reasons why you enjoy it. *It’s … and …*', '**Closing sentence:** say what the activity gives you. *That’s why …*'],
+      model: ['My favourite free-time activity', 'My favourite free-time activity is playing the guitar. I took it up last year because my cousin is in a rock band, and I wanted to play like him. I’m not very good at it yet, but I practise every evening. At weekends, I hang out with my friends An and Vy. An plays the drums, Vy sings, and we really enjoy ourselves. Recently, we performed at a small school concert. Playing music is exciting, and it helps me relax. That’s why I’m never bored in my free time.'],
+      checklist: ['My first sentence names the activity.', 'I use at least five words from the Unit.', 'I use one phrasal verb (take up, hang out with, go out…).', 'I use be good at or enjoy myself.', 'I give two reasons.', 'I write one paragraph with 70–90 words.'],
       min: 70, max: 90, draft: true },
 
     /* ---------- REVIEW ---------- */
@@ -388,6 +388,6 @@ window.A2_UNITS[6] = {
         { q: 'The show was very ___.', o: ['entertaining', 'entertainment', 'entertainer'], a: 'entertaining' },
         { q: '– Do you fancy going to the cinema? – ___', o: ['That sounds great!', 'Yes, I fancy.', 'I’m not good at.'], a: 'That sounds great!' }] },
     { id: 'u-wrap', stage: 'review', type: 'wrap', tag: 'Review', title: 'What can you ==do now==?',
-      cando: ['I can name free-time activities, music, films and clubs.', 'I can use verbs, phrasal verbs and phrases about leisure time.', 'I can build word families (art → artist → artistic).', 'I can understand real speakers talk about hobbies, films and books.', 'I can read notices and an article and find details.', 'I can choose an activity with a partner and write a recommendation.'] }
+      cando: ['I can name free-time activities, music, films and clubs.', 'I can use verbs, phrasal verbs and phrases about leisure time.', 'I can build word families (art → artist → artistic).', 'I can understand real speakers talk about hobbies, films and books.', 'I can read notices and an article and find details.', 'I can choose an activity with a partner and write a short paragraph about my free time.'] }
   ]
 };

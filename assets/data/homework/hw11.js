@@ -396,18 +396,22 @@ window.A2_HOMEWORK[11] = {
    "instructions": "Write 80–100 words. Follow the plan and check your work.",
    "auto": false,
    "type": "writing",
-   "task": "Email a classmate who has been away. Explain what has changed in your class.",
+   "task": "Write **one short paragraph** (**80–100 words**) about **how you have changed this year**.",
    "plan": [
-    "Give two pieces of news.",
-    "Add a past date or time for one event.",
-    "Explain what has not happened yet."
+    "**Topic sentence:** say how much you have changed. *I’ve changed a lot since …*",
+    "**Changes:** describe two changes: a skill, a habit, your looks or your friends.",
+    "**A past event:** say when one change started. *I started … in …*",
+    "**Not yet:** name one thing that hasn’t changed yet.",
+    "**Closing sentence:** say how you feel now."
    ],
    "min": 80,
    "max": 100,
    "checklist": [
-    "I used two tenses.",
-    "I chose since or for correctly.",
-    "I included a next step."
+    "My first sentence gives the topic.",
+    "I used the present perfect for changes.",
+    "I used the past simple with a finished time.",
+    "I used since or for correctly.",
+    "I wrote one paragraph with 80–100 words."
    ]
   },
   {

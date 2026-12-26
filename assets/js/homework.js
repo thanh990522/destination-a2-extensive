@@ -27,11 +27,14 @@
   const partHtml = (p, k) => {
     const st = pstate(p.id);
     const revealed = st.passed || st.attempts >= 3;
+    const clips = [].concat(p.audio || []);
     let body = '';
-    if (p.audio) body += (Array.isArray(p.audio) ? p.audio : [p.audio]).map(key => A2.player(H.audio[key], key)).join('') + (p.glossary ? `<p class="gloss"><b>Words you may hear:</b> ${md(p.glossary)}</p>` : '');
+    /* listening: the head keeps only the title and the small play buttons, as in the lesson */
+    if (clips.length) body += `<p class="lead">${md(p.instructions || '')}${p.glossary ? `<small><b>Words you may hear:</b> ${md(p.glossary)}</small>` : ''}</p>`;
     if (p.text) body += `<div class="text-card hw-text">${p.text.title ? `<h3>${ic(p.text.icon || '📄', 'sm')} ${md(p.text.title)}</h3>` : ''}${p.text.paragraphs.map((x, i) => `<p><span class="pn">${i + 1}</span>${A2.withEvidence(x, p.items, `hw-${p.id}`)}</p>`).join('')}</div>`;
     if (p.bank) body += `<div class="bank">${p.bank.map(w => `<span>${esc(w)}</span>`).join('')}</div>`;
     if (p.items) body += `<div class="set ${revealed ? '' : 'no-eye'}" data-set="hw-${p.id}">${A2.renderItems(p.items, `hw-${p.id}`, { matchOptions: p.matchOptions, cols: p.cols })}</div>`;
+    if (clips.length) body += A2.credit(clips.map(key => H.audio[key]));
     if (p.type === 'writing') body += `<div class="task big">${ic('📝', 'md')}<div><b>Your task</b><p>${md(p.task)}</p></div></div>${p.plan ? `<div class="plan"><b>Plan</b><ol>${p.plan.map(x => `<li>${md(x)}</li>`).join('')}</ol></div>` : ''}
       <label class="draft-l" for="hw-draft">Your text <span class="wc" data-wc="hw-${p.id}">0 words</span> · ${p.min}–${p.max} words</label><textarea class="draft" id="hw-draft" data-draft="hw-${p.id}" rows="8" placeholder="Write here…"></textarea>
       <div class="checklist"><b>Check before you send</b>${p.checklist.map((x, i) => `<label><input type="checkbox" data-tick="hw-${p.id}-${i}"> ${md(x)}</label>`).join('')}</div>`;
@@ -44,8 +47,8 @@
     const action = p.auto === false
       ? `<button type="button" class="btn" data-submit="${p.id}">${p.type === 'writing' ? 'Send my writing' : 'Mark as done'}</button>`
       : `<button type="button" class="btn" data-grade="${p.id}">✓ Check part ${k + 1}</button><span class="score" data-score="hw-${p.id}">${st.attempts ? st.best + '%' : '–'}</span>`;
-    return `<section class="hw-part ${st.passed ? 'passed' : ''}" id="part-${p.id}">
-      <header class="hw-head"><div class="hw-ic">${ic(p.icon || '📝', 'md')}</div><div><h2>Part ${k + 1} · ${md(p.title)}</h2><p>${md(p.instructions || '')}</p></div>${status}</header>
+    return `<section class="hw-part ${st.passed ? 'passed' : ''} ${clips.length ? 'listening' : ''}" id="part-${p.id}">
+      <header class="hw-head"><div class="hw-ic">${ic(p.icon || '📝', 'md')}</div><div><h2>Part ${k + 1} · ${md(p.title)}</h2>${clips.length ? '' : `<p>${md(p.instructions || '')}</p>`}</div>${status}${clips.length ? `<div class="clips">${clips.map((key, i) => A2.player(H.audio[key], key, clips.length > 1 ? i + 1 : 0)).join('')}</div>` : ''}</header>
       <div class="hw-body">${body}<div class="hw-actions">${action}<span class="hw-msg" data-msg="${p.id}" aria-live="polite">${p.auto === false ? '' : revealed ? 'You can now open each answer with the eye.' : `You need ${pass}%. The answers open after you pass (or after three tries).`}</span></div></div></section>`;
   };
 

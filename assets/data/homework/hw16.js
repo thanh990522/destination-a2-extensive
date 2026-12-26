@@ -398,18 +398,22 @@ window.A2_HOMEWORK[16] = {
    "instructions": "Write 80–100 words. Follow the plan and check your work.",
    "auto": false,
    "type": "writing",
-   "task": "Your class is going on a day trip next week. Write to a classmate who missed the lesson and explain the plan.",
+   "task": "Write **one short paragraph** (**80–100 words**) about **a day trip next month** (real or imagined).",
    "plan": [
-    "Say where you are going and what time the bus leaves and comes back.",
-    "Explain two things you are doing during the day.",
-    "Say what to bring. Tell your classmate what to do when they arrive."
+    "**Topic sentence:** say where you are going and when. *Next month, I’m going on a day trip to …*",
+    "**The journey:** say who is coming and what time the bus or train leaves and arrives.",
+    "**The day:** describe two things you are doing there.",
+    "**Time words:** say what you’ll do *when* or *as soon as* you arrive.",
+    "**Closing sentence:** say why you can’t wait for the trip."
    ],
    "min": 80,
    "max": 100,
    "checklist": [
+    "My first sentence gives the topic.",
     "I used the present continuous for our plans.",
     "I used the present simple for times and after when or as soon as.",
-    "I included a meeting place."
+    "My last sentence gives a reason.",
+    "I wrote one paragraph with 80–100 words."
    ]
   },
   {

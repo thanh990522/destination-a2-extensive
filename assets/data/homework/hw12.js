@@ -391,18 +391,21 @@ window.A2_HOMEWORK[12] = {
    "instructions": "Write 80–100 words. Follow the plan and check your work.",
    "auto": false,
    "type": "writing",
-   "task": "Write a short guide for a new pupil at your school.",
+   "task": "Write **one short paragraph** (**80–100 words**) about **your favourite school subject**.",
    "plan": [
-    "Introduce two people or places.",
-    "Describe two lessons and what to bring.",
-    "Give advice about homework and asking for help."
+    "**Topic sentence:** name the subject. *My favourite subject is …*",
+    "**In class:** say when you have it, who teaches it and what you do.",
+    "**At home:** say what homework you do and what you need for it.",
+    "**Closing sentence:** say why the subject is important to you."
    ],
    "min": 80,
    "max": 100,
    "checklist": [
-    "I used six school words.",
-    "I included two classroom instructions.",
-    "I gave a reason for my advice."
+    "My first sentence names the subject.",
+    "I used at least six school words.",
+    "I described one thing we do in class.",
+    "I gave one reason with because or so.",
+    "I wrote one paragraph with 80–100 words."
    ]
   },
   {

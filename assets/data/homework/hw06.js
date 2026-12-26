@@ -366,21 +366,23 @@ window.A2_HOMEWORK[6] = {
    "title": "Writing",
    "icon": "✍️",
    "instructions": "Your teacher will read this part.",
-   "task": "Write an email inviting a friend to **do an activity with you this weekend** (**80–100 words**).",
+   "task": "Write **one short paragraph** (**80–100 words**) about **why hobbies are good for us**. Give two reasons and one example.",
    "plan": [
-    "Say hello and suggest the activity (Do you fancy …? / Why don’t we …?).",
-    "Say why you like it or what you did there recently.",
-    "Give practical details: when, where, price, what to bring.",
-    "Suggest where and when to meet. Ask for an answer."
+    "**Topic sentence:** give your opinion. *I think everyone needs a hobby.*",
+    "**Reason 1:** *First, hobbies help us …*",
+    "**Reason 2:** *Also, a hobby is a good way to …*",
+    "**Example:** write about someone you know. *For example, my friend …*",
+    "**Closing sentence:** invite the reader to try a hobby. *Why don’t you take up …?*"
    ],
    "min": 80,
    "max": 100,
    "checklist": [
+    "My first sentence gives my opinion.",
+    "I give two reasons and one example.",
     "I use at least six words from the Unit.",
-    "I use one phrasal verb and one phrase (be good at, go …-ing).",
-    "I use one word-formation word (photographer, interesting…).",
-    "I make a clear suggestion and arrangement.",
-    "My email has 80–100 words."
+    "I use one phrasal verb (take up, hang out with, go out with…).",
+    "I use First, Also and For example.",
+    "I write one paragraph with 80–100 words."
    ]
   },
   {

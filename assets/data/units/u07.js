@@ -6,7 +6,7 @@ window.A2_UNITS[7] = {
   n: 7, type: 'Grammar', title: 'An unexpected interruption',
   focus: 'Past continuous',
   book: 'Destination A2 · Unit 7 · pages 30–32',
-  goals: ['Make past continuous sentences, negatives, questions and short answers.', 'Use the past continuous with the past simple and when, while, as.', 'Understand three real conversations about what people were doing.', 'Describe an incident as a witness and write a short account.'],
+  goals: ['Make past continuous sentences, negatives, questions and short answers.', 'Use the past continuous with the past simple and when, while, as.', 'Understand three real conversations about what people were doing.', 'Describe an incident as a witness and write a paragraph about an unexpected moment.'],
   audio: {
     movie: { title: 'Movie night', speakers: 'A man and a woman (Laura)', level: 'B2 Sound Grammar · simple language', length: '0:54', provider: 'ELLLO Sound Grammar B2-11 · Conversation 1', src: 'https://elllo.org/Audio/SoundGrammar/B2-Audio4x/B2-11-1-Past-Continous-Last-Night.mp3', page: 'https://elllo.org/book/B2/B2-11-Past-Continuous.html' },
     hike: { title: 'A terrible holiday', speakers: 'A man and a woman', level: 'B2 Sound Grammar · simple language', length: '1:01', provider: 'ELLLO Sound Grammar B2-11 · Conversation 4', src: 'https://elllo.org/Audio/SoundGrammar/B2-Audio4x/B2-11-4-Past-Continous-Vacation.mp3', page: 'https://elllo.org/book/B2/B2-11-Past-Continuous.html' },
@@ -20,7 +20,7 @@ window.A2_UNITS[7] = {
     { id: 'l3', skill: 'listening', icon: '📱', name: 'Listening 3: Why didn’t you text back?', caption: 'Pre-listening words → multiple choice → speaking.' },
     { id: 'read', skill: 'reading', icon: '🌩️', name: 'Reading: When it happened', caption: 'Two texts, from easier to harder. Pre-reading words, then read for details.' },
     { id: 'speak', skill: 'speaking', icon: '🕵️', name: 'Speaking: The witness', caption: 'Witness phrases → the missing phone information gap → police interview.' },
-    { id: 'write', skill: 'writing', icon: '✍️', name: 'Writing: An incident account', caption: 'Model text → plan, write and check.' },
+    { id: 'write', skill: 'writing', icon: '✍️', name: 'Writing: An unexpected moment', caption: 'Model paragraph → plan, write and check.' },
     { id: 'review', skill: 'review', icon: '🏁', name: 'Review', caption: 'Unit check, can-do list and homework.' }
   ],
   cards: [
@@ -128,7 +128,7 @@ window.A2_UNITS[7] = {
         ['😫', 'scream', '/skriːm/', 'verb', 'hét lên', 'Everyone was **screaming**.'],
         ['🤐', 'spoil (a film)', '/spɔɪl/', 'verb', 'kể trước nội dung (làm mất hay)', 'Don’t **spoil** it for me!'],
         ['🔚', 'give away the ending', '/ɡɪv əˈweɪ ðə ˈendɪŋ/', 'phrase', 'tiết lộ cái kết', 'Please don’t **give away the ending**.']] },
-    { id: 'l1-det', stage: 'l1', type: 'listen', audio: 'movie', tag: 'Listening 1 · while listening', title: 'Complete the ==notes==', task: 'Listen twice. Write **one word** in each gap.', cols: true,
+    { id: 'l1-det', stage: 'l1', type: 'listen', audio: 'movie', tag: 'Listening 1 · while listening', title: 'Complete the ==notes==', task: 'Listen twice. Write **one word** in each gap.',
       items: [
         { q: 'Last night Laura was ___ for her exam.', a: 'studying' },
         { q: 'She forgot it was movie ___ .', a: 'night' },
@@ -155,7 +155,7 @@ window.A2_UNITS[7] = {
         ['🧊', 'slippery', '/ˈslɪpəri/', 'adjective', 'trơn trượt', 'The trail was **slippery**.'],
         ['🧑‍🦯', 'guide', '/ɡaɪd/', 'noun', 'hướng dẫn viên', 'The **guide** warned us.'],
         ['⚠️', 'warn', '/wɔːn/', 'verb', 'cảnh báo', 'She **warned** us not to climb the rocks.']] },
-    { id: 'l2-det', stage: 'l2', type: 'listen', audio: 'hike', tag: 'Listening 2 · while listening', title: 'True or ==False==?', task: 'Listen twice. Are the sentences true or false?', cols: true,
+    { id: 'l2-det', stage: 'l2', type: 'listen', audio: 'hike', tag: 'Listening 2 · while listening', title: 'True or ==False==?', task: 'Listen twice. Are the sentences true or false?',
       items: [
         { q: 'The woman had a great holiday.', o: ['True', 'False'], a: 'False' },
         { q: 'Her husband hurt his leg while they were hiking.', o: ['True', 'False'], a: 'True' },
@@ -182,7 +182,7 @@ window.A2_UNITS[7] = {
         ['💊', 'prescription', '/prɪˈskrɪpʃn/', 'noun', 'đơn thuốc', 'She was getting her **prescriptions**.'],
         ['⏱️', 'right away', '/raɪt əˈweɪ/', 'phrase', 'ngay lập tức', 'I didn’t see it **right away**.'],
         ['🍽️', 'invite (someone) for dinner', '/ɪnˈvaɪt fə ˈdɪnə/', 'phrase', 'mời ai ăn tối', 'I’d love to **invite you for dinner**.']] },
-    { id: 'l3-det', stage: 'l3', type: 'listen', audio: 'msg', tag: 'Listening 3 · while listening', title: 'Choose the ==correct answer==', task: 'Listen twice. Choose the answers.', cols: true,
+    { id: 'l3-det', stage: 'l3', type: 'listen', audio: 'msg', tag: 'Listening 3 · while listening', title: 'Choose the ==correct answer==', task: 'Listen twice. Choose the answers.',
       items: [
         { q: 'What kind of class did the man go to?', o: ['a cooking class', 'a dance class', 'a driving class'], a: 'a cooking class' },
         { q: 'What did they learn to make?', o: ['pasta', 'pizza', 'cake'], a: 'pasta' },
@@ -283,18 +283,18 @@ window.A2_UNITS[7] = {
       model: ['**A:** Where were you at about five o’clock yesterday?', '**B:** I was walking home from school with my friend.', '**A:** What was the weather like?', '**B:** It was raining a little, so we were walking fast.', '**A:** What happened?', '**B:** While we were crossing the street, a motorbike hit a small car.', '**A:** Was anyone hurt?', '**B:** No. The driver was talking on the phone, but he was OK.', '**A:** And then what happened?', '**B:** A police officer arrived and asked everyone to wait. Then we went home.', '**A:** Thank you. That’s very helpful.'] },
 
     /* ---------- WRITING ---------- */
-    { id: 'w-model', stage: 'write', type: 'read', tag: 'Writing · pre-writing', title: 'Look at ==a model account==', lead: 'Read the account. Answer the questions.', textTitle: 'What happened at the bus stop', textIcon: '🚌', numbered: false,
-      text: ['Yesterday at about half past four, I was waiting for the bus outside the library. It was raining, and lots of people were standing under the roof. A woman was talking on her phone, and two children were eating ice cream.', 'Suddenly, a little dog ran into the street. While everyone was shouting, a young man jumped out and picked it up just before a car arrived. The dog’s owner was crying and thanked him again and again. When my bus came, people were still talking about the brave young man.'],
+    { id: 'w-model', stage: 'write', type: 'read', tag: 'Writing · pre-writing', title: 'Look at ==a model paragraph==', lead: 'A paragraph has a **topic sentence**, **details** and a **closing sentence**. Find them in the model.', textTitle: 'An unexpected moment', textIcon: '🕯️', numbered: false,
+      text: ['Yesterday evening, something unexpected happened in our building. It was raining, and my family was having dinner. My sister was telling us a funny story when all the lights went out. While my dad was looking for a candle, we heard a strange noise near the door. Dad opened the door slowly, and a small, wet cat ran in! My mum dried it with a towel while I was giving it some fish. Now the cat lives with us, and its name is Candle.'],
       items: [
-        { q: 'Which sentence sets the scene (what was happening)?', o: ['It was raining, and lots of people were standing under the roof.', 'Suddenly, a little dog ran into the street.', 'When my bus came, people were still talking.'], a: 'It was raining, and lots of people were standing under the roof.', ev: 'It was raining, and lots of people were standing under the roof.' },
-        { q: 'Which word introduces the main event?', o: ['Suddenly', 'Yesterday', 'While'], a: 'Suddenly', ev: 'Suddenly, a little dog ran into the street.' },
-        { q: 'Which part uses while + past continuous?', o: ['While everyone was shouting', 'When my bus came', 'at about half past four'], a: 'While everyone was shouting', ev: 'While everyone was shouting' },
-        { q: 'What did the young man do?', o: ['He picked up the dog.', 'He called the police.', 'He stopped the car.'], a: 'He picked up the dog.', ev: 'a young man jumped out and picked it up' }] },
-    { id: 'w-task', stage: 'write', type: 'write', tag: 'Writing · task', title: 'Write ==an incident account==',
-      task: 'Write a short account (**70–90 words**) of something unexpected that you saw.',
-      plan: ['When and where were you? What were you doing?', 'Set the scene: what was happening around you? (two or three past continuous sentences)', 'Suddenly…: what happened? (past simple)', 'While / As / When…: what did people do?', 'How did it end?'],
-      model: ['What happened at the bus stop', 'Yesterday at about half past four, I was waiting for the bus outside the library. It was raining, and lots of people were standing under the roof. A woman was talking on her phone, and two children were eating ice cream.', 'Suddenly, a little dog ran into the street. While everyone was shouting, a young man jumped out and picked it up just before a car arrived. The dog’s owner was crying and thanked him again and again. When my bus came, people were still talking about the brave young man.'],
-      checklist: ['I set the scene with at least three past continuous verbs.', 'I use the past simple for the main events.', 'I use when, while or as correctly.', 'I use a time expression (yesterday at …, last …).', 'I use Suddenly to introduce the main event.', 'My account has 70–90 words.'],
+        { q: 'What does the topic sentence tell you?', o: ['A surprise happened.', 'The family moved house.', 'The rain stopped.'], a: 'A surprise happened.', ev: 'Yesterday evening, something unexpected happened in our building.' },
+        { q: 'Which sentence sets the scene (what was happening)?', o: ['It was raining, and my family was having dinner.', 'All the lights went out.', 'Dad opened the door slowly.'], a: 'It was raining, and my family was having dinner.', ev: 'It was raining, and my family was having dinner.' },
+        { q: 'What was Dad doing when they heard the noise?', o: ['looking for a candle', 'opening the door', 'telling a story'], a: 'looking for a candle', ev: 'While my dad was looking for a candle, we heard a strange noise near the door.' },
+        { q: 'What does the closing sentence tell you?', o: ['how the story ended', 'how the story started', 'what the weather was like'], a: 'how the story ended', ev: 'Now the cat lives with us, and its name is Candle.' }] },
+    { id: 'w-task', stage: 'write', type: 'write', tag: 'Writing · task', title: 'Write about ==an unexpected moment==',
+      task: 'Write **one short paragraph** (**70–90 words**) about **an unexpected moment**: something that surprised you or interrupted you.',
+      plan: ['**Topic sentence:** say when and where it happened. *Last …, something unexpected happened …*', '**The scene:** say what was happening (two or three past continuous verbs).', '**The surprise:** say what happened (past simple). *… when …*', '**After that:** say what people did. Use *while* or *as*.', '**Closing sentence:** say how it ended.'],
+      model: ['An unexpected moment', 'Yesterday evening, something unexpected happened in our building. It was raining, and my family was having dinner. My sister was telling us a funny story when all the lights went out. While my dad was looking for a candle, we heard a strange noise near the door. Dad opened the door slowly, and a small, wet cat ran in! My mum dried it with a towel while I was giving it some fish. Now the cat lives with us, and its name is Candle.'],
+      checklist: ['My first sentence says what the paragraph is about.', 'I use two or three past continuous verbs to set the scene.', 'I use the past simple for the main events.', 'I use when, while or as correctly.', 'My last sentence says how it ended.', 'I write one paragraph with 70–90 words.'],
       min: 70, max: 90, draft: true },
 
     /* ---------- REVIEW ---------- */
@@ -311,6 +311,6 @@ window.A2_UNITS[7] = {
         { q: 'What ___ when you heard the news?', o: ['were you doing', 'did you doing', 'you were doing'], a: 'were you doing' },
         { q: 'The children ___ attention, so they didn’t hear the teacher.', o: ['weren’t paying', 'didn’t paying', 'wasn’t paying'], a: 'weren’t paying' }] },
     { id: 'u-wrap', stage: 'review', type: 'wrap', tag: 'Review', title: 'What can you ==do now==?',
-      cando: ['I can make past continuous sentences, negatives, questions and short answers.', 'I can say what I was doing at a particular time in the past.', 'I can use the past continuous with the past simple and when, while, as.', 'I can understand real conversations about what people were doing.', 'I can read accounts of an event and find details.', 'I can describe an incident as a witness and write a short account.'] }
+      cando: ['I can make past continuous sentences, negatives, questions and short answers.', 'I can say what I was doing at a particular time in the past.', 'I can use the past continuous with the past simple and when, while, as.', 'I can understand real conversations about what people were doing.', 'I can read accounts of an event and find details.', 'I can describe an incident as a witness and write a short paragraph about an unexpected moment.'] }
   ]
 };

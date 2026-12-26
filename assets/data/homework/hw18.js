@@ -388,18 +388,22 @@ window.A2_HOMEWORK[18] = {
    "instructions": "Write 80–100 words. Follow the plan and check your work.",
    "auto": false,
    "type": "writing",
-   "task": "You bought something online, but there is a problem with it. Write to the shop, explain the problem and say what you want.",
+   "task": "Write **one short paragraph** (**80–100 words**) about **where you prefer to shop: online or in a shop**. Give two reasons and one example.",
    "plan": [
-    "Say what you bought, when you bought it and how much it cost.",
-    "Explain what is wrong. Is it broken, dirty or the wrong size?",
-    "Say if you want to change it or get a refund. Ask one question."
+    "**Topic sentence:** give your opinion. *I prefer shopping …*",
+    "**Reasons:** write about two of these: prices, time, paying or returning things.",
+    "**Example:** describe one thing you bought this way.",
+    "**The other side:** say one good thing about the other way of shopping.",
+    "**Closing sentence:** give your opinion again in different words."
    ],
    "min": 80,
    "max": 100,
    "checklist": [
+    "My first sentence gives my opinion.",
+    "I gave two reasons and one example.",
     "I used at least five shopping words.",
-    "I used a polite question with can or could.",
-    "I included a greeting and an ending."
+    "I used pay for, take back or get a refund.",
+    "I wrote one paragraph with 80–100 words."
    ]
   },
   {

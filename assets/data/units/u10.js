@@ -9,7 +9,7 @@ window.A2_UNITS[10] = {
   "Form questions and answers with have or has and a past participle.",
   "Talk about experiences and results that matter now.",
   "Find something you and a partner have both done.",
-  "Write a profile about a classmate’s experiences."
+  "Write a short paragraph about new things you have tried."
  ],
  "audio": {
   "a1": {
@@ -79,7 +79,7 @@ window.A2_UNITS[10] = {
    "skill": "writing",
    "icon": "✍️",
    "name": "Writing",
-   "caption": "A short experience profile."
+   "caption": "A short paragraph: new things I have tried."
   },
   {
    "id": "review",
@@ -800,8 +800,7 @@ window.A2_UNITS[10] = {
      "q": "She hasn’t been to ___ yet.",
      "a": "Indonesia"
     }
-   ],
-   "cols": true
+   ]
   },
   {
    "id": "l1-say",
@@ -931,8 +930,7 @@ window.A2_UNITS[10] = {
      ],
      "a": "What she has heard"
     }
-   ],
-   "cols": true
+   ]
   },
   {
    "id": "l2-say",
@@ -1431,54 +1429,53 @@ window.A2_UNITS[10] = {
    "stage": "write",
    "type": "read",
    "title": "Read like a writer",
-   "lead": "Read the model. Find the details you can change in your own text.",
-   "textTitle": "Meet our class baker",
-   "textIcon": "📝",
+   "lead": "Read the model paragraph. Find the topic sentence, the details and the closing sentence.",
+   "textTitle": "New things I have tried",
+   "textIcon": "🛹",
    "numbered": false,
    "text": [
-    "My classmate Hân has tried lots of new things this year. She has learnt to make bread with her grandfather. She has also made a birthday cake for her little brother, but she has never sold a cake.",
-    "We have both baked biscuits for our classmates. I’ve only done it once, but Hân has done it three times. She hasn’t tried making pizza yet. We want to try it together next weekend."
+    "I’ve tried three new things this year, and each one has taught me something. I’ve slept in a tent in my uncle’s garden, and I’ve learnt that I don’t like insects! I’ve also learnt to skateboard. I’ve fallen off many times, but I haven’t stopped. My grandmother has shown me how to make spring rolls, and I’ve already made them twice for my family. I’ve never swum in the sea, so that’s next on my list. Trying new things makes me feel brave."
    ],
    "items": [
     {
-     "q": "Who has taught Hân to bake?",
+     "q": "What does the topic sentence tell you?",
      "o": [
-      "Her grandfather",
-      "Her mother",
-      "A friend"
+      "The number of new things",
+      "The writer’s age",
+      "The best activity"
      ],
-     "a": "Her grandfather",
-     "ev": "My classmate Hân has tried lots of new things this year. She has learnt to make bread with her grandfather."
+     "a": "The number of new things",
+     "ev": "I’ve tried three new things this year, and each one has taught me something."
     },
     {
-     "q": "Hân has earned money from cakes.",
+     "q": "What has the writer done many times?",
+     "o": [
+      "Fallen off a skateboard",
+      "Slept in a tent",
+      "Cooked for the class"
+     ],
+     "a": "Fallen off a skateboard",
+     "ev": "I’ve fallen off many times, but I haven’t stopped."
+    },
+    {
+     "q": "The writer has swum in the sea.",
      "a": "False",
      "o": [
       "True",
       "False"
      ],
      "fixed": true,
-     "ev": "She has also made a birthday cake for her little brother, but she has never sold a cake."
+     "ev": "I’ve never swum in the sea"
     },
     {
-     "q": "What have both pupils made?",
+     "q": "What does the closing sentence describe?",
      "o": [
-      "Biscuits",
-      "Bread",
-      "Birthday cakes"
+      "A feeling",
+      "A new problem",
+      "A past holiday"
      ],
-     "a": "Biscuits",
-     "ev": "We have both baked biscuits for our classmates. I’ve only done it once, but Hân has done it three times."
-    },
-    {
-     "q": "They plan to make pizza together.",
-     "a": "True",
-     "o": [
-      "True",
-      "False"
-     ],
-     "fixed": true,
-     "ev": "She hasn’t tried making pizza yet. We want to try it together next weekend."
+     "a": "A feeling",
+     "ev": "Trying new things makes me feel brave."
     }
    ]
   },
@@ -1486,25 +1483,26 @@ window.A2_UNITS[10] = {
    "id": "w-task",
    "stage": "write",
    "type": "write",
-   "title": "A short experience profile",
-   "task": "Write a short profile of someone you interviewed. Show how your experiences compare.",
+   "title": "Write about new things you have tried",
+   "task": "Write **one short paragraph** (**70–90 words**) about **new things you have tried**. Say how they went and what you haven’t tried yet.",
    "plan": [
-    "Introduce the person.",
-    "Describe two experiences and one thing they haven’t done.",
-    "Say what you have both done and suggest something new."
+    "**Topic sentence:** say how many new things you have tried. *I’ve tried … new things this year.*",
+    "**Details:** describe two experiences. Say how each one went.",
+    "**Not yet:** name one thing you have never done.",
+    "**Closing sentence:** say how new experiences make you feel."
    ],
    "checklist": [
+    "My first sentence gives the topic.",
     "I used has or have with past participles.",
-    "I included never or not yet.",
-    "I made one comparison.",
-    "I checked names and punctuation."
+    "I included never, yet or already.",
+    "My last sentence gives a feeling.",
+    "I wrote one paragraph with 70–90 words."
    ],
    "min": 70,
    "max": 90,
    "model": [
-    "Meet our class baker",
-    "My classmate Hân has tried lots of new things this year. She has learnt to make bread with her grandfather. She has also made a birthday cake for her little brother, but she has never sold a cake.",
-    "We have both baked biscuits for our classmates. I’ve only done it once, but Hân has done it three times. She hasn’t tried making pizza yet. We want to try it together next weekend."
+    "New things I have tried",
+    "I’ve tried three new things this year, and each one has taught me something. I’ve slept in a tent in my uncle’s garden, and I’ve learnt that I don’t like insects! I’ve also learnt to skateboard. I’ve fallen off many times, but I haven’t stopped. My grandmother has shown me how to make spring rolls, and I’ve already made them twice for my family. I’ve never swum in the sea, so that’s next on my list. Trying new things makes me feel brave."
    ],
    "draft": true
   },
@@ -1617,7 +1615,7 @@ window.A2_UNITS[10] = {
     "form questions and answers with have or has and a past participle.",
     "talk about experiences and results that matter now.",
     "find something you and a partner have both done.",
-    "write a profile about a classmate’s experiences."
+    "write a short paragraph about new things you have tried."
    ],
    "extra": "Tell someone at home about one experience you and your partner share."
   }

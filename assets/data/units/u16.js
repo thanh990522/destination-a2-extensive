@@ -9,7 +9,7 @@ window.A2_UNITS[16] = {
   "Use the present simple for timetables and in time clauses.",
   "Use the present continuous for plans you have arranged.",
   "Arrange a meeting around a timetable.",
-  "Write a message to confirm a meeting."
+  "Write a short paragraph about your plans for next week."
  ],
  "audio": {
   "a1": {
@@ -79,7 +79,7 @@ window.A2_UNITS[16] = {
    "skill": "writing",
    "icon": "✍️",
    "name": "Writing",
-   "caption": "A meeting confirmation."
+   "caption": "A short paragraph: my plans for next week."
   },
   {
    "id": "review",
@@ -883,8 +883,7 @@ window.A2_UNITS[16] = {
      "fixed": true,
      "why": "She says **Well, maybe next time**."
     }
-   ],
-   "cols": "slide"
+   ]
   },
   {
    "id": "l1-say",
@@ -1029,8 +1028,7 @@ window.A2_UNITS[16] = {
      "a": "miss",
      "why": "She says **Don’t miss it then!**"
     }
-   ],
-   "cols": "slide"
+   ]
   },
   {
    "id": "l2-say",
@@ -1567,56 +1565,53 @@ window.A2_UNITS[16] = {
    "stage": "write",
    "type": "read",
    "title": "Read like a writer",
-   "lead": "Read the model. Find the details you can change in your own text.",
-   "textTitle": "Poster meeting on Tuesday",
-   "textIcon": "📝",
+   "lead": "Read the model paragraph. Find the topic sentence, the details and the closing sentence.",
+   "textTitle": "My plans for next week",
+   "textIcon": "📅",
    "numbered": false,
    "text": [
-    "Hi Lan,",
-    "This message is to confirm our poster meeting. We’re meeting on Tuesday at a quarter to five outside the library. My English class finishes at half past four, so I won’t be late. The library closes at six, so we have more than an hour.",
-    "I’m bringing some coloured pens and the text. Can you bring the photos? I’ll call you as soon as I leave my class. Please text me if the time doesn’t suit you.",
-    "See you then, Nam"
+    "Next week is full of plans, and I’ve written them all in my notebook. On Monday, I’m meeting my project group at the library. It closes at six, so we’re starting at half past four. On Wednesday, I’m playing in a chess competition. The first game begins at two, and my dad is driving me there as soon as I finish school. On Saturday, my cousins are visiting us. Their train arrives at ten, and we’re having lunch before we go to the cinema. I can’t wait for Monday!"
    ],
    "items": [
     {
-     "q": "What time are they meeting?",
+     "q": "What does the topic sentence tell you?",
      "o": [
-      "4.45",
-      "4.30",
-      "6.00"
+      "The writer has a busy week",
+      "The writer has lost a notebook",
+      "The writer needs a holiday"
      ],
-     "a": "4.45",
-     "ev": "We’re meeting on Tuesday at a quarter to five outside the library."
+     "a": "The writer has a busy week",
+     "ev": "Next week is full of plans, and I’ve written them all in my notebook."
     },
     {
-     "q": "Why can’t they start earlier?",
+     "q": "Why is the group starting at half past four?",
      "o": [
-      "Nam has a class",
-      "The library is closed",
-      "Lan is busy"
+      "The library closes at six",
+      "The game begins at two",
+      "The train arrives at ten"
      ],
-     "a": "Nam has a class",
-     "ev": "My English class finishes at half past four, so I won’t be late."
+     "a": "The library closes at six",
+     "ev": "It closes at six, so we’re starting at half past four."
     },
     {
-     "q": "What does Nam want Lan to bring?",
+     "q": "Which part is a timetable, not a personal plan?",
      "o": [
-      "The photos",
-      "The pens",
-      "The text"
+      "Their train arrives at ten",
+      "My cousins are visiting us",
+      "We’re having lunch"
      ],
-     "a": "The photos",
-     "ev": "Can you bring the photos?"
+     "a": "Their train arrives at ten",
+     "ev": "Their train arrives at ten"
     },
     {
-     "q": "When is Nam going to call Lan?",
+     "q": "How does the writer feel at the end?",
      "o": [
-      "After his class",
-      "Before his class",
-      "At six"
+      "Excited",
+      "Worried",
+      "Tired"
      ],
-     "a": "After his class",
-     "ev": "I’ll call you as soon as I leave my class."
+     "a": "Excited",
+     "ev": "I can’t wait for Monday!"
     }
    ]
   },
@@ -1624,27 +1619,26 @@ window.A2_UNITS[16] = {
    "id": "w-task",
    "stage": "write",
    "type": "write",
-   "title": "A meeting confirmation",
-   "task": "Write a message to confirm a meeting with a classmate. Give the plan, explain the times and say what each person is bringing.",
+   "title": "Write about your plans for next week",
+   "task": "Write **one short paragraph** (**70–90 words**) about **your plans for next week**. Include two plans you have arranged and one timetable.",
    "plan": [
-    "Say the day, the time and the place.",
-    "Explain why this time is good. Use one timetable fact.",
-    "Say who is bringing what and ask for a reply."
+    "**Topic sentence:** say what kind of week it is. *Next week is …*",
+    "**Plans:** describe two arrangements. Say when, where and who with.",
+    "**Times:** use one timetable. *It opens / starts / arrives at …*",
+    "**Closing sentence:** say how you feel about next week."
    ],
    "checklist": [
-    "I used the present continuous for our plan.",
+    "My first sentence gives the topic.",
+    "I used the present continuous for my plans.",
     "I used the present simple for the timetable.",
-    "I didn’t use will after when, before or as soon as.",
-    "I asked for a reply."
+    "I used the present simple after when, before, after or as soon as.",
+    "I wrote one paragraph with 70–90 words."
    ],
    "min": 70,
    "max": 90,
    "model": [
-    "A meeting confirmation",
-    "Hi Lan,",
-    "This message is to confirm our poster meeting. We’re meeting on Tuesday at a quarter to five outside the library. My English class finishes at half past four, so I won’t be late. The library closes at six, so we have more than an hour.",
-    "I’m bringing some coloured pens and the text. Can you bring the photos? I’ll call you as soon as I leave my class. Please text me if the time doesn’t suit you.",
-    "See you then, Nam"
+    "My plans for next week",
+    "Next week is full of plans, and I’ve written them all in my notebook. On Monday, I’m meeting my project group at the library. It closes at six, so we’re starting at half past four. On Wednesday, I’m playing in a chess competition. The first game begins at two, and my dad is driving me there as soon as I finish school. On Saturday, my cousins are visiting us. Their train arrives at ten, and we’re having lunch before we go to the cinema. I can’t wait for Monday!"
    ],
    "draft": true
   },
@@ -1757,7 +1751,7 @@ window.A2_UNITS[16] = {
     "use the present simple for timetables and in time clauses.",
     "use the present continuous for plans you have arranged.",
     "arrange a meeting around a timetable.",
-    "write a message to confirm a meeting."
+    "write a short paragraph about your plans for next week."
    ],
    "extra": "Look at your week. Tell a friend about two plans you have arranged and two timetables you must follow."
   }

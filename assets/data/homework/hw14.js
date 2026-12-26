@@ -391,18 +391,22 @@ window.A2_HOMEWORK[14] = {
    "instructions": "Write 80–100 words. Follow the plan and check your work.",
    "auto": false,
    "type": "writing",
-   "task": "Write to the school office about something you lost. Ask how to get it back.",
+   "task": "Write **one short paragraph** (**80–100 words**) about **sharing things in your family**. What do you share? What is only yours?",
    "plan": [
-    "Give the last time and place you saw it.",
-    "Describe the object and an identifying detail.",
-    "Say who can collect it and ask a question."
+    "**Topic sentence:** say if your family shares a lot. *In my family, we share …*",
+    "**Ours:** describe two things you all use. Say who looks after them.",
+    "**Mine, his or hers:** name one thing you don’t share and say why.",
+    "**An example:** write about something funny or difficult that happened.",
+    "**Closing sentence:** give your opinion about sharing."
    ],
    "min": 80,
    "max": 100,
    "checklist": [
-    "I used a possessive determiner and a possessive pronoun.",
+    "My first sentence gives the topic.",
+    "I used mine, his, hers, ours or theirs without a noun.",
+    "I used its and it’s correctly.",
     "My pronouns refer to clear nouns.",
-    "I included useful contact instructions."
+    "I wrote one paragraph with 80–100 words."
    ]
   },
   {

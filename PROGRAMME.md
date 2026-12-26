@@ -16,10 +16,10 @@ Teach the whole grammar of the Unit first from the book’s theory page (sentenc
 Book review exercises only, quoted exactly and numbered as in the book (Review 1: A–F, questions 1–50, pp. 16–17). The vocabulary exercises come first and are followed by **three extra challenge exercises for vocabulary** (word families in a text, tricky-word multiple choice, key-word sentence transformation); then the grammar exercises, followed by **three extra challenge exercises for grammar** (simple or continuous text, error correction, question formation). No skills block. Homework has two auto-checked parts only: **50 vocabulary questions** and **50 grammar questions**, grouped in labelled sections. Reviews keep the book’s order: Review 2 starts with grammar (A–B) and then vocabulary (C–F), so its grammar extra comes first. Review 3 (pp. 40–41) starts with vocabulary (A–C) followed by grammar (D–F). Its 44 questions carry 50 marks because questions 13–18 earn two marks each. The Finish card totals the book answers separately from the six extra exercises. Review 4 (pp. 52–53) starts with grammar (A–B) followed by vocabulary (C–F), with three extra challenges per section. Each of its 50 book answers earns one mark. Reviews 5 (pp. 64–65) and 6 (pp. 76–77) place all vocabulary exercises first, then all grammar exercises. The book prints some vocabulary exercises after the grammar (E in Review 5, E–F in Review 6); they keep their question numbers. Each Review has 42 questions and 50 marks: questions 35–42 in Review 5 and 21–28 in Review 6 earn two marks each. Reviews use the numbers 101–114 inside the site (Review 1 = 101).
 
 ### Skills
-- **Listening**: a real recording on the closest topic (checked script and audio). Key words are taught first on flip cards; then one detail task and a speaking follow-up with suggested structures. Task types vary across a Unit (note completion, True/False, multiple choice, “Who…?”).
+- **Listening**: a real recording on the closest topic (checked script and audio). Key words are taught first on flip cards; then one detail task and a speaking follow-up with suggested structures. Task types vary across a Unit (note completion, True/False, multiple choice, “Who…?”). The card shows only one small play button in the top corner. The questions fill the space below it in two columns (one column on a phone).
 - **Reading**: two original texts, easier → harder (A2, then A2+/B1), each with its own pre-reading words and a **different detail question type** (Unit 1: True/False, note completion; Unit 2: “Who…?” matching, True/False/Not given; Unit 3: multiple choice, short answers; Unit 4: correct the wrong word, which paragraph; Unit 5: multiple choice, summary completion; Unit 6: match people to notices, multiple choice). Showing an answer highlights the evidence in the text.
 - **Speaking**: phrase flip cards + two-column tap-to-match responses, an information gap (Unit 1: map, Unit 2: spot the difference, Unit 3: family tree), and a role play with a clear outcome, timer and optional recording.
-- **Writing**: a model text with analysis questions (evidence highlighted), a plan, draft area with word count, checklist and download.
+- **Writing**: always **one short paragraph** about the topic of the Unit. Students study a model paragraph (questions about the topic sentence, the details and the closing sentence, with the evidence highlighted), then follow a plan with sentence starters. They have a draft area with a word count, a checklist and a download button.
 - **Review**: ten-question Unit check, can-do list and homework.
 
 ## Standard learning sequence
@@ -34,7 +34,7 @@ Book review exercises only, quoted exactly and numbered as in the book (Review 1
 | Listening 2: My Hometown | Pre: flip words → While: details → Post: speaking |
 | Reading: My street | Text 1 (A2): True/False · Text 2 (A2+/B1): note completion |
 | Speaking: Meet a neighbour | Pre: phrases · match → information gap → role play |
-| Writing: A welcome message | Pre: model text → task |
+| Writing: My neighbourhood | Pre: model paragraph → task: one short paragraph |
 | Review | Unit check · can-do and homework |
 
 **Unit 2 · grammar (32 slides)**
@@ -48,7 +48,7 @@ Book review exercises only, quoted exactly and numbered as in the book (Review 1
 | Listening 3: It smells great! | Pre: flip words → While: multiple choice → Post: describe a dish (sense verbs) |
 | Reading: At home this week | Text 1 (A2): family group chat, “Who…?” · Text 2 (A2+/B1): blog post, True/False/Not given |
 | Speaking: A video call | Pre: phrases · match → spot the difference (6 differences) → role play |
-| Writing: A live update | Pre: model text → task |
+| Writing: My home right now | Pre: model paragraph → task: one short paragraph |
 | Review | Unit check · can-do and homework |
 
 **Unit 3 · vocabulary (43 slides)**
@@ -65,7 +65,7 @@ Book review exercises only, quoted exactly and numbered as in the book (Review 1
 | Listening 2: Parents’ jobs | Pre: flip words → While: note completion → Post: speaking |
 | Reading: Family and neighbours | Text 1 (A2): profile, multiple choice · Text 2 (A2+/B1): article, short answers (max. three words) |
 | Speaking: Someone special | Pre: phrases · match → family-tree information gap → role play |
-| Writing: A profile | Pre: model text → task |
+| Writing: A person who matters to me | Pre: model paragraph → task: one short paragraph |
 | Review | Unit check · can-do and homework |
 
 **Unit 4 · grammar (33 slides)**
@@ -78,7 +78,7 @@ Book review exercises only, quoted exactly and numbered as in the book (Review 1
 | Listening 3: Old friends | Pre: flip words → While: True/False → Post: speaking |
 | Reading: Days to remember | Text 1 (A2): diary, correct the wrong word · Text 2 (A2+/B1): blog, which paragraph? |
 | Speaking: Tell the story | Pre: sequencers · match → “Two Saturdays” information gap → tell a memorable day |
-| Writing: A diary entry | Pre: model text → task |
+| Writing: A memorable day | Pre: model paragraph → task: one short paragraph |
 
 **Unit 5 · grammar (33 slides)**
 
@@ -90,7 +90,7 @@ Book review exercises only, quoted exactly and numbered as in the book (Review 1
 | Listening 3: A special weekend | Pre: flip words → While: multiple choice → Post: speaking |
 | Reading: Good news stories | Text 1 (A2): magazine interview, multiple choice · Text 2 (A2+/B1): news story, summary completion |
 | Speaking: Interview | Pre: interview phrases · match → “The missing cake” information gap → interview a partner and report |
-| Writing: An interview summary | Pre: model text → task |
+| Writing: My last weekend | Pre: model paragraph → task: one short paragraph |
 
 **Unit 6 · vocabulary (41 slides)**
 
@@ -105,7 +105,7 @@ Book review exercises only, quoted exactly and numbered as in the book (Review 1
 | Listening 2: Films, books and concerts | Pre: flip words → While: True/False → Post: speaking |
 | Reading: What’s on? | Text 1 (A2): four notices, match people to notices · Text 2 (B1): article, multiple choice |
 | Speaking: Choose together | Pre: suggesting phrases · match → weekend-planner information gap → plan a weekend |
-| Writing: A recommendation | Pre: model text → task |
+| Writing: My favourite free-time activity | Pre: model paragraph → task: one short paragraph |
 
 **Unit 7 · grammar (32 slides)**
 
@@ -117,7 +117,7 @@ Book review exercises only, quoted exactly and numbered as in the book (Review 1
 | Listening 3: Why didn’t you text back? | Pre: flip words → While: multiple choice → Post: speaking |
 | Reading: When it happened | Text 1 (A2): four storm posts, who was it? · Text 2 (A2+/B1): eyewitness report, short answers |
 | Speaking: The witness | Pre: witness phrases · match → “The missing phone” information gap → police interview |
-| Writing: An incident account | Pre: model text → task |
+| Writing: An unexpected moment | Pre: model paragraph → task: one short paragraph |
 
 **Unit 8 · grammar (32 slides)**
 
@@ -129,7 +129,7 @@ Book review exercises only, quoted exactly and numbered as in the book (Review 1
 | Listening 3: Likes and dislikes | Pre: flip words → While: Meg, Todd or both? → Post: love / hate / don’t mind + -ing |
 | Reading: New challenges | Text 1 (A2): climbing-wall rules, yes / no · Text 2 (A2+/B1): 30-day swimming challenge blog, multiple choice |
 | Speaking: Teach me! | Pre: instruction phrases · match → teach-and-check gap → explain a skill |
-| Writing: A how-to guide | Pre: model text → task |
+| Writing: Learning something new | Pre: model paragraph → task: one short paragraph |
 
 **Unit 9 · vocabulary (42 slides)**
 
@@ -144,35 +144,60 @@ Book review exercises only, quoted exactly and numbered as in the book (Review 1
 | Listening 2: Netball | Pre: flip words → While: fact-file completion → Post: explain a sport |
 | Reading: Clubs and champions | Text 1 (A2): sports-centre leaflet, True/False · Text 2 (A2+/B1): athlete’s story, sentence completion |
 | Speaking: Find a club | Pre: recommending phrases · match → club-finder gap → recommend a club |
-| Writing: A club invitation | Pre: model text → task |
+| Writing: My favourite sport | Pre: model paragraph → task: one short paragraph |
 
 **Units 10–14 and Review 4**
 
 | Unit | Book | Listening | Reading | Speaking → writing |
 | --- | --- | --- | --- | --- |
-| 10 · 30 slides | Present perfect 1, A–F | Travel and food experiences | A challenge list and a photo exhibition | Find shared experiences → write a classmate profile |
-| 11 · 30 slides | Present perfect 2, A–F | A missing colleague and an unfinished report | A school radio update and swimming progress notes | Interview a partner for news → report on a project |
-| 12 · 43 slides | Schools, A–I | A helpful teacher and Cat’s school memories | Field lab instructions and a class routine | Negotiate a timetable → propose a school day |
+| 10 · 30 slides | Present perfect 1, A–F | Travel and food experiences | A challenge list and a photo exhibition | Find shared experiences → a paragraph: new things I have tried |
+| 11 · 30 slides | Present perfect 2, A–F | A missing colleague and an unfinished report | A school radio update and swimming progress notes | Interview a partner for news → a paragraph: how my school has changed |
+| 12 · 43 slides | Schools, A–I | A helpful teacher and Cat’s school memories | Field lab instructions and a class routine | Negotiate a timetable → a paragraph: my ideal school |
 | Review 4 · 14 slides | A–B, then C–F | — | — | 50 book questions, 60 additional questions, 100 homework questions |
-| 13 · 30 slides | Will and be going to, A–F | A picnic and a camping trip | A group chat and a birthday checklist | Negotiate a weekend outing → send an invitation with a backup plan |
-| 14 · 31 slides | Pronouns and possessive determiners, A–G | A jacket, keys and a wallet | A found-item notice and a story about two caps | Run a lost-property desk → write a notice with a private ownership check |
+| 13 · 30 slides | Will and be going to, A–F | A picnic and a camping trip | A group chat and a birthday checklist | Negotiate a weekend outing → a paragraph: my plans for the next holiday |
+| 14 · 31 slides | Pronouns and possessive determiners, A–G | A jacket, keys and a wallet | A found-item notice and a story about two caps | Run a lost-property desk → a paragraph: something special that is mine |
 
 **Units 15–18 and Reviews 5–6**
 
 | Unit | Book | Listening | Reading | Speaking → writing |
 | --- | --- | --- | --- | --- |
-| 15 · 43 slides | Work, A–I | Two people’s jobs and a new job | Four job adverts and a night baker’s day | Choose a job for a friend, weekend job interview → write a job enquiry |
+| 15 · 43 slides | Work, A–I | Two people’s jobs and a new job | Four job adverts and a night baker’s day | Choose a job for a friend, weekend job interview → a paragraph: a job that suits me |
 | Review 5 · 13 slides | A, B and E, then C–D | — | — | 42 book questions (50 marks), 60 additional questions, 100 homework questions |
-| 16 · 30 slides | Present simple and present continuous for the future, A–F | Dinner plans and bus times | An Open Day programme and Saturday messages | Find an hour for a poster, plan a trip around bus times → confirm a meeting |
-| 17 · 31 slides | Modal verbs, A–G | Feeling sick and a summer camp job | Swimming-pool rules and an advice page | Ask about museum rules, run an advice desk → write an advice message |
-| 18 · 44 slides | Shopping, A–K | Buying things for the kitchen and ordering at a café | A product page with a receipt and a second-hand bike story | Choose a gift, buy something and solve a problem → write a product enquiry |
+| 16 · 30 slides | Present simple and present continuous for the future, A–F | Dinner plans and bus times | An Open Day programme and Saturday messages | Find an hour for a poster, plan a trip around bus times → a paragraph: my plans for next week |
+| 17 · 31 slides | Modal verbs, A–G | Feeling sick and a summer camp job | Swimming-pool rules and an advice page | Ask about museum rules, run an advice desk → a paragraph: rules that help us at school |
+| 18 · 44 slides | Shopping, A–K | Buying things for the kitchen and ordering at a café | A product page with a receipt and a second-hand bike story | Choose a gift, buy something and solve a problem → a paragraph: a useful thing I bought |
 | Review 6 · 14 slides | A, B, E and F, then C–D | — | — | 42 book questions (50 marks), 60 additional questions, 100 homework questions |
 
-Each new Unit has two classroom recordings, two different homework recordings and two original classroom readings. Each writing model is followed by a 70–90 word task. Homework includes 37 automatically marked answers, an 80–100 word text and a one-minute recording.
+Each new Unit has two classroom recordings, two different homework recordings and two original classroom readings. Each model paragraph is followed by a 70–90 word paragraph task. Homework includes 37 automatically marked answers, an 80–100 word paragraph and a one-minute recording.
+
+## Paragraph topics
+
+Every writing task is one short paragraph about the topic of the Unit. The numbers are word limits. Units 19–42 will follow the same rule (see the writing column in the full Unit map).
+
+| Unit | In the lesson | Homework | Type of paragraph |
+| --- | --- | --- | --- |
+| 1 | My neighbourhood (80–100) | My typical day (60–80) | Description |
+| 2 | My home right now (60–80) | A family photo (60–80) | Description |
+| 3 | A person who matters to me (80–100) | My family (80–100) | Description |
+| 4 | A memorable day (70–90) | A day when I helped someone (80–100) | Story |
+| 5 | My last weekend (70–90) | A trip I remember (80–100) | Story |
+| 6 | My favourite free-time activity (70–90) | Why hobbies are good for us (80–100) | Reasons, then opinion |
+| 7 | An unexpected moment (70–90) | A rainy day (80–100) | Story |
+| 8 | Learning something new (70–90) | A great first week at school (80–100) | How to do something |
+| 9 | My favourite sport (70–90) | Why sport is good for us (80–100) | Reasons, then opinion |
+| 10 | New things I have tried (70–90) | Something I have never done (80–100) | Experiences |
+| 11 | How my school has changed (70–90) | How I have changed this year (80–100) | Changes |
+| 12 | My ideal school (70–90) | My favourite subject (80–100) | Description with reasons |
+| 13 | My plans for the next holiday (70–90) | My life in twenty years (80–100) | Plans and predictions |
+| 14 | Something special that is mine (70–90) | Sharing things at home (80–100) | Description |
+| 15 | A job that suits me (70–90) | A person with an interesting job (80–100) | Reasons, then description |
+| 16 | My plans for next week (70–90) | A day trip next month (80–100) | Plans |
+| 17 | Rules that help us at school (70–90) | How to stay healthy (80–100) | Opinion, then advice |
+| 18 | A useful thing I bought (70–90) | Shopping online or in a shop? (80–100) | Story, then opinion |
 
 ## Homework
 
-Six parts per Unit: four auto-checked parts (vocabulary, grammar or word formation, a second real recording, an original B1–B1+ reading with detail questions incl. True/False/Not given and evidence highlighting) with a pass mark per part (default 80%, retries allowed, answers open after passing or three tries), one writing task sent to the teacher and one voice note. Results go to the teacher’s Google Sheet.
+Six parts per Unit: four auto-checked parts (vocabulary, grammar or word formation, a second real recording, an original B1–B1+ reading with detail questions incl. True/False/Not given and evidence highlighting) with a pass mark per part (default 80%, retries allowed, answers open after passing or three tries), one short paragraph sent to the teacher and one voice note. Results go to the teacher’s Google Sheet.
 
 ## Full Unit map
 
@@ -180,48 +205,48 @@ The interactive Programme page contains the complete mapping of book focus, lang
 
 | Unit | Source focus | Context | Reading | Listening topic | Speaking outcome | Writing outcome |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Present simple, there is / there are, it’s | My day, my neighbourhood | A welcome message | ELLLO Views 1554 My Day + 1571 My Hometown (verified) | Meet a neighbour and agree on a plan | A friendly welcome message |
-| 2 | Present continuous, stative verbs | Life at home right now | A family group chat | ELLLO Sound Grammar A2-03 (Family), One Minute English A2-042, Sound Grammar A2-21 (verified) | Describe a scene and find differences | A live update to a friend |
-| 3 | Family and friends | People who matter | A personal profile | ELLLO Views 1467 My English Family + Sound Grammar A2-01 Parents (verified) | Introduce a relative and ask about a friend | A friend or family profile |
-| 4 | Past simple 1 | A memorable day | A short diary entry | A past day or weekend | Tell a simple story in order | A diary entry |
-| 5 | Past simple 2 | What happened? | A short interview | Past events and questions | Interview someone about last weekend | An interview summary |
-| 6 | Leisure time | An enjoyable weekend | Weekend activity notices | Hobbies and free time | Choose an activity together | A weekend recommendation |
-| 7 | Past continuous | An unexpected interruption | An eyewitness account | An interrupted activity | Explain what was happening | A short incident account |
-| 8 | Imperative, infinitive, -ing form | Trying something new | A simple how-to guide | Instructions for an everyday task | Explain a task and check understanding | A short instruction guide |
-| 9 | Sport | A club for everyone | A sports-club leaflet | Sport habits and preferences | Recommend a suitable sports club | A club invitation |
-| 10 | Present perfect 1 | Things I have done | A personal experiences list | Life experiences | Find shared experiences | A short experience profile |
-| 11 | Present perfect 2 | Recent changes | A progress update | Recent achievements or changes | Exchange news and ask follow-ups | A progress update |
-| 12 | Schools | A better place to learn | A school information page | School life and learning routines | Plan an ideal school day | A school-day proposal |
-| 13 | will and be going to | Plans and predictions | Messages about weekend plans | Intentions and decisions | Agree on a weekend plan | A plan with simple predictions |
-| 14 | Pronouns and possessive determiners | Whose is it? | A lost-property notice | People and their belongings | Solve a lost-property problem | A lost-property message |
-| 15 | Work | A job that suits me | Short job advertisements | Work routines and job preferences | Choose a suitable job and explain why | A simple job enquiry |
-| 16 | Present simple and present continuous for the future | A plan that works | An event schedule and messages | Arrangements and timetables | Arrange a meeting around a timetable | A meeting confirmation |
-| 17 | Modal verbs | Everyday rules and advice | A rules and advice page | Everyday problems and suggestions | Give advice and discuss rules | A short advice message |
-| 18 | Shopping | A useful purchase | Product information and receipts | A shop conversation | Ask for information and make a purchase | A product enquiry |
-| 19 | The passive | How everyday things are made | A short product-process text | A simple process description | Explain a familiar process | A short process description |
-| 20 | Articles | Finding the right place | A local visitor guide | Places and first/subsequent mentions | Describe a route and identify a place | A short visitor guide |
-| 21 | Customs and traditions | A celebration to share | A celebration invitation | A personal account of a tradition | Explain a familiar celebration | A celebration invitation |
-| 22 | Countable and uncountable nouns 1 | Food for a small gathering | A simple shopping list and recipe | Food quantities | Plan what to buy | A shopping plan |
-| 23 | Countable and uncountable nouns 2 | Enough for everyone | Catering options | Quantities and needs | Compare needs and agree on supplies | A supply request |
-| 24 | Fashion | Clothes for the occasion | A clothing description | Clothes and preferences | Choose an outfit and explain it | An outfit recommendation |
-| 25 | Comparatives | Which option suits us? | Two place or product descriptions | Comparing everyday options | Compare two choices and agree | A comparison message |
-| 26 | Superlatives | The best choice | Three short reviews | Favourite places and reasons | Choose the best option from three | A short review |
-| 27 | Places | A neighbourhood guide | A neighbourhood guide | Places and local facilities | Recommend places to a visitor | A local guide |
-| 28 | Adverbs | How we do things | A description of someone’s habits | How people do everyday activities | Describe habits and explain preferences | A habits profile |
-| 29 | Prepositions of place, movement and time | Getting there on time | A map description and event notice | Directions and meeting times | Give directions and confirm a meeting | Directions in a message |
-| 30 | Travel | A journey together | A travel information page | Travel arrangements or problems | Handle a travel situation | A travel enquiry or update |
-| 31 | First conditional | If things change | A plan with alternatives | Plans and likely problems | Make a practical backup plan | A plan with conditions |
-| 32 | Second conditional | A different life | A short hypothetical interview | Imagined choices | Discuss what you would do and why | A personal hypothetical response |
-| 33 | Health and fitness | Feeling better | Simple health and fitness advice | Health habits or a consultation | Describe a problem and agree on advice | A healthy-routine plan |
-| 34 | so and such, either and neither | Shared tastes | Messages about likes and dislikes | Opinions and shared preferences | Find shared tastes and choose an activity | A message about shared interests |
-| 35 | Question tags | Checking what we know | A short dialogue | Checking and confirming information | Confirm details politely | A conversation script |
-| 36 | Technology | Helpful everyday technology | A simple device guide | Technology habits and problems | Explain a problem and offer help | A help request |
-| 37 | Relative pronouns and relative clauses | People, places and things | Descriptions for a guessing game | Descriptions and identifying details | Describe something for a partner to identify | A clear descriptive paragraph |
-| 38 | Past perfect | Before that happened | A short story with a cause | Events in chronological order | Explain what had happened earlier | A short past-event story |
-| 39 | Nature | Time outdoors | A nature-visit guide | An outdoor place or experience | Plan a nature visit | An outdoor recommendation |
-| 40 | Reported speech | Passing on a message | An exchange of messages | Messages to relay | Pass on a message accurately | A reported message |
-| 41 | Tenses: revision | My life, then and now | A life-story profile | Past, present and future experiences | Complete a life-story interview | A personal profile across time |
-| 42 | Global problems | A small action that helps | A simple awareness text | A problem and practical action | Agree on a realistic class action | A short awareness message |
+| 1 | Present simple, there is / there are, it’s | My day, my neighbourhood | A welcome message | ELLLO Views 1554 My Day + 1571 My Hometown (verified) | Meet a neighbour and agree on a plan | A short paragraph: my neighbourhood |
+| 2 | Present continuous, stative verbs | Life at home right now | A family group chat | ELLLO Sound Grammar A2-03 (Family), One Minute English A2-042, Sound Grammar A2-21 (verified) | Describe a scene and find differences | A short paragraph: my home right now |
+| 3 | Family and friends | People who matter | A personal profile | ELLLO Views 1467 My English Family + Sound Grammar A2-01 Parents (verified) | Introduce a relative and ask about a friend | A short paragraph: a person who matters to me |
+| 4 | Past simple 1 | A memorable day | A short diary entry | A past day or weekend | Tell a simple story in order | A short paragraph: a memorable day |
+| 5 | Past simple 2 | What happened? | A short interview | Past events and questions | Interview someone about last weekend | A short paragraph: my last weekend |
+| 6 | Leisure time | An enjoyable weekend | Weekend activity notices | Hobbies and free time | Choose an activity together | A short paragraph: my favourite free-time activity |
+| 7 | Past continuous | An unexpected interruption | An eyewitness account | An interrupted activity | Explain what was happening | A short paragraph: an unexpected moment |
+| 8 | Imperative, infinitive, -ing form | Trying something new | A simple how-to guide | Instructions for an everyday task | Explain a task and check understanding | A short paragraph: learning something new |
+| 9 | Sport | A club for everyone | A sports-club leaflet | Sport habits and preferences | Recommend a suitable sports club | A short paragraph: my favourite sport |
+| 10 | Present perfect 1 | Things I have done | A personal experiences list | Life experiences | Find shared experiences | A short paragraph: new things I have tried |
+| 11 | Present perfect 2 | Recent changes | A progress update | Recent achievements or changes | Exchange news and ask follow-ups | A short paragraph: how my school has changed |
+| 12 | Schools | A better place to learn | A school information page | School life and learning routines | Plan an ideal school day | A short paragraph: my ideal school |
+| 13 | will and be going to | Plans and predictions | Messages about weekend plans | Intentions and decisions | Agree on a weekend plan | A short paragraph: my plans for the next holiday |
+| 14 | Pronouns and possessive determiners | Whose is it? | A lost-property notice | People and their belongings | Solve a lost-property problem | A short paragraph: something special that is mine |
+| 15 | Work | A job that suits me | Short job advertisements | Work routines and job preferences | Choose a suitable job and explain why | A short paragraph: a job that suits me |
+| 16 | Present simple and present continuous for the future | A plan that works | An event schedule and messages | Arrangements and timetables | Arrange a meeting around a timetable | A short paragraph: my plans for next week |
+| 17 | Modal verbs | Everyday rules and advice | A rules and advice page | Everyday problems and suggestions | Give advice and discuss rules | A short paragraph: rules that help us at school |
+| 18 | Shopping | A useful purchase | Product information and receipts | A shop conversation | Ask for information and make a purchase | A short paragraph: a useful thing I bought |
+| 19 | The passive | How everyday things are made | A short product-process text | A simple process description | Explain a familiar process | A short paragraph: how something is made |
+| 20 | Articles | Finding the right place | A local visitor guide | Places and first/subsequent mentions | Describe a route and identify a place | A short paragraph: a place in my town that visitors should see |
+| 21 | Customs and traditions | A celebration to share | A celebration invitation | A personal account of a tradition | Explain a familiar celebration | A short paragraph: a celebration I love |
+| 22 | Countable and uncountable nouns 1 | Food for a small gathering | A simple shopping list and recipe | Food quantities | Plan what to buy | A short paragraph: a meal I like to make for friends |
+| 23 | Countable and uncountable nouns 2 | Enough for everyone | Catering options | Quantities and needs | Compare needs and agree on supplies | A short paragraph: a party with enough for everyone |
+| 24 | Fashion | Clothes for the occasion | A clothing description | Clothes and preferences | Choose an outfit and explain it | A short paragraph: my favourite clothes |
+| 25 | Comparatives | Which option suits us? | Two place or product descriptions | Comparing everyday options | Compare two choices and agree | A short paragraph: which of two places is better for a day out |
+| 26 | Superlatives | The best choice | Three short reviews | Favourite places and reasons | Choose the best option from three | A short paragraph: the best place in my town |
+| 27 | Places | A neighbourhood guide | A neighbourhood guide | Places and local facilities | Recommend places to a visitor | A short paragraph: a good neighbourhood for visitors |
+| 28 | Adverbs | How we do things | A description of someone’s habits | How people do everyday activities | Describe habits and explain preferences | A short paragraph: how I do things every day |
+| 29 | Prepositions of place, movement and time | Getting there on time | A map description and event notice | Directions and meeting times | Give directions and confirm a meeting | A short paragraph: my way to school |
+| 30 | Travel | A journey together | A travel information page | Travel arrangements or problems | Handle a travel situation | A short paragraph: a journey I remember |
+| 31 | First conditional | If things change | A plan with alternatives | Plans and likely problems | Make a practical backup plan | A short paragraph: what I will do if my plan changes |
+| 32 | Second conditional | A different life | A short hypothetical interview | Imagined choices | Discuss what you would do and why | A short paragraph: my life in a different place |
+| 33 | Health and fitness | Feeling better | Simple health and fitness advice | Health habits or a consultation | Describe a problem and agree on advice | A short paragraph: a healthy routine |
+| 34 | so and such, either and neither | Shared tastes | Messages about likes and dislikes | Opinions and shared preferences | Find shared tastes and choose an activity | A short paragraph: what my friend and I have in common |
+| 35 | Question tags | Checking what we know | A short dialogue | Checking and confirming information | Confirm details politely | A short paragraph: a classmate I know well |
+| 36 | Technology | Helpful everyday technology | A simple device guide | Technology habits and problems | Explain a problem and offer help | A short paragraph: a useful app or device |
+| 37 | Relative pronouns and relative clauses | People, places and things | Descriptions for a guessing game | Descriptions and identifying details | Describe something for a partner to identify | A short paragraph: a person I admire |
+| 38 | Past perfect | Before that happened | A short story with a cause | Events in chronological order | Explain what had happened earlier | A short paragraph: a day that went wrong |
+| 39 | Nature | Time outdoors | A nature-visit guide | An outdoor place or experience | Plan a nature visit | A short paragraph: a day in nature |
+| 40 | Reported speech | Passing on a message | An exchange of messages | Messages to relay | Pass on a message accurately | A short paragraph: good advice that someone gave me |
+| 41 | Tenses: revision | My life, then and now | A life-story profile | Past, present and future experiences | Complete a life-story interview | A short paragraph: my life, then and now |
+| 42 | Global problems | A small action that helps | A simple awareness text | A problem and practical action | Agree on a realistic class action | A short paragraph: a small action that helps my town |
 
 ## Reviews and checks
 

@@ -43,7 +43,7 @@
 
   function render() {
     const s = slides[cur];
-    document.querySelectorAll('[data-player] audio').forEach(a => a.pause());
+    A2.hush();
     let html, sk;
     if (s.divider) { sk = s.divider.skill; html = `<div class="slide divider-slide sk-${sk}">${A2.renderDivider(s.divider, U)}${foot()}</div>`; }
     else {
@@ -67,11 +67,11 @@
       /* reading: the text and the questions fit (and scroll) separately, so the passage stays large */
       inner.style.zoom = 1; split.style.height = body.clientHeight - 4 + 'px';
       const fitCol = (col, max, min) => { let z = max; col.style.zoom = z; while (col.scrollHeight > col.clientHeight + 1 && z > min) { z -= 0.02; col.style.zoom = z; } col.scrollTop = 0; };
-      fitCol(split.querySelector('.side'), 1.1, 0.8);
+      fitCol(split.querySelector('.side'), inner.closest('.sk-writing') ? 1.6 : 1.1, 0.8); /* a model paragraph is short: show it larger */
       fitCol(split.querySelector('.main'), 1, 0.72);
       body.scrollTop = 0; return;
     }
-    let z = 1.2; inner.style.zoom = z;
+    let z = inner.closest('.type-listen') ? 1.6 : 1.2; inner.style.zoom = z; /* listening: the questions fill the slide */
     while (body.scrollHeight > body.clientHeight + 1 && z > 0.55) { z -= 0.02; inner.style.zoom = z; }
     body.scrollTop = 0;
   }
@@ -98,6 +98,7 @@
   });
   document.addEventListener('keydown', e => {
     if (e.target.closest('input, textarea, select, [contenteditable]')) return;
+    if (e.key === ' ' && e.target.closest('.clip-btn')) return; /* space = play / pause */
     if (['ArrowRight', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); go(cur + 1); }
     else if (['ArrowLeft', 'PageUp'].includes(e.key)) { e.preventDefault(); go(cur - 1); }
     else if (e.key === 'Home') go(0); else if (e.key === 'End') go(slides.length - 1);
@@ -105,4 +106,6 @@
     else if (e.key.toLowerCase() === 'm') document.querySelector('[data-act="menu"]').click();
   });
   render();
+  /* the text size was measured before the web font arrived: measure it again */
+  if (document.fonts && document.fonts.addEventListener) document.fonts.addEventListener('loadingdone', fitBody);
 })();

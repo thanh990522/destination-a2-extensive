@@ -48,7 +48,7 @@ html,body{height:100%;overflow:hidden;background:#0B1F5C}
 .slide .ghint,.slide .gwatch{font-size:20px}.slide .vi{font-size:19px}.slide .ggroup p{font-size:21px}.slide .ggroup b{font-size:20px}
 .slide .text-card p{font-size:21px;line-height:1.55}.slide .text-card h3{font-size:25px}
 .slide .cloze{font-size:22px}.slide .useful span{font-size:19px}.slide .task p{font-size:20px}
-.slide .split{gap:28px}.slide .audio-card{padding:18px}.slide .pl-play{width:64px;height:64px;font-size:24px}
+.slide .split{gap:28px}
 .slide .role-body{font-size:19px}.slide .model p{font-size:19px}.slide .steps li{font-size:20px}
 .slide .bank span{font-size:20px}.slide .transfer p{font-size:20px}.slide .example{font-size:19px}
 .slide .rubric table{font-size:15px}.slide .checklist label,.slide .cando label{font-size:19px}
@@ -84,17 +84,16 @@ html,body{height:100%;overflow:hidden;background:#0B1F5C}
 .slide .cloze{line-height:2.2}
 .slide .items.cols{column-gap:14px}
 .slide .item{padding:10px 14px}
-.slide .split.listen{grid-template-columns:.75fr 1.25fr}
-.slide .audio-src{font-size:14px}
 .slide.type-cloze .cloze{line-height:1.95;padding:12px 16px}
 .slide .cloze .eye.mini{width:24px;height:24px}.slide .cloze .eye.mini svg{width:13px;height:13px}
 .slide .bank{padding:8px 10px;margin-bottom:10px}
 .cover-slide .cover-path{align-self:center}
-/* listening: player bar on top, questions full width */
-.slide .split.listen{grid-template-columns:1fr;gap:14px}
-.slide .split.listen .audio-card{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;padding:12px 18px}
-.slide .split.listen .pl{margin-top:0}.slide .split.listen .audio-src{margin:0}
-.slide .split.listen .main .lead{margin:0 0 10px}
+/* listening: the play button sits on the yellow corner, the questions fill the slide */
+.slide .card-head>.clip{right:-28px;top:-12px;transform:none}
+.slide .clip-btn{width:78px;height:78px;background:radial-gradient(closest-side,var(--k) 79%,transparent 81%),conic-gradient(var(--navy) calc(var(--p,0)*1%),#fff 0)}
+.slide .clip-btn svg{width:36px;height:36px}
+.slide .clip.own iframe{zoom:1.4}
+.slide .audio-src{font-size:14px}
 /* reading: balanced columns, compact short answers */
 .slide .split.read{grid-template-columns:1fr 1fr}
 .slide .t-short .qbody{display:flex;flex-wrap:wrap;align-items:center;column-gap:12px}

@@ -6,11 +6,11 @@ window.A2_UNITS[8] = {
   n: 8, type: 'Grammar', title: 'Trying something new',
   focus: 'Imperative · infinitive · -ing form',
   book: 'Destination A2 · Unit 8 · pages 33–35',
-  goals: ['Give orders, requests and advice with the imperative.', 'Choose the to-infinitive or the -ing form after common verbs.', 'Use see / hear / watch + object + bare infinitive or -ing.', 'Understand real instructions and explain a task clearly.'],
+  goals: ['Give orders, requests and advice with the imperative.', 'Choose the to-infinitive or the -ing form after common verbs.', 'Use see / hear / watch + object + bare infinitive or -ing.', 'Understand real instructions, explain a task clearly and write a paragraph about learning something new.'],
   audio: {
     dinner: { title: 'Can you help me cook dinner?', speakers: 'A man and a woman', level: 'A2', length: '0:46', provider: 'ELLLO Sound Grammar A2-17 · Conversation 1', src: 'https://elllo.org/Audio/SoundGrammar/A2-Audio4x/A2-17-1-Imperatives-Dinner.mp3', page: 'https://elllo.org/book/A2/A2-17-Imperatives.html' },
     tips: { title: 'Any tips?', speakers: 'A man and a woman', level: 'A2', length: '0:48', provider: 'ELLLO Sound Grammar A2-17 · Conversation 4', src: 'https://elllo.org/Audio/SoundGrammar/A2-Audio4x/A2-17-4-Imperatives.mp3', page: 'https://elllo.org/book/A2/A2-17-Imperatives.html' },
-    free: { type: 'soundcloud', track: '507739239', title: 'What do you like doing?', speakers: 'Meg and Todd', level: 'A2', provider: 'ELLLO Views #1504', page: 'https://elllo.org/english/1501/1504-MegTodd-FreeTime-Gerunds.htm' }
+    free: { title: 'What do you like doing?', speakers: 'Meg and Todd', level: 'A2', length: '5:53', provider: 'ELLLO Views #1504', src: 'https://elllo.org/Audio/A1501/1504-MegTodd-FreeTime-Gerunds.mp3', page: 'https://elllo.org/english/1501/1504-MegTodd-FreeTime-Gerunds.htm' }
   },
   stages: [
     { id: 'start', skill: 'start', icon: '🆕', name: 'Welcome', caption: 'What would you like to try?' },
@@ -20,7 +20,7 @@ window.A2_UNITS[8] = {
     { id: 'l3', skill: 'listening', icon: '🧹', name: 'Listening 3: Likes and dislikes', caption: 'Pre-listening words → who? → speaking.' },
     { id: 'read', skill: 'reading', icon: '🧗', name: 'Reading: New challenges', caption: 'Two texts, from easier to harder. Pre-reading words, then read for details.' },
     { id: 'speak', skill: 'speaking', icon: '🗣️', name: 'Speaking: Teach me!', caption: 'Instruction phrases → teach-and-check information gap → explain a skill.' },
-    { id: 'write', skill: 'writing', icon: '✍️', name: 'Writing: A how-to guide', caption: 'Model text → plan, write and check.' },
+    { id: 'write', skill: 'writing', icon: '✍️', name: 'Writing: Learning something new', caption: 'Model paragraph → plan, write and check.' },
     { id: 'review', skill: 'review', icon: '🏁', name: 'Review', caption: 'Unit check, can-do list and homework.' }
   ],
   cards: [
@@ -123,7 +123,7 @@ window.A2_UNITS[8] = {
         ['🥛', 'yogurt', '/ˈjɒɡət/', 'noun', 'sữa chua', 'Add **yogurt** on top.'],
         ['🍽️', 'set the table', '/set ðə ˈteɪbl/', 'phrase', 'dọn bàn (bày bát đũa)', 'Please **set the table** for five.'],
         ['📱', 'text (someone)', '/tekst/', 'verb', 'nhắn tin cho ai', '**Text** the kids.']] },
-    { id: 'l1-det', stage: 'l1', type: 'listen', audio: 'dinner', tag: 'Listening 1 · while listening', title: 'Complete the ==to-do list==', task: 'Listen twice. Write **one word** in each gap.', cols: true,
+    { id: 'l1-det', stage: 'l1', type: 'listen', audio: 'dinner', tag: 'Listening 1 · while listening', title: 'Complete the ==to-do list==', task: 'Listen twice. Write **one word** in each gap.',
       items: [
         { q: 'Make a fruit ___ .', a: 'salad' },
         { q: 'Use bananas, strawberries and ___ .', a: ['kiwis', 'kiwi'] },
@@ -149,7 +149,7 @@ window.A2_UNITS[8] = {
         ['🍗', 'fast food', '/fɑːst fuːd/', 'noun', 'đồ ăn nhanh', 'Don’t eat **fast food**.'],
         ['🥤', 'beverage', '/ˈbevərɪdʒ/', 'noun', 'đồ uống', '**Beverages** with sugar are bad for you.'],
         ['🏃', 'exercise', '/ˈeksəsaɪz/', 'verb', 'tập thể dục', '**Exercise** every day.']] },
-    { id: 'l2-det', stage: 'l2', type: 'listen', audio: 'tips', tag: 'Listening 2 · while listening', title: 'Do it or ==don’t do it==?', task: 'Listen twice. What does the woman say?', cols: true,
+    { id: 'l2-det', stage: 'l2', type: 'listen', audio: 'tips', tag: 'Listening 2 · while listening', title: 'Do it or ==don’t do it==?', task: 'Listen twice. What does the woman say?',
       items: [
         { q: 'eat lots of vegetables', o: ['Do it.', 'Don’t do it.'], a: 'Do it.' },
         { q: 'eat bread, rice and pasta', o: ['Do it.', 'Don’t do it.'], a: 'Don’t do it.' },
@@ -177,7 +177,7 @@ window.A2_UNITS[8] = {
         ['😳', 'embarrassing', '/ɪmˈbærəsɪŋ/', 'adjective', 'ngại ngùng, xấu hổ', 'Dancing is **embarrassing** for me.'],
         ['🙂', 'don’t mind …-ing', '/dəʊnt maɪnd/', 'phrase', 'không ngại làm gì', 'I **don’t mind typing**.'],
         ['👕', 'do laundry', '/duː ˈlɔːndri/', 'phrase', 'giặt quần áo', 'I don’t like **doing laundry**.']] },
-    { id: 'l3-det', stage: 'l3', type: 'listen', audio: 'free', tag: 'Listening 3 · while listening', title: 'Meg, Todd or ==both==?', task: 'Listen. Choose **Meg**, **Todd** or **both**.', cols: true,
+    { id: 'l3-det', stage: 'l3', type: 'listen', audio: 'free', tag: 'Listening 3 · while listening', title: 'Meg, Todd or ==both==?', task: 'Listen. Choose **Meg**, **Todd** or **both**.',
       items: [
         { q: 'Who loves cooking and baking?', o: ['Meg', 'Todd', 'both'], a: 'Meg' },
         { q: 'Who hates cooking?', o: ['Meg', 'Todd', 'both'], a: 'Todd' },
@@ -280,18 +280,18 @@ window.A2_UNITS[8] = {
       model: ['**A:** I enjoy making origami, so I want to teach you to make a paper boat. You need one piece of paper.', '**B:** OK!', '**A:** First, fold the paper in half. Next, fold the top corners down to the middle. After that, fold the bottom up on both sides.', '**B:** So, first I fold it in half, then I fold the corners down?', '**A:** Exactly! Finally, open it and push it flat. Don’t press too hard, or the paper will tear.', '**B:** Can I make it bigger?', '**A:** Yes, just use a bigger piece of paper.'] },
 
     /* ---------- WRITING ---------- */
-    { id: 'w-model', stage: 'write', type: 'read', tag: 'Writing · pre-writing', title: 'Look at ==a model guide==', lead: 'Read the guide. Answer the questions.', textTitle: 'How to grow herbs on your balcony', textIcon: '🌿', numbered: false,
-      text: ['Do you enjoy cooking? Why not try growing your own herbs? It’s easy and cheap. You need a small pot, some soil and a packet of basil seeds.', 'First, fill the pot with soil. Next, put five or six seeds on top and cover them with a little soil. After that, water them gently and put the pot in a sunny place. Remember to water your plant every two days, but don’t give it too much water. In about three weeks, you can start picking the leaves. Enjoy!'],
+    { id: 'w-model', stage: 'write', type: 'read', tag: 'Writing · pre-writing', title: 'Look at ==a model paragraph==', lead: 'A paragraph has a **topic sentence**, **details** and a **closing sentence**. Find them in the model.', textTitle: 'Learning something new', textIcon: '💡', numbered: false,
+      text: ['Learning something new is fun when you take small steps. Last year, I decided to learn ten English words every week, and I still enjoy doing it. First, choose a topic you like, such as food or music. Next, write each word on a card with a small picture. After that, try to use the words when you talk to a friend. Don’t learn too many words in one day. Finally, remember to look at your cards again every Sunday. Small steps can take you a long way!'],
       items: [
-        { q: 'Which phrase uses verb + -ing?', o: ['Do you enjoy cooking?', 'fill the pot with soil', 'Enjoy!'], a: 'Do you enjoy cooking?', ev: 'Do you enjoy cooking?' },
-        { q: 'Which phrase uses verb + to-infinitive?', o: ['Remember to water your plant', 'water them gently', 'Why not try growing'], a: 'Remember to water your plant', ev: 'Remember to water your plant every two days' },
-        { q: 'Which is a negative imperative?', o: ['don’t give it too much water', 'put the pot in a sunny place', 'First, fill the pot'], a: 'don’t give it too much water', ev: 'but don’t give it too much water' },
-        { q: 'What do you need?', o: ['a pot, soil and seeds', 'a garden and a spade', 'a big plant'], a: 'a pot, soil and seeds', ev: 'You need a small pot, some soil and a packet of basil seeds.' }] },
-    { id: 'w-task', stage: 'write', type: 'write', tag: 'Writing · task', title: 'Write ==a how-to guide==',
-      task: 'Write a short guide (**70–90 words**) that teaches a classmate how to do something new.',
-      plan: ['Start with a question: Do you enjoy …? / Why not try …?', 'Say what you need.', 'Give four or five steps with First, Next, After that, Finally.', 'Give one warning: Don’t … / Remember to …', 'Finish with a short sentence: Enjoy! / Good luck!'],
-      model: ['How to grow herbs on your balcony', 'Do you enjoy cooking? Why not try growing your own herbs? It’s easy and cheap. You need a small pot, some soil and a packet of basil seeds.', 'First, fill the pot with soil. Next, put five or six seeds on top and cover them with a little soil. After that, water them gently and put the pot in a sunny place. Remember to water your plant every two days, but don’t give it too much water. In about three weeks, you can start picking the leaves. Enjoy!'],
-      checklist: ['I use at least five imperatives.', 'I use one negative imperative (Don’t …).', 'I use one verb + -ing (enjoy, try, start…).', 'I use one verb + to-infinitive (remember, want, decide…).', 'I use First, Next, After that, Finally.', 'My guide has 70–90 words.'],
+        { q: 'What is the main idea?', o: ['Learn in small steps.', 'Learn with a teacher.', 'Learn only on Sundays.'], a: 'Learn in small steps.', ev: 'Learning something new is fun when you take small steps.' },
+        { q: 'Which part uses verb + -ing?', o: ['I still enjoy doing it', 'I decided to learn', 'remember to look'], a: 'I still enjoy doing it', ev: 'I still enjoy doing it' },
+        { q: 'Which sentence is a warning?', o: ['Don’t learn too many words in one day.', 'Choose a topic you like.', 'Write each word on a card.'], a: 'Don’t learn too many words in one day.', ev: 'Don’t learn too many words in one day.' },
+        { q: 'What does the closing sentence do?', o: ['It encourages the reader.', 'It adds a new step.', 'It asks for help.'], a: 'It encourages the reader.', ev: 'Small steps can take you a long way!' }] },
+    { id: 'w-task', stage: 'write', type: 'write', tag: 'Writing · task', title: 'Write about ==learning something new==',
+      task: 'Write **one short paragraph** (**70–90 words**) about **learning something new**. Choose a skill you like and explain how to learn it.',
+      plan: ['**Topic sentence:** say why the skill is fun or useful. *Learning to … is …*', '**You:** say when you decided to learn it and what you enjoy.', '**Steps:** give three or four instructions with *First, Next, After that, Finally*.', '**A warning:** *Don’t …* or *Remember to …*', '**Closing sentence:** encourage the reader.'],
+      model: ['Learning something new', 'Learning something new is fun when you take small steps. Last year, I decided to learn ten English words every week, and I still enjoy doing it. First, choose a topic you like, such as food or music. Next, write each word on a card with a small picture. After that, try to use the words when you talk to a friend. Don’t learn too many words in one day. Finally, remember to look at your cards again every Sunday. Small steps can take you a long way!'],
+      checklist: ['My first sentence says what the paragraph is about.', 'I use at least four imperatives.', 'I use one negative imperative (Don’t …).', 'I use one verb + to-infinitive and one verb + -ing.', 'I use First, Next, After that, Finally.', 'I write one paragraph with 70–90 words.'],
       min: 70, max: 90, draft: true },
 
     /* ---------- REVIEW ---------- */
@@ -308,6 +308,6 @@ window.A2_UNITS[8] = {
         { q: 'Listen! I can hear someone ___ the piano.', o: ['playing', 'to play', 'plays'], a: 'playing' },
         { q: 'He suggested ___ to the cinema.', o: ['going', 'to go', 'go'], a: 'going' }] },
     { id: 'u-wrap', stage: 'review', type: 'wrap', tag: 'Review', title: 'What can you ==do now==?',
-      cando: ['I can give orders, requests and advice with the imperative.', 'I can use the to-infinitive after verbs like decide, want, promise.', 'I can use the -ing form after verbs like enjoy, finish, hate.', 'I can use see / hear + object + bare infinitive or -ing.', 'I can understand real instructions and advice.', 'I can explain a task, check understanding and write a how-to guide.'] }
+      cando: ['I can give orders, requests and advice with the imperative.', 'I can use the to-infinitive after verbs like decide, want, promise.', 'I can use the -ing form after verbs like enjoy, finish, hate.', 'I can use see / hear + object + bare infinitive or -ing.', 'I can understand real instructions and advice.', 'I can explain a task, check understanding and write a short paragraph about learning something new.'] }
   ]
 };

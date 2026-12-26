@@ -9,7 +9,7 @@ window.A2_UNITS[15] = {
   "Talk about jobs, workplaces and what you are good at.",
   "Understand short job adverts and a work routine.",
   "Choose a suitable job and explain why.",
-  "Write a simple job enquiry."
+  "Write a short paragraph about a job that suits you."
  ],
  "audio": {
   "a1": {
@@ -107,7 +107,7 @@ window.A2_UNITS[15] = {
    "skill": "writing",
    "icon": "✍️",
    "name": "Writing",
-   "caption": "A job enquiry."
+   "caption": "A short paragraph: a job that suits me."
   },
   {
    "id": "review",
@@ -1454,8 +1454,7 @@ window.A2_UNITS[15] = {
      "a": "He doesn’t have a car either",
      "why": "She has just said **I don’t have a car**."
     }
-   ],
-   "cols": "slide"
+   ]
   },
   {
    "id": "l1-say",
@@ -1612,8 +1611,7 @@ window.A2_UNITS[15] = {
      ],
      "a": "No, she’s happier now"
     }
-   ],
-   "cols": "slide"
+   ]
   },
   {
    "id": "l2-say",
@@ -2168,56 +2166,53 @@ window.A2_UNITS[15] = {
    "stage": "write",
    "type": "read",
    "title": "Read like a writer",
-   "lead": "Read the model. Find the details you can change in your own message.",
-   "textTitle": "A job enquiry",
-   "textIcon": "📝",
+   "lead": "Read the model paragraph. Find the topic sentence, the details and the closing sentence.",
+   "textTitle": "A job that suits me",
+   "textIcon": "📰",
    "numbered": false,
    "text": [
-    "Dear Mrs Hà,",
-    "I saw your advert for a Saturday helper at Paws Pet Shop. I’m fifteen and I’m very interested in the job because I love animals. I’ve looked after my grandmother’s rabbits for two years, so I know how to feed them.",
-    "Could you tell me what time the work starts and how much it pays? I’m free every Saturday morning. I’d like to visit the shop this week.",
-    "Best wishes, Khoa"
+    "I think the job of a journalist suits me. I’m interested in other people’s lives, and I love asking questions. I write for our school newspaper, so I know how to find good stories. Journalists are often busy because they need to finish their work on time. They sometimes work at weekends, and they don’t always earn a lot of money. That’s difficult, but I don’t want a boring job in an office. I’m able to work hard by myself, so I’d like to try it one day."
    ],
    "items": [
     {
-     "q": "Which job is Khoa writing about?",
+     "q": "What does the topic sentence give?",
      "o": [
-      "Saturday helper",
-      "Weekend waiter",
-      "Sports helper"
+      "A job and an opinion",
+      "A date and a place",
+      "A price and a reason"
      ],
-     "a": "Saturday helper",
-     "ev": "I saw your advert for a Saturday helper at Paws Pet Shop."
+     "a": "A job and an opinion",
+     "ev": "I think the job of a journalist suits me."
     },
     {
-     "q": "Why is he interested in it?",
+     "q": "What experience does the writer have?",
      "o": [
-      "He loves animals",
-      "He needs a bike",
-      "His friend works there"
+      "Writing for a school newspaper",
+      "Working in an office",
+      "Selling newspapers"
      ],
-     "a": "He loves animals",
-     "ev": "I’m fifteen and I’m very interested in the job because I love animals."
+     "a": "Writing for a school newspaper",
+     "ev": "I write for our school newspaper"
     },
     {
-     "q": "He has some experience with rabbits.",
-     "a": "True",
+     "q": "The writer only describes good things about the job.",
+     "a": "False",
      "o": [
       "True",
       "False"
      ],
      "fixed": true,
-     "ev": "I’ve looked after my grandmother’s rabbits for two years, so I know how to feed them."
+     "ev": "They sometimes work at weekends, and they don’t always earn a lot of money."
     },
     {
-     "q": "What two things does he ask about?",
+     "q": "What does the closing sentence say about the writer?",
      "o": [
-      "The starting time and the pay",
-      "The pay and the uniform",
-      "The day and the address"
+      "The writer can work hard alone",
+      "The writer has found a job",
+      "The writer needs more money"
      ],
-     "a": "The starting time and the pay",
-     "ev": "Could you tell me what time the work starts and how much it pays?"
+     "a": "The writer can work hard alone",
+     "ev": "I’m able to work hard by myself, so I’d like to try it one day."
     }
    ]
   },
@@ -2225,27 +2220,26 @@ window.A2_UNITS[15] = {
    "id": "w-task",
    "stage": "write",
    "type": "write",
-   "title": "A job enquiry",
-   "task": "Write to a manager about a part-time job. Say why you are interested and ask two questions.",
+   "title": "Write about a job that suits you",
+   "task": "Write **one short paragraph** (**70–90 words**) about **a job that suits you**. Give reasons and say what is difficult about it.",
    "plan": [
-    "Say which advert you saw.",
-    "Give your age, your interest and your experience.",
-    "Ask two questions and say when you are free."
+    "**Topic sentence:** name the job. *I think the job of … suits me.*",
+    "**Reasons:** say what you are interested in and what you are able to do.",
+    "**The difficult side:** describe one difficult thing about the job.",
+    "**Closing sentence:** say why you still want to try it."
    ],
    "checklist": [
-    "I said which job I want.",
-    "I gave a reason with because.",
-    "I asked two questions.",
-    "I started and ended my message politely."
+    "My first sentence names the job.",
+    "I used at least five work words.",
+    "I gave two reasons with because or so.",
+    "I described one difficult thing.",
+    "I wrote one paragraph with 70–90 words."
    ],
    "min": 70,
    "max": 90,
    "model": [
-    "A job enquiry",
-    "Dear Mrs Hà,",
-    "I saw your advert for a Saturday helper at Paws Pet Shop. I’m fifteen and I’m very interested in the job because I love animals. I’ve looked after my grandmother’s rabbits for two years, so I know how to feed them.",
-    "Could you tell me what time the work starts and how much it pays? I’m free every Saturday morning. I’d like to visit the shop this week.",
-    "Best wishes, Khoa"
+    "A job that suits me",
+    "I think the job of a journalist suits me. I’m interested in other people’s lives, and I love asking questions. I write for our school newspaper, so I know how to find good stories. Journalists are often busy because they need to finish their work on time. They sometimes work at weekends, and they don’t always earn a lot of money. That’s difficult, but I don’t want a boring job in an office. I’m able to work hard by myself, so I’d like to try it one day."
    ],
    "draft": true
   },
@@ -2358,7 +2352,7 @@ window.A2_UNITS[15] = {
     "talk about jobs, workplaces and what you are good at.",
     "understand short job adverts and a work routine.",
     "choose a suitable job and explain why.",
-    "write a simple job enquiry."
+    "write a short paragraph about a job that suits you."
    ],
    "extra": "Interview someone in your family about their job. Ask what they enjoy and what is difficult."
   }

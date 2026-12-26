@@ -8,7 +8,7 @@ window.A2_UNITS[11] = {
  "goals": [
   "Choose the present perfect or past simple from the context.",
   "Give news and follow up with a question about the past.",
-  "Write a progress update with one next step."
+  "Write a short paragraph about how your school has changed."
  ],
  "audio": {
   "a1": {
@@ -78,7 +78,7 @@ window.A2_UNITS[11] = {
    "skill": "writing",
    "icon": "✍️",
    "name": "Writing",
-   "caption": "A progress update."
+   "caption": "A short paragraph: how my school has changed."
   },
   {
    "id": "review",
@@ -741,8 +741,7 @@ window.A2_UNITS[11] = {
      ],
      "fixed": true
     }
-   ],
-   "cols": true
+   ]
   },
   {
    "id": "l1-say",
@@ -857,8 +856,7 @@ window.A2_UNITS[11] = {
      "q": "She hasn’t had enough ___ to check it.",
      "a": "time"
     }
-   ],
-   "cols": true
+   ]
   },
   {
    "id": "l2-say",
@@ -1328,54 +1326,53 @@ window.A2_UNITS[11] = {
    "stage": "write",
    "type": "read",
    "title": "Read like a writer",
-   "lead": "Read the model. Find the details you can change in your own text.",
-   "textTitle": "The garden project · team update",
-   "textIcon": "📝",
+   "lead": "Read the model paragraph. Find the topic sentence, the details and the closing sentence.",
+   "textTitle": "How my school has changed",
+   "textIcon": "🏫",
    "numbered": false,
    "text": [
-    "Our class has worked on the school garden for three weeks. We’ve already cleared the path and planted some tomatoes. On Tuesday, Bình and I painted the old gate green. Our teacher took a photo when we finished.",
-    "We’ve just made signs for the plants, but we haven’t put them outside yet. The paint is still wet. Tomorrow we’re going to put the signs beside the plants and send a photo to our parents."
+    "My school has changed a lot since last year. We got a new head teacher in September, and she has already started many new things. She opened a small library in October, and hundreds of pupils have used it since then. Our class has painted the old wall near the gate, too. We finished it last Friday, and everyone loves it. The playground hasn’t changed yet, but the school has just bought ten young trees for it. I’ve studied here for three years, and I’ve never felt so proud."
    ],
    "items": [
     {
-     "q": "How long has the team worked here?",
+     "q": "What is the paragraph about?",
      "o": [
-      "Three weeks",
-      "Three months",
-      "Three days"
+      "Changes at a school",
+      "A famous teacher",
+      "A trip to a library"
      ],
-     "a": "Three weeks",
-     "ev": "Our class has worked on the school garden for three weeks. We’ve already cleared the path and planted some tomatoes."
+     "a": "Changes at a school",
+     "ev": "My school has changed a lot since last year."
     },
     {
-     "q": "When did they paint the gate?",
+     "q": "When did the library open?",
      "o": [
-      "On Tuesday",
-      "On Thursday",
-      "Today"
+      "In October",
+      "In September",
+      "Last Friday"
      ],
-     "a": "On Tuesday",
-     "ev": "On Tuesday, Bình and I painted the old gate green. Our teacher took a photo when we finished."
+     "a": "In October",
+     "ev": "She opened a small library in October"
     },
     {
-     "q": "Why are the signs still inside?",
-     "o": [
-      "The paint needs to dry",
-      "The garden is closed",
-      "A sign is missing"
-     ],
-     "a": "The paint needs to dry",
-     "ev": "We’ve just made signs for the plants, but we haven’t put them outside yet. The paint is still wet."
-    },
-    {
-     "q": "The team plans to share a picture.",
-     "a": "True",
+     "q": "The playground looks different now.",
+     "a": "False",
      "o": [
       "True",
       "False"
      ],
      "fixed": true,
-     "ev": "Tomorrow we’re going to put the signs beside the plants and send a photo to our parents."
+     "ev": "The playground hasn’t changed yet"
+    },
+    {
+     "q": "How does the writer feel at the end?",
+     "o": [
+      "Proud",
+      "Worried",
+      "Bored"
+     ],
+     "a": "Proud",
+     "ev": "I’ve never felt so proud."
     }
    ]
   },
@@ -1383,25 +1380,26 @@ window.A2_UNITS[11] = {
    "id": "w-task",
    "stage": "write",
    "type": "write",
-   "title": "A progress update",
-   "task": "Write an update for a club or class project. Include news, a detail from the past and your next step.",
+   "title": "Write about how your school has changed",
+   "task": "Write **one short paragraph** (**70–90 words**) about **how your school has changed**. You can write about your street or your town instead.",
    "plan": [
-    "Say how long you have worked on it.",
-    "Give two results and one dated detail.",
-    "Explain an unfinished job and what happens next."
+    "**Topic sentence:** say what has changed and since when. *My … has changed a lot since …*",
+    "**Details:** describe two changes. Say when one of them happened.",
+    "**Not yet:** name one thing that hasn’t changed yet.",
+    "**Closing sentence:** say how you feel about the changes."
    ],
    "checklist": [
-    "I used the present perfect for news.",
+    "My first sentence gives the topic.",
+    "I used the present perfect for changes and news.",
     "I used the past simple with a finished time.",
-    "I included already, just or yet.",
-    "My next step is clear."
+    "I included already, just, yet, since or for.",
+    "I wrote one paragraph with 70–90 words."
    ],
    "min": 70,
    "max": 90,
    "model": [
-    "The garden project · team update",
-    "Our class has worked on the school garden for three weeks. We’ve already cleared the path and planted some tomatoes. On Tuesday, Bình and I painted the old gate green. Our teacher took a photo when we finished.",
-    "We’ve just made signs for the plants, but we haven’t put them outside yet. The paint is still wet. Tomorrow we’re going to put the signs beside the plants and send a photo to our parents."
+    "How my school has changed",
+    "My school has changed a lot since last year. We got a new head teacher in September, and she has already started many new things. She opened a small library in October, and hundreds of pupils have used it since then. Our class has painted the old wall near the gate, too. We finished it last Friday, and everyone loves it. The playground hasn’t changed yet, but the school has just bought ten young trees for it. I’ve studied here for three years, and I’ve never felt so proud."
    ],
    "draft": true
   },
@@ -1513,7 +1511,7 @@ window.A2_UNITS[11] = {
    "cando": [
     "choose the present perfect or past simple from the context.",
     "give news and follow up with a question about the past.",
-    "write a progress update with one next step."
+    "write a short paragraph about how your school has changed."
    ],
    "extra": "Ask a classmate for news. Follow up with one question beginning with When did …?"
   }

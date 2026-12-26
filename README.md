@@ -50,8 +50,9 @@ Mỗi Unit có: **bài học** (`lesson.html?u=1`), **slide trình chiếu 16:9*
 - **Review** (mẫu: Review 1): chỉ làm bài tập trong sách, theo thứ tự Vocabulary (bài sách → Extra từ vựng nâng cao) rồi Grammar (bài sách → Extra ngữ pháp nâng cao). Homework chỉ có 2 phần: Vocabulary 50 câu, Grammar 50 câu. Review được đánh số 101–114 trong hệ thống (Review 1 = `lesson.html?u=101`), có hàng riêng trong trang admin để đóng/mở.
 - **Unit từ vựng** (mẫu: Unit 3, 6): học theo đúng các nhóm của sách (Nouns, Verbs + Phrasal verbs, Phrases, Adjectives/Adverbs, Word formation) bằng flip card; **học xong nhóm nào làm ngay bài tập trong sách của nhóm đó** (trích đúng 100%: A–B, C–D, E, F–G, H–I), rồi mới sang nhóm tiếp theo và sau cùng là 4 kỹ năng.
 - **Unit ngữ pháp** (mẫu: Unit 1, 2, 4, 5): **dạy toàn bộ ngữ pháp trước** theo trang lý thuyết của sách, **làm bài tập ngữ pháp trong sách** (trích đúng 100%), rồi mới sang từng kỹ năng; **từ mới được dạy ở phần pre** của mỗi kỹ năng (pre → while → post).
-- **Nghe**: dùng audio thật (ELLLO) sát chủ đề nhất; **luôn dạy từ mới (flip card) trước khi nghe**, nghe chi tiết (mỗi bài một dạng: điền ghi chú, True/False, trắc nghiệm, “Who…?”) → nói sau khi nghe có cấu trúc gợi ý.
-- **Đọc, nói, viết**: đều có bước dạy từ/cụm từ cần thiết trước, rồi mới làm nhiệm vụ. Phần nói có phrase bank, information gap, role play (đồng hồ, ghi âm, rubric). Phần viết có bài mẫu, dàn ý, checklist, đếm từ.
+- **Nghe**: dùng audio thật (ELLLO) sát chủ đề nhất; **luôn dạy từ mới (flip card) trước khi nghe**, nghe chi tiết (mỗi bài một dạng: điền ghi chú, True/False, trắc nghiệm, “Who…?”) → nói sau khi nghe có cấu trúc gợi ý. Thẻ nghe chỉ có **một nút phát nhỏ ở góc trên**: bấm để phát hoặc dừng, bấm đúp để nghe lại từ đầu. **Câu hỏi chiếm toàn bộ phần bên dưới**, chia 2 cột (điện thoại 1 cột).
+- **Đọc, nói**: đều có bước dạy từ/cụm từ cần thiết trước, rồi mới làm nhiệm vụ. Phần nói có phrase bank, information gap, role play (đồng hồ, ghi âm, rubric).
+- **Viết**: luôn là **một đoạn văn ngắn (60–100 từ) về chủ đề của Unit**. Học sinh đọc đoạn mẫu, trả lời câu hỏi về câu chủ đề, ý chi tiết và câu kết, rồi viết theo dàn ý có câu gợi ý, checklist và bộ đếm từ. Homework có thêm một đoạn văn về chủ đề gần với bài học. Danh sách 36 chủ đề nằm trong `PROGRAMME.md`, mục *Paragraph topics*.
 - Nội dung slide hoàn toàn bằng tiếng Anh, **trừ nghĩa tiếng Việt và giải thích ngữ pháp** (khung “VI”).
 - **Mỗi câu hỏi có nút con mắt 👁 riêng** để hiện đáp án câu đó; ngoài ra có nút Check, All answers, Reset. Khi đáp án làm slide dài ra, slide cho cuộn lên xuống.
 - **Reading** có 2 bài đọc khác nhau, khó dần, chỉ hỏi chi tiết, mỗi bài một dạng câu hỏi (Unit 1: True/False + điền ghi chú; Unit 2: “Who…?” + True/False/Not given; Unit 3: trắc nghiệm + trả lời ngắn; Unit 4: sửa từ sai + chọn đoạn văn; Unit 5: trắc nghiệm + điền tóm tắt; Unit 6: nối người với thông báo + trắc nghiệm). Khi bấm mắt hoặc All answers, **câu chứa thông tin trong bài đọc được tô vàng** kèm số câu hỏi. Bài đọc trong homework ở mức **B1–B1+** (có True/False/Not given) và cũng tô vàng bằng chứng khi mở đáp án.
@@ -62,7 +63,7 @@ Mỗi Unit có: **bài học** (`lesson.html?u=1`), **slide trình chiếu 16:9*
 
 ## Trình chiếu
 
-`→ / ← / Space` chuyển slide · `F` toàn màn hình · `M` danh sách slide · `Esc` dừng audio. Mỗi thẻ/bài tập nằm gọn trong **1 slide** (tự co giãn cho vừa khung), không có slide chia đoạn, không có ghi chú giáo viên. Nút 🔊 cạnh mỗi từ đọc mẫu bằng giọng của trình duyệt.
+`→ / ← / Space` chuyển slide · `F` toàn màn hình · `M` danh sách slide · `Esc` dừng audio · `Space` khi đang chọn nút phát = phát/dừng. Mỗi thẻ/bài tập nằm gọn trong **1 slide** (tự co giãn cho vừa khung), không có slide chia đoạn, không có ghi chú giáo viên. Nút 🔊 cạnh mỗi từ đọc mẫu bằng giọng của trình duyệt.
 
 ## Trang quản lý (admin)
 

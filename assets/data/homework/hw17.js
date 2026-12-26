@@ -402,18 +402,22 @@ window.A2_HOMEWORK[17] = {
    "instructions": "Write 80–100 words. Follow the plan and check your work.",
    "auto": false,
    "type": "writing",
-   "task": "A new student is starting at your school next week. Write an email with some rules and some advice.",
+   "task": "Write **one short paragraph** (**80–100 words**) about **how to stay healthy**. Give advice to someone your age.",
    "plan": [
-    "Welcome the student and explain two rules with must, mustn’t or have to.",
-    "Give two pieces of advice. Say one thing the student doesn’t have to do.",
-    "Say what the student might enjoy and offer to help."
+    "**Topic sentence:** give your main idea. *Staying healthy isn’t difficult.*",
+    "**Food and sleep:** give two pieces of advice with should or shouldn’t.",
+    "**Important rules:** name one thing we must or mustn’t do.",
+    "**Good news:** name one thing people don’t have to do.",
+    "**Closing sentence:** say what might happen. *You might …*"
    ],
    "min": 80,
    "max": 100,
    "checklist": [
-    "I used must, mustn’t or have to for rules.",
+    "My first sentence gives the main idea.",
     "I used should or shouldn’t for advice.",
-    "I used a verb without to after each modal."
+    "I used must, mustn’t or don’t have to correctly.",
+    "I used a verb without to after each modal.",
+    "I wrote one paragraph with 80–100 words."
    ]
   },
   {

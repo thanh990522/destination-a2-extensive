@@ -9,7 +9,7 @@ window.A2_UNITS[18] = {
   "Talk about shops, prices and ways to pay.",
   "Understand product information and a receipt.",
   "Ask for information in a shop and buy something.",
-  "Write to a shop to ask about a product."
+  "Write a short paragraph about a useful thing you bought."
  ],
  "audio": {
   "a1": {
@@ -107,7 +107,7 @@ window.A2_UNITS[18] = {
    "skill": "writing",
    "icon": "✍️",
    "name": "Writing",
-   "caption": "A product enquiry."
+   "caption": "A short paragraph: a useful thing I bought."
   },
   {
    "id": "review",
@@ -1537,8 +1537,7 @@ window.A2_UNITS[18] = {
      ],
      "a": "At a market or in a shop"
     }
-   ],
-   "cols": "slide"
+   ]
   },
   {
    "id": "l1-say",
@@ -1679,8 +1678,7 @@ window.A2_UNITS[18] = {
      ],
      "a": "Where to get his order"
     }
-   ],
-   "cols": "slide"
+   ]
   },
   {
    "id": "l2-say",
@@ -2178,57 +2176,53 @@ window.A2_UNITS[18] = {
    "stage": "write",
    "type": "read",
    "title": "Read like a writer",
-   "lead": "Read the model. Find the details you can change in your own text.",
-   "textTitle": "A question about the SkyTrail bag",
-   "textIcon": "📧",
+   "lead": "Read the model paragraph. Find the topic sentence, the details and the closing sentence.",
+   "textTitle": "A useful thing I bought",
+   "textIcon": "💡",
    "numbered": false,
    "text": [
-    "Dear SkyTrail team,",
-    "I saw your advert for the SkyTrail school bag, and I’d like to buy one for my sister. Could you answer a couple of questions, please? Is the bag big enough for a laptop? Have you got it in red?",
-    "The advert says it costs 380,000 dong this week. Can I pay in cash when the bag arrives? If my sister doesn’t like it, can I change it or get a refund?",
-    "Thank you for your help. I hope to hear from you soon.",
-    "Best wishes, Lâm"
+    "Last month, I bought something really useful: a small desk lamp. I saw it in a shop near my school. It usually costs 250,000 dong, but I paid only 180,000 because there was a sale. I paid for it in cash with my pocket money. It’s made of metal, and its light is soft and warm. The first lamp didn’t work, so I took it back, and the shop assistant changed it for a brand-new one. It was quite cheap, but it has helped me a lot."
    ],
    "items": [
     {
-     "q": "Who is the bag for?",
+     "q": "What is the paragraph about?",
      "o": [
-      "Lâm’s sister",
-      "Lâm",
-      "Lâm’s teacher"
+      "A small desk lamp",
+      "A shop assistant",
+      "A school bag"
      ],
-     "a": "Lâm’s sister",
-     "ev": "I saw your advert for the SkyTrail school bag, and I’d like to buy one for my sister."
+     "a": "A small desk lamp",
+     "ev": "Last month, I bought something really useful: a small desk lamp."
     },
     {
-     "q": "What does Lâm want to know about the size?",
-     "o": [
-      "If a laptop fits in it",
-      "If it has three pockets",
-      "If it’s too heavy"
-     ],
-     "a": "If a laptop fits in it",
-     "ev": "Is the bag big enough for a laptop?"
-    },
-    {
-     "q": "How does Lâm want to pay?",
+     "q": "How did the writer pay?",
      "o": [
       "In cash",
       "By credit card",
-      "Before delivery"
+      "Online"
      ],
      "a": "In cash",
-     "ev": "Can I pay in cash when the bag arrives?"
+     "ev": "I paid for it in cash with my pocket money."
     },
     {
-     "q": "Why does Lâm ask about a refund?",
+     "q": "What did the shop do about the problem?",
      "o": [
-      "The sister might not like the bag",
-      "The bag is broken",
-      "The price might go up"
+      "It changed the lamp",
+      "It gave a refund",
+      "It repaired the lamp"
      ],
-     "a": "The sister might not like the bag",
-     "ev": "If my sister doesn’t like it, can I change it or get a refund?"
+     "a": "It changed the lamp",
+     "ev": "the shop assistant changed it for a brand-new one"
+    },
+    {
+     "q": "What does the closing sentence give?",
+     "o": [
+      "An opinion about the lamp",
+      "The address of the shop",
+      "The date of the sale"
+     ],
+     "a": "An opinion about the lamp",
+     "ev": "It was quite cheap, but it has helped me a lot."
     }
    ]
   },
@@ -2236,28 +2230,26 @@ window.A2_UNITS[18] = {
    "id": "w-task",
    "stage": "write",
    "type": "write",
-   "title": "A product enquiry",
-   "task": "Write to a shop about something useful you want to buy. Say where you saw it and ask three or four questions.",
+   "title": "Write about a useful thing you bought",
+   "task": "Write **one short paragraph** (**70–90 words**) about **a useful thing you bought**. Say where you bought it, how much it cost and why it is useful.",
    "plan": [
-    "Say what you want to buy, where you saw it and who it is for.",
-    "Ask about two details: size, colour, price or what it is made of.",
-    "Ask how you can pay and if you can return it."
+    "**Topic sentence:** name the thing. *Last …, I bought something useful: …*",
+    "**The shop:** say where you saw it, how much it cost and how you paid.",
+    "**Details:** say what it is made of, what it looks like and if there was a problem.",
+    "**Closing sentence:** say why it was a good thing to buy."
    ],
    "checklist": [
-    "I started and ended the message politely.",
-    "I asked at least three questions.",
-    "I used words for prices and paying.",
-    "I checked my spelling."
+    "My first sentence gives the topic.",
+    "I used at least five shopping words.",
+    "I used cost and pay for correctly.",
+    "I checked the past forms (bought, paid, cost…).",
+    "I wrote one paragraph with 70–90 words."
    ],
    "min": 70,
    "max": 90,
    "model": [
-    "A product enquiry",
-    "Dear SkyTrail team,",
-    "I saw your advert for the SkyTrail school bag, and I’d like to buy one for my sister. Could you answer a couple of questions, please? Is the bag big enough for a laptop? Have you got it in red?",
-    "The advert says it costs 380,000 dong this week. Can I pay in cash when the bag arrives? If my sister doesn’t like it, can I change it or get a refund?",
-    "Thank you for your help. I hope to hear from you soon.",
-    "Best wishes, Lâm"
+    "A useful thing I bought",
+    "Last month, I bought something really useful: a small desk lamp. I saw it in a shop near my school. It usually costs 250,000 dong, but I paid only 180,000 because there was a sale. I paid for it in cash with my pocket money. It’s made of metal, and its light is soft and warm. The first lamp didn’t work, so I took it back, and the shop assistant changed it for a brand-new one. It was quite cheap, but it has helped me a lot."
    ],
    "draft": true
   },
@@ -2370,7 +2362,7 @@ window.A2_UNITS[18] = {
     "talk about shops, prices and ways to pay.",
     "understand product information and a receipt.",
     "ask for information in a shop and buy something.",
-    "write to a shop to ask about a product."
+    "write a short paragraph about a useful thing you bought."
    ],
    "extra": "Look at a real receipt or an online shop with your family. Name five things and their prices in English."
   }

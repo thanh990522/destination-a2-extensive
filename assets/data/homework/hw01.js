@@ -332,21 +332,22 @@ window.A2_HOMEWORK[1] = {
    "title": "Writing",
    "icon": "✍️",
    "instructions": "Your teacher will read this part.",
-   "task": "Write to a new pen friend (**60–80 words**). Describe your typical day and two or three places near your home.",
+   "task": "Write **one short paragraph** (**60–80 words**) about **your typical day**.",
    "plan": [
-    "Your routine: what time you get up, go to school or work, get home.",
-    "How often you do two things (always, often, sometimes…).",
-    "Places near your home: there is / there are… It’s / They’re…",
-    "Ask your pen friend one question."
+    "**Topic sentence:** say what your days are like. *From Monday to Friday, my days are busy.*",
+    "**Morning:** say what time you get up, have breakfast and go to school or work.",
+    "**Afternoon and evening:** say how often you do two things (always, often, sometimes…).",
+    "**Closing sentence:** give your favourite part of the day and one reason. *My favourite part of the day is … because …*"
    ],
    "min": 60,
    "max": 80,
    "checklist": [
-    "I use he/she/it + -s correctly (if I write about other people).",
-    "I use at least two frequency adverbs in the right place.",
-    "I use there is / there are and it’s.",
-    "I ask one question.",
-    "My text has 60–80 words."
+    "My first sentence says what the paragraph is about.",
+    "I use the present simple correctly (he / she / it + -s).",
+    "I use two frequency adverbs in the right place.",
+    "I use and, but, so or because to join my ideas.",
+    "My last sentence gives my opinion.",
+    "I write one paragraph with 60–80 words."
    ]
   },
   {

@@ -7,7 +7,7 @@ window.A2_UNITS[3] = {
   n: 3, type: 'Vocabulary', title: 'People who matter',
   focus: 'Family and friends',
   book: 'Destination A2 · Unit 3 · pages 12–15',
-  goals: ['Name family members and describe how people look.', 'Talk about relationships with verbs, phrasal verbs and phrases.', 'Describe personality and build word families (friend → friendly → friendship).', 'Understand real speakers, read about families and introduce someone special.'],
+  goals: ['Name family members and describe how people look.', 'Talk about relationships with verbs, phrasal verbs and phrases.', 'Describe personality and build word families (friend → friendly → friendship).', 'Understand real speakers, read about families and write a paragraph about someone special.'],
   audio: {
     katie: { type: 'soundcloud', track: '344025702', title: 'My English Family', speakers: 'Katie and Todd', level: 'A2', provider: 'ELLLO Views #1467', page: 'https://elllo.org/english/1451/1467-Katie-Family.htm' },
     parents: { title: 'What do your parents do?', speakers: 'A man and a woman', level: 'A2', length: '0:37', provider: 'ELLLO Sound Grammar A2-01 · Conversation 3', src: 'https://elllo.org/Audio/SoundGrammar/A2-Audio4x/A2-01-3-Present-Simple-Parents.mp3', page: 'https://elllo.org/book/A2/A2-01-Present-Simple.html' }
@@ -23,7 +23,7 @@ window.A2_UNITS[3] = {
     { id: 'l2', skill: 'listening', icon: '💼', name: 'Listening 2: Parents’ jobs', caption: 'Pre-listening words → complete the notes → speaking.' },
     { id: 'read', skill: 'reading', icon: '📖', name: 'Reading: Family and neighbours', caption: 'Two texts, from easier to harder. Pre-reading words, then read for details.' },
     { id: 'speak', skill: 'speaking', icon: '🗣️', name: 'Speaking: Someone special', caption: 'Useful phrases → family-tree information gap → role play.' },
-    { id: 'write', skill: 'writing', icon: '✍️', name: 'Writing: A profile', caption: 'Model text → plan, write and check.' },
+    { id: 'write', skill: 'writing', icon: '✍️', name: 'Writing: A person who matters to me', caption: 'Model paragraph → plan, write and check.' },
     { id: 'review', skill: 'review', icon: '🏁', name: 'Review', caption: 'Unit check, can-do list and homework.' }
   ],
   cards: [
@@ -245,7 +245,7 @@ window.A2_UNITS[3] = {
         ['🗣️', 'talkative', '/ˈtɔːkətɪv/', 'adjective', 'nói nhiều', 'My mum is very **talkative**.'],
         ['🙈', 'shy', '/ʃaɪ/', 'adjective', 'nhút nhát', 'He’s **shy** with new people.'],
         ['🚶', 'stranger', '/ˈstreɪndʒə/', 'noun', 'người lạ', 'She talks to **strangers** at the bus stop.']] },
-    { id: 'l1-det', stage: 'l1', type: 'listen', audio: 'katie', tag: 'Listening 1 · while listening', title: 'Who is ==who==?', task: 'Listen twice. Choose the person.', cols: true,
+    { id: 'l1-det', stage: 'l1', type: 'listen', audio: 'katie', tag: 'Listening 1 · while listening', title: 'Who is ==who==?', task: 'Listen twice. Choose the person.',
       items: [
         { q: 'Who is really nice and kind?', o: ['her mum', 'her dad', 'her brother'], a: 'her mum' },
         { q: 'Who is very funny?', o: ['her dad', 'her mum', 'her brother'], a: 'her dad' },
@@ -272,7 +272,7 @@ window.A2_UNITS[3] = {
         ['⏰', 'long hours', '/lɒŋ ˈaʊəz/', 'phrase', 'nhiều giờ (làm việc)', 'Nurses often work **long hours**.'],
         ['👨‍🏫', 'professor', '/prəˈfesə/', 'noun', 'giáo sư, giảng viên đại học', 'My aunt is a **professor**.'],
         ['📈', 'business', '/ˈbɪznəs/', 'noun', 'kinh doanh (môn học)', 'They teach **business**.']] },
-    { id: 'l2-det', stage: 'l2', type: 'listen', audio: 'parents', tag: 'Listening 2 · while listening', title: 'Complete the ==notes==', task: 'Listen twice. Write **one word** in each gap.', cols: true,
+    { id: 'l2-det', stage: 'l2', type: 'listen', audio: 'parents', tag: 'Listening 2 · while listening', title: 'Complete the ==notes==', task: 'Listen twice. Write **one word** in each gap.',
       items: [
         { q: 'The woman’s parents both work in ___.', a: 'sales' },
         { q: 'They sell ___.', a: 'houses' },
@@ -368,18 +368,18 @@ window.A2_UNITS[3] = {
       model: ['**A:** This is my cousin, Bảo. He’s ten and he lives next door.', '**B:** He looks like you! What’s he like?', '**A:** He’s very clever, but his room is really messy! We get on really well. We often play football at weekends. What about you? Who is in your photo?', '**B:** This is my best friend, Vy. She has long, straight, dark hair. She’s friendly and very helpful. We chat every evening and share all our secrets.', '**A:** Do you ever argue?', '**B:** Rarely! We agree about most things.'] },
 
     /* ---------- WRITING ---------- */
-    { id: 'w-model', stage: 'write', type: 'read', tag: 'Writing · pre-writing', title: 'Look at ==a model profile==', lead: 'Read the profile. Answer the questions.', textTitle: 'My cousin Bảo', textIcon: '👦', numbered: false,
-      text: ['Bảo is my cousin. He’s ten years old and he lives next door with his parents and his twin brother. He has short, straight hair and he looks like his dad. Bảo is very clever and he loves maths, but he’s a bit messy – his room is never tidy!', 'We get on really well. We often play football in the park at weekends, and he sometimes helps me with my homework. He’s really helpful and friendly. I think he’s a special person in my life.'],
+    { id: 'w-model', stage: 'write', type: 'read', tag: 'Writing · pre-writing', title: 'Look at ==a model paragraph==', lead: 'A paragraph has a **topic sentence**, **details** and a **closing sentence**. Find them in the model.', textTitle: 'A person who matters to me', textIcon: '👩', numbered: false,
+      text: ['My aunt Hoa is a very special person in my life. She’s my mum’s sister, and she lives near our house. She’s tall with long, straight hair, and she looks like my grandmother. Aunt Hoa is clever and helpful, but she’s also a bit messy – she can never find her keys! She regularly looks after my little brother and me when our parents are at work. We get on really well because we both love funny films. When I have a problem, I always talk to her first. I’m lucky to have an aunt like her.'],
       items: [
-        { q: 'Which phrase describes how Bảo looks?', o: ['short, straight hair', 'very clever', 'gets on well'], a: 'short, straight hair', ev: 'He has short, straight hair' },
-        { q: 'Which word comes from the noun “mess”?', o: ['messy', 'tidy', 'helpful'], a: 'messy', ev: 'he’s a bit messy' },
-        { q: 'Which sentence describes their relationship?', o: ['We get on really well.', 'He loves maths.', 'He lives next door.'], a: 'We get on really well.', ev: 'We get on really well.' },
-        { q: 'Which frequency adverbs does the writer use?', o: ['often, sometimes', 'always, never', 'rarely, usually'], a: 'often, sometimes', ev: 'We often play football in the park at weekends, and he sometimes helps me with my homework.' }] },
-    { id: 'w-task', stage: 'write', type: 'write', tag: 'Writing · task', title: 'Write ==a profile==',
-      task: 'Write a profile (**80–100 words**) of a friend or a family member for a pen-friend website.',
-      plan: ['Who is the person? (family word, age, where they live)', 'What do they look like? (hair, look like…)', 'What are they like? (two or three adjectives, one word-formation word)', 'How do you get on? What do you do together? (present simple + adverbs)', 'Why are they special to you?'],
-      model: ['My cousin Bảo', 'Bảo is my cousin. He’s ten years old and he lives next door with his parents and his twin brother. He has short, straight hair and he looks like his dad. Bảo is very clever and he loves maths, but he’s a bit messy – his room is never tidy!', 'We get on really well. We often play football in the park at weekends, and he sometimes helps me with my homework. He’s really helpful and friendly. I think he’s a special person in my life.'],
-      checklist: ['I use at least two family or people nouns.', 'I describe appearance (hair, look like) politely.', 'I use at least three adjectives from the Unit.', 'I use one phrasal verb (get on with, grow up, look after…).', 'I use a frequency adverb in the right place.', 'My profile has 80–100 words.'],
+        { q: 'What does the topic sentence tell you?', o: ['who the paragraph is about', 'where Aunt Hoa works', 'how old Aunt Hoa is'], a: 'who the paragraph is about', ev: 'My aunt Hoa is a very special person in my life.' },
+        { q: 'Which words describe how Aunt Hoa looks?', o: ['tall with long, straight hair', 'clever and helpful', 'a bit messy'], a: 'tall with long, straight hair', ev: 'She’s tall with long, straight hair' },
+        { q: 'Which example shows that Aunt Hoa is messy?', o: ['She can never find her keys.', 'She lives near our house.', 'She loves funny films.'], a: 'She can never find her keys.', ev: 'she can never find her keys!' },
+        { q: 'What does the closing sentence give?', o: ['the writer’s feeling', 'a new example', 'Aunt Hoa’s address'], a: 'the writer’s feeling', ev: 'I’m lucky to have an aunt like her.' }] },
+    { id: 'w-task', stage: 'write', type: 'write', tag: 'Writing · task', title: 'Write about ==a person who matters to you==',
+      task: 'Write **one short paragraph** (**80–100 words**) about **a person who matters to you**: a friend or someone in your family.',
+      plan: ['**Topic sentence:** say who the person is. *My … is a very special person in my life.*', '**Looks:** describe the person’s hair and height. Say who he or she looks like.', '**Personality:** use two or three adjectives and give one example.', '**Your relationship:** say how you get on and what you do together.', '**Closing sentence:** say how you feel. *I’m lucky to have …*'],
+      model: ['A person who matters to me', 'My aunt Hoa is a very special person in my life. She’s my mum’s sister, and she lives near our house. She’s tall with long, straight hair, and she looks like my grandmother. Aunt Hoa is clever and helpful, but she’s also a bit messy – she can never find her keys! She regularly looks after my little brother and me when our parents are at work. We get on really well because we both love funny films. When I have a problem, I always talk to her first. I’m lucky to have an aunt like her.'],
+      checklist: ['My first sentence says who the person is.', 'I describe the person’s appearance politely.', 'I use three adjectives from the Unit and one example.', 'I use one phrasal verb (get on with, look after, grow up…).', 'I use and, but, so or because to join my ideas.', 'I write one paragraph with 80–100 words.'],
       min: 80, max: 100, draft: true },
 
     /* ---------- REVIEW ---------- */
@@ -396,6 +396,6 @@ window.A2_UNITS[3] = {
         { q: 'Thanks for your help. You’re very…', o: ['helpful', 'helpfully', 'unhelpful'], a: 'helpful' },
         { q: 'Our ___ is very important to me.', o: ['friendship', 'friendly', 'unfriendly'], a: 'friendship' }] },
     { id: 'u-wrap', stage: 'review', type: 'wrap', tag: 'Review', title: 'What can you ==do now==?',
-      cando: ['I can name family members and describe hair and appearance politely.', 'I can use verbs, phrasal verbs and phrases to talk about relationships.', 'I can describe personality with adjectives and word families.', 'I can understand real speakers describe their families.', 'I can read two texts about families and find details.', 'I can introduce someone special and write a short profile.'] }
+      cando: ['I can name family members and describe hair and appearance politely.', 'I can use verbs, phrasal verbs and phrases to talk about relationships.', 'I can describe personality with adjectives and word families.', 'I can understand real speakers describe their families.', 'I can read two texts about families and find details.', 'I can introduce someone special and write a short paragraph about that person.'] }
   ]
 };

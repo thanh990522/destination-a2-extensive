@@ -358,21 +358,23 @@ window.A2_HOMEWORK[9] = {
    "title": "Writing",
    "icon": "✍️",
    "instructions": "Your teacher will read this part.",
-   "task": "Write a short report for the school website about **a match or race you watched or took part in** (**80–100 words**).",
+   "task": "Write **one short paragraph** (**80–100 words**) about **why sport is good for us**. Give two reasons and one example.",
    "plan": [
-    "What was the event? When and where was it?",
-    "Who took part? Who were the fans?",
-    "What happened? (score, catch, win, lose…)",
-    "How did it end? How did people feel (excited, disappointed…)?"
+    "**Topic sentence:** give your opinion. *I think everyone needs sport.*",
+    "**Reason 1:** write about your body. *First, sport makes us …*",
+    "**Reason 2:** write about friends or feelings. *Also, …*",
+    "**Example:** write about a person, a team or a match. *For example, …*",
+    "**Closing sentence:** encourage the reader to start a sport."
    ],
    "min": 80,
    "max": 100,
    "checklist": [
+    "My first sentence gives my opinion.",
+    "I give two reasons and one example.",
     "I use at least six sport words from the Unit.",
-    "I use two sport phrases (take part in, win a match, in the end…).",
-    "I use two word-formation words (exciting, winner, training…).",
-    "I use the past simple for the events.",
-    "My report has 80–100 words."
+    "I use one sport phrase (take part in, win a match, go swimming…).",
+    "I use one word-formation word (exciting, winner, training…).",
+    "I write one paragraph with 80–100 words."
    ]
   },
   {

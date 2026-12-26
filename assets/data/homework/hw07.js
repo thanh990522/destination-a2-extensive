@@ -389,21 +389,23 @@ window.A2_HOMEWORK[7] = {
    "title": "Writing",
    "icon": "✍️",
    "instructions": "Your teacher will read this part.",
-   "task": "Write a story for the school magazine that begins: **‘I was walking home from school when I saw something strange…’** (**80–100 words**).",
+   "task": "Write **one short paragraph** (**80–100 words**) about **a rainy day you remember**. Say what people were doing and what happened.",
    "plan": [
-    "Set the scene: the weather, what people around you were doing.",
-    "What did you see? What happened next? (past simple)",
-    "Use while / as / when at least twice.",
-    "How did the story end? How did you feel?"
+    "**Topic sentence:** say when it was. *I remember a rainy day last …*",
+    "**The scene:** describe the weather and what people were doing (past continuous).",
+    "**The story:** tell two or three events in the past simple.",
+    "**At the same time:** join two actions with *while* or *as*.",
+    "**Closing sentence:** say how the day ended and how you felt."
    ],
    "min": 80,
    "max": 100,
    "checklist": [
+    "My first sentence says what the paragraph is about.",
     "I use at least four past continuous verbs.",
     "I use the past simple for the main events.",
-    "I use when, while and as.",
-    "I use Suddenly / Then / In the end.",
-    "My story has 80–100 words."
+    "I use when, while or as correctly.",
+    "My last sentence says how I felt.",
+    "I write one paragraph with 80–100 words."
    ]
   },
   {

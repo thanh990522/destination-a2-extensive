@@ -7,7 +7,7 @@ window.A2_UNITS[9] = {
   n: 9, type: 'Vocabulary', title: 'A club for everyone',
   focus: 'Sport',
   book: 'Destination A2 · Unit 9 · pages 36–39',
-  goals: ['Name sports, people, places and equipment.', 'Use sport verbs and phrases: score, catch, take part in, win a match.', 'Build word families (excite → excitement → exciting / excited).', 'Understand real speakers, recommend a club and write an invitation.'],
+  goals: ['Name sports, people, places and equipment.', 'Use sport verbs and phrases: score, catch, take part in, win a match.', 'Build word families (excite → excitement → exciting / excited).', 'Understand real speakers, recommend a club and write a paragraph about your favourite sport.'],
   audio: {
     hazal: { title: 'Do you watch sports on TV?', speakers: 'Hazal, Türkiye', level: 'A2', length: '0:58', provider: 'ELLLO One Minute English A2-034', src: 'https://elllo.org/Audio/1ME-A2BEG/A2-034-HAZAL-DO-YOU-WATCH-SPORTS-ON-TV.mp3', page: 'https://elllo.org/video/A2BEG/A2-034-HAZAL-DO-YOU-WATCH-SPORTS-ON-TV.htm' },
     netball: { title: 'Netball', speakers: 'Naomi and Dai', level: 'A2', length: '2:00', provider: 'ELLLO Views #927', src: 'https://elllo.org/Audio/A0901/927-Naomi-Netball.mp3', page: 'https://elllo.org/english/0901/T927-Naomi-Netball.htm' }
@@ -23,7 +23,7 @@ window.A2_UNITS[9] = {
     { id: 'l2', skill: 'listening', icon: '🏐', name: 'Listening 2: Netball', caption: 'Pre-listening words → complete the notes → speaking.' },
     { id: 'read', skill: 'reading', icon: '📰', name: 'Reading: Clubs and champions', caption: 'Two texts, from easier to harder. Pre-reading words, then read for details.' },
     { id: 'speak', skill: 'speaking', icon: '🗣️', name: 'Speaking: Find a club', caption: 'Recommending phrases → club-finder information gap → recommend a club.' },
-    { id: 'write', skill: 'writing', icon: '✍️', name: 'Writing: A club invitation', caption: 'Model text → plan, write and check.' },
+    { id: 'write', skill: 'writing', icon: '✍️', name: 'Writing: My favourite sport', caption: 'Model paragraph → plan, write and check.' },
     { id: 'review', skill: 'review', icon: '🏁', name: 'Review', caption: 'Unit check, can-do list and homework.' }
   ],
   cards: [
@@ -233,7 +233,7 @@ window.A2_UNITS[9] = {
         ['📜', 'rules', '/ruːlz/', 'noun', 'luật chơi', 'The **rules** are interesting.'],
         ['😴', 'boring', '/ˈbɔːrɪŋ/', 'adjective', 'nhàm chán', 'I find football **boring**.'],
         ['😌', 'relax', '/rɪˈlæks/', 'verb', 'thư giãn', 'It’s a great way to **relax**.']] },
-    { id: 'l1-det', stage: 'l1', type: 'listen', audio: 'hazal', tag: 'Listening 1 · while listening', title: 'Choose the ==correct answer==', task: 'Listen twice. Choose the answers.', cols: true,
+    { id: 'l1-det', stage: 'l1', type: 'listen', audio: 'hazal', tag: 'Listening 1 · while listening', title: 'Choose the ==correct answer==', task: 'Listen twice. Choose the answers.',
       items: [
         { q: 'Which sport does Hazal like watching most?', o: ['tennis', 'volleyball', 'football'], a: 'tennis' },
         { q: 'What does she like about it?', o: ['how the players hit the ball and move quickly', 'the big stadiums', 'the famous players'], a: 'how the players hit the ball and move quickly' },
@@ -259,7 +259,7 @@ window.A2_UNITS[9] = {
         ['🤾', 'pass', '/pɑːs/', 'noun / verb', 'đường chuyền; chuyền bóng', 'There are three **passes**.'],
         ['🫁', 'chest', '/tʃest/', 'noun', 'ngực', 'A **chest** pass goes straight.'],
         ['💯', 'point', '/pɔɪnt/', 'noun', 'điểm', 'One **point** for every net.']] },
-    { id: 'l2-det', stage: 'l2', type: 'listen', audio: 'netball', tag: 'Listening 2 · while listening', title: 'Complete the ==fact file==', task: 'Listen twice. Write **one word or a number** in each gap.', cols: true,
+    { id: 'l2-det', stage: 'l2', type: 'listen', audio: 'netball', tag: 'Listening 2 · while listening', title: 'Complete the ==fact file==', task: 'Listen twice. Write **one word or a number** in each gap.',
       items: [
         { q: 'Naomi is from ___ .', a: 'Wales' },
         { q: 'Netball is a bit like ___ .', a: 'basketball' },
@@ -359,18 +359,18 @@ window.A2_UNITS[9] = {
       model: ['**A:** Welcome to our school! Do you like sport?', '**B:** Yes, I love basketball, but I’m not very good at it.', '**A:** When are you free?', '**B:** On Tuesday and Thursday after school.', '**A:** I think you should try the basketball club. It’s perfect for you because it meets on Tuesdays and the coach is very encouraging.', '**B:** That sounds great! Is it expensive?', '**A:** No, it’s free for students. The only problem is the court is outdoor, so practice is cancelled when it rains.', '**B:** That’s OK. How do I join?'] },
 
     /* ---------- WRITING ---------- */
-    { id: 'w-model', stage: 'write', type: 'read', tag: 'Writing · pre-writing', title: 'Look at ==a model invitation==', lead: 'Read the message. Answer the questions.', textTitle: 'Come and play table tennis!', textIcon: '🏓', numbered: false,
-      text: ['Hi Minh, do you want to try something new? Why don’t you join our table tennis club at Riverside Sports Centre? We meet on Mondays and Wednesdays from 5 to 7 pm in the indoor hall. Don’t worry if you’re a beginner – our coach is really patient and they lend you a racket.', 'Last month our team took part in a school competition and we came second! It was so exciting. Membership is only 80,000 VND a month. Come with me next Monday and see!'],
+    { id: 'w-model', stage: 'write', type: 'read', tag: 'Writing · pre-writing', title: 'Look at ==a model paragraph==', lead: 'A paragraph has a **topic sentence**, **details** and a **closing sentence**. Find them in the model.', textTitle: 'My favourite sport', textIcon: '🏐', numbered: false,
+      text: ['My favourite sport is volleyball. It’s a popular team sport, and we play it indoors in the school gym. There are six players in each team, and they hit the ball over a high net. I train twice a week, and our coach always encourages us. Last month, we took part in a city competition. We lost the first match, but in the end we won third prize! It was really exciting, and our fans cheered for ten minutes. I love volleyball because nobody wins or loses alone.'],
       items: [
-        { q: 'Which sentence invites Minh?', o: ['Why don’t you join our table tennis club', 'We meet on Mondays and Wednesdays', 'It was so exciting.'], a: 'Why don’t you join our table tennis club', ev: 'Why don’t you join our table tennis club at Riverside Sports Centre?' },
-        { q: 'Which phrase from the Unit is used?', o: ['took part in', 'played well', 'scored a goal'], a: 'took part in', ev: 'Last month our team took part in a school competition' },
-        { q: 'Which word-formation adjective is used?', o: ['exciting', 'famous', 'dangerous'], a: 'exciting', ev: 'It was so exciting.' },
-        { q: 'Why shouldn’t Minh worry?', o: ['The coach is patient and they lend you a racket.', 'It is free.', 'There are no matches.'], a: 'The coach is patient and they lend you a racket.', ev: 'our coach is really patient and they lend you a racket' }] },
-    { id: 'w-task', stage: 'write', type: 'write', tag: 'Writing · task', title: 'Write ==a club invitation==',
-      task: 'Write a message (**70–90 words**) inviting a friend to join a sports club with you.',
-      plan: ['Start with a question: Do you want to try …? / Why don’t you join …?', 'Say when and where the club meets.', 'Give two reasons why your friend will enjoy it.', 'Say something your team did (took part in, won, scored…).', 'Give the price and suggest a day to come.'],
-      model: ['Come and play table tennis!', 'Hi Minh, do you want to try something new? Why don’t you join our table tennis club at Riverside Sports Centre? We meet on Mondays and Wednesdays from 5 to 7 pm in the indoor hall. Don’t worry if you’re a beginner – our coach is really patient and they lend you a racket.', 'Last month our team took part in a school competition and we came second! It was so exciting. Membership is only 80,000 VND a month. Come with me next Monday and see!'],
-      checklist: ['I use at least five sport words from the Unit.', 'I use one sport phrase (take part in, win a match, go …-ing).', 'I use one word-formation word (exciting, winner, training…).', 'I give the day, time, place and price.', 'I invite my friend clearly.', 'My message has 70–90 words.'],
+        { q: 'What does the topic sentence do?', o: ['It names the sport.', 'It explains the rules.', 'It gives the score.'], a: 'It names the sport.', ev: 'My favourite sport is volleyball.' },
+        { q: 'Which sentence gives a fact about the sport?', o: ['There are six players in each team.', 'Our coach always encourages us.', 'We lost the first match.'], a: 'There are six players in each team.', ev: 'There are six players in each team' },
+        { q: 'What did the writer’s team win?', o: ['third prize', 'the first match', 'a free ticket'], a: 'third prize', ev: 'in the end we won third prize!' },
+        { q: 'What does the closing sentence give?', o: ['a reason for the writer’s opinion', 'the date of the next match', 'advice for beginners'], a: 'a reason for the writer’s opinion', ev: 'I love volleyball because nobody wins or loses alone.' }] },
+    { id: 'w-task', stage: 'write', type: 'write', tag: 'Writing · task', title: 'Write about ==your favourite sport==',
+      task: 'Write **one short paragraph** (**70–90 words**) about **your favourite sport**. You can play it or watch it.',
+      plan: ['**Topic sentence:** name the sport. *My favourite sport is …*', '**Facts:** say where people play it, how many players there are and what they need.', '**You:** say how often you play or watch it.', '**An example:** write about one match, race or player you remember (past simple).', '**Closing sentence:** give your best reason. *I love … because …*'],
+      model: ['My favourite sport', 'My favourite sport is volleyball. It’s a popular team sport, and we play it indoors in the school gym. There are six players in each team, and they hit the ball over a high net. I train twice a week, and our coach always encourages us. Last month, we took part in a city competition. We lost the first match, but in the end we won third prize! It was really exciting, and our fans cheered for ten minutes. I love volleyball because nobody wins or loses alone.'],
+      checklist: ['My first sentence names the sport.', 'I use at least five sport words from the Unit.', 'I use one sport phrase (take part in, win a match, in the end…).', 'I use one word-formation word (exciting, winner, training…).', 'My last sentence gives a reason.', 'I write one paragraph with 70–90 words.'],
       min: 70, max: 90, draft: true },
 
     /* ---------- REVIEW ---------- */
@@ -387,6 +387,6 @@ window.A2_UNITS[9] = {
         { q: 'I was so ___ before the final!', o: ['excited', 'exciting', 'excitement'], a: 'excited' },
         { q: 'The ___ gets a gold medal.', o: ['winner', 'win', 'loser'], a: 'winner' }] },
     { id: 'u-wrap', stage: 'review', type: 'wrap', tag: 'Review', title: 'What can you ==do now==?',
-      cando: ['I can name sports, people, places and equipment.', 'I can use sport verbs and phrases (score, catch, take part in, win a match).', 'I can describe sport with adjectives and adverbs.', 'I can build word families (excite → excitement → exciting / excited).', 'I can understand real speakers talk about sport.', 'I can recommend a sports club and write an invitation.'] }
+      cando: ['I can name sports, people, places and equipment.', 'I can use sport verbs and phrases (score, catch, take part in, win a match).', 'I can describe sport with adjectives and adverbs.', 'I can build word families (excite → excitement → exciting / excited).', 'I can understand real speakers talk about sport.', 'I can recommend a sports club and write a short paragraph about my favourite sport.'] }
   ]
 };

@@ -367,21 +367,23 @@ window.A2_HOMEWORK[4] = {
    "title": "Writing",
    "icon": "✍️",
    "instructions": "Your teacher will read this part.",
-   "task": "Write a blog post about **a day you will always remember** (**80–100 words**).",
+   "task": "Write **one short paragraph** (**80–100 words**) about **a day when you helped someone**.",
    "plan": [
-    "When was it? Where were you? Who were you with?",
-    "Tell four or five actions in order: First, Then, After that…",
-    "Say what didn’t go as planned (didn’t + base verb).",
-    "In the end, how did you feel? Why do you remember it?"
+    "**Topic sentence:** say when it was and who you helped. *Last month, I helped …*",
+    "**The problem:** say what the person needed and why.",
+    "**The story:** tell three or four actions with *First, Then, After that*.",
+    "**The end:** say what the person said or did. *In the end, …*",
+    "**Closing sentence:** say how you felt about that day."
    ],
    "min": 80,
    "max": 100,
    "checklist": [
-    "I use at least six regular past forms with correct spelling.",
-    "I use one negative and one question.",
+    "My first sentence says what the paragraph is about.",
+    "I use at least five regular past forms with correct spelling.",
+    "I use one negative: didn’t + base verb.",
     "I use First, Then, After that, In the end.",
-    "I use two past time expressions.",
-    "My post has 80–100 words."
+    "I use one past time expression (yesterday, last …, … ago).",
+    "I write one paragraph with 80–100 words."
    ]
   },
   {

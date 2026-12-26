@@ -9,7 +9,7 @@ window.A2_UNITS[12] = {
   "Name school subjects, people, places and equipment.",
   "Follow classroom instructions and talk about study habits.",
   "Plan an ideal school day with a partner.",
-  "Write a proposal for your class."
+  "Write a short paragraph about your ideal school."
  ],
  "audio": {
   "a1": {
@@ -107,7 +107,7 @@ window.A2_UNITS[12] = {
    "skill": "writing",
    "icon": "✍️",
    "name": "Writing",
-   "caption": "A school-day proposal."
+   "caption": "A short paragraph: my ideal school."
   },
   {
    "id": "review",
@@ -1643,8 +1643,7 @@ window.A2_UNITS[12] = {
      ],
      "fixed": true
     }
-   ],
-   "cols": true
+   ]
   },
   {
    "id": "l1-say",
@@ -1799,8 +1798,7 @@ window.A2_UNITS[12] = {
      ],
      "fixed": true
     }
-   ],
-   "cols": true
+   ]
   },
   {
    "id": "l2-say",
@@ -2297,54 +2295,53 @@ window.A2_UNITS[12] = {
    "stage": "write",
    "type": "read",
    "title": "Read like a writer",
-   "lead": "Read the model. Find the details you can change in your own text.",
-   "textTitle": "A Friday for everyone",
-   "textIcon": "📝",
+   "lead": "Read the model paragraph. Find the topic sentence, the details and the closing sentence.",
+   "textTitle": "My ideal school",
+   "textIcon": "🏫",
    "numbered": false,
    "text": [
-    "Let’s start Friday with English at eight. We can work in pairs and ask each other about our favourite books. After a short break, let’s go to the laboratory for Science. Please bring a ruler and a notebook for the experiment.",
-    "I’d like a longer lunch so everyone has time to eat and rest. In the afternoon we can draw the results of our experiment in Art. This way, we can practise two subjects with one project."
+    "My ideal school is small, green and friendly. Lessons start at half past eight, so nobody arrives late or sleepy. In the morning, pupils study Maths and English in pairs, and the teachers help them when they don’t understand. After a long lunch break, there is Science in a big laboratory or Art in the garden. There are no exams on Fridays. Instead, pupils finish a project and show it to the class. Everyone makes mistakes, but nobody laughs. Pupils do their best in this school because learning is fun."
    ],
    "items": [
     {
-     "q": "Which subject comes first?",
+     "q": "Which three words give the main idea?",
      "o": [
-      "English",
-      "Maths",
-      "Art"
+      "Small, green and friendly",
+      "Big, modern and quiet",
+      "Old, busy and famous"
      ],
-     "a": "English",
-     "ev": "Let’s start Friday with English at eight. We can work in pairs and ask each other about our favourite books."
+     "a": "Small, green and friendly",
+     "ev": "My ideal school is small, green and friendly."
     },
     {
-     "q": "Pupils need a ruler.",
-     "a": "True",
+     "q": "Why do lessons start at half past eight?",
+     "o": [
+      "So pupils aren’t late or tired",
+      "So teachers can mark exams",
+      "So pupils can do homework"
+     ],
+     "a": "So pupils aren’t late or tired",
+     "ev": "Lessons start at half past eight, so nobody arrives late or sleepy."
+    },
+    {
+     "q": "Pupils have an exam every Friday.",
+     "a": "False",
      "o": [
       "True",
       "False"
      ],
      "fixed": true,
-     "ev": "After a short break, let’s go to the laboratory for Science. Please bring a ruler and a notebook for the experiment."
+     "ev": "There are no exams on Fridays."
     },
     {
-     "q": "Why have a longer lunch?",
+     "q": "What does the closing sentence give?",
      "o": [
-      "To allow time to rest",
-      "To do extra homework",
-      "To leave early"
+      "A reason",
+      "A time",
+      "A question"
      ],
-     "a": "To allow time to rest",
-     "ev": "I’d like a longer lunch so everyone has time to eat and rest."
-    },
-    {
-     "q": "What will pupils draw?",
-     "o": [
-      "Science results",
-      "Book covers",
-      "A school map"
-     ],
-     "a": "Science results",
-     "ev": "In the afternoon we can draw the results of our experiment in Art. This way, we can practise two subjects with one project."
+     "a": "A reason",
+     "ev": "Pupils do their best in this school because learning is fun."
     }
    ]
   },
@@ -2352,25 +2349,26 @@ window.A2_UNITS[12] = {
    "id": "w-task",
    "stage": "write",
    "type": "write",
-   "title": "A school-day proposal",
-   "task": "Write a proposal for your ideal school day. Explain how your timetable will help other pupils.",
+   "title": "Write about your ideal school",
+   "task": "Write **one short paragraph** (**70–90 words**) about **your ideal school**. Describe the school day and give reasons.",
    "plan": [
-    "Start with a time and a pair activity.",
-    "Plan a break and a practical subject. Include equipment.",
-    "Suggest a final activity and give a reason."
+    "**Topic sentence:** use two or three adjectives. *My ideal school is …, … and …*",
+    "**The day:** say when lessons start, what pupils study and how they work.",
+    "**The place:** describe one special room or thing.",
+    "**Closing sentence:** say why pupils like learning there."
    ],
    "checklist": [
+    "My first sentence gives the topic.",
     "I used at least five school words.",
-    "I used a time and a place.",
-    "I explained one benefit with because or so.",
-    "My activities fit one day."
+    "I used the present simple correctly.",
+    "I gave one reason with because or so.",
+    "I wrote one paragraph with 70–90 words."
    ],
    "min": 70,
    "max": 90,
    "model": [
-    "A Friday for everyone",
-    "Let’s start Friday with English at eight. We can work in pairs and ask each other about our favourite books. After a short break, let’s go to the laboratory for Science. Please bring a ruler and a notebook for the experiment.",
-    "I’d like a longer lunch so everyone has time to eat and rest. In the afternoon we can draw the results of our experiment in Art. This way, we can practise two subjects with one project."
+    "My ideal school",
+    "My ideal school is small, green and friendly. Lessons start at half past eight, so nobody arrives late or sleepy. In the morning, pupils study Maths and English in pairs, and the teachers help them when they don’t understand. After a long lunch break, there is Science in a big laboratory or Art in the garden. There are no exams on Fridays. Instead, pupils finish a project and show it to the class. Everyone makes mistakes, but nobody laughs. Pupils do their best in this school because learning is fun."
    ],
    "draft": true
   },
@@ -2483,7 +2481,7 @@ window.A2_UNITS[12] = {
     "name school subjects, people, places and equipment.",
     "follow classroom instructions and talk about study habits.",
     "plan an ideal school day with a partner.",
-    "write a proposal for your class."
+    "write a short paragraph about your ideal school."
    ],
    "extra": "Teach a friend three classroom instructions. Ask them to demonstrate each one."
   }

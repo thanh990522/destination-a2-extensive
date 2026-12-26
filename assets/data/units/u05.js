@@ -6,7 +6,7 @@ window.A2_UNITS[5] = {
   n: 5, type: 'Grammar', title: 'What happened?',
   focus: 'Past simple 2 · to be · irregular verbs',
   book: 'Destination A2 · Unit 5 · pages 21–23',
-  goals: ['Use was / were in sentences, questions and short answers.', 'Use common irregular past forms (went, saw, took, ate…).', 'Understand three real speakers talk about a day, a trip and a weekend.', 'Interview a partner about last weekend and write a summary.'],
+  goals: ['Use was / were in sentences, questions and short answers.', 'Use common irregular past forms (went, saw, took, ate…).', 'Understand three real speakers talk about a day, a trip and a weekend.', 'Interview a partner about last weekend and write a paragraph about your own weekend.'],
   audio: {
     day: { title: 'How was your day?', speakers: 'Todd, USA', level: 'A2', length: '1:11', provider: 'ELLLO One Minute English A2-014', src: 'https://elllo.org/Audio/1ME-A2BEG/A2-014-TODD-PAST-TENSE.mp3', page: 'https://elllo.org/video/A2BEG/A2-014-TODD-PAST-TENSE.htm' },
     trip: { title: 'A trip to Brazil', speakers: 'A man and a woman', level: 'A2', length: '0:32', provider: 'ELLLO Sound Grammar A2-07 · Conversation 2', src: 'https://elllo.org/Audio/SoundGrammar/A2-Audio4x/A2-07-2-Past-Tense-%20Irregular-Trip.mp3', page: 'https://elllo.org/book/A2/A2-07-Past-Tense-Irregular.html' },
@@ -20,7 +20,7 @@ window.A2_UNITS[5] = {
     { id: 'l3', skill: 'listening', icon: '⛰️', name: 'Listening 3: A special weekend', caption: 'Pre-listening words → multiple choice → speaking.' },
     { id: 'read', skill: 'reading', icon: '📰', name: 'Reading: Good news stories', caption: 'Two texts, from easier to harder. Pre-reading words, then read for details.' },
     { id: 'speak', skill: 'speaking', icon: '🎤', name: 'Speaking: Interview', caption: 'Interview phrases → the missing cake information gap → interview a partner.' },
-    { id: 'write', skill: 'writing', icon: '✍️', name: 'Writing: An interview summary', caption: 'Model text → plan, write and check.' },
+    { id: 'write', skill: 'writing', icon: '✍️', name: 'Writing: My last weekend', caption: 'Model paragraph → plan, write and check.' },
     { id: 'review', skill: 'review', icon: '🏁', name: 'Review', caption: 'Unit check, can-do list and homework.' }
   ],
   cards: [
@@ -124,7 +124,7 @@ window.A2_UNITS[5] = {
         ['🏞️', 'countryside', '/ˈkʌntrisaɪd/', 'noun', 'vùng nông thôn', 'I drove to the **countryside**.'],
         ['🧘', 'clear my mind', '/klɪə maɪ maɪnd/', 'phrase', 'làm đầu óc thư thái', 'I sat by the sea and **cleared my mind**.'],
         ['😣', 'stressed', '/strest/', 'adjective', 'căng thẳng', 'I didn’t feel **stressed** at all.']] },
-    { id: 'l1-det', stage: 'l1', type: 'listen', audio: 'day', tag: 'Listening 1 · while listening', title: 'Did Todd ==do== it?', task: 'Listen twice. Choose the correct short answer.', cols: true,
+    { id: 'l1-det', stage: 'l1', type: 'listen', audio: 'day', tag: 'Listening 1 · while listening', title: 'Did Todd ==do== it?', task: 'Listen twice. Choose the correct short answer.',
       items: [
         { q: 'Did Todd wake up early?', o: ['Yes, he did.', 'No, he didn’t.'], a: 'Yes, he did.' },
         { q: 'Did he read a book?', o: ['Yes, he did.', 'No, he didn’t.'], a: 'Yes, he did.' },
@@ -150,7 +150,7 @@ window.A2_UNITS[5] = {
         ['🏖️', 'spend time', '/spend taɪm/', 'phrase', 'dành thời gian', 'We **spent** a lot of **time** at the beach.'],
         ['🌃', 'go out at night', '/ɡəʊ aʊt ət naɪt/', 'phrase', 'đi chơi buổi tối', 'We **went out at night**.'],
         ['🎶', 'nightlife', '/ˈnaɪtlaɪf/', 'noun', 'cuộc sống về đêm', 'The **nightlife** there is really good.']] },
-    { id: 'l2-det', stage: 'l2', type: 'listen', audio: 'trip', tag: 'Listening 2 · while listening', title: 'Complete the ==notes==', task: 'Listen twice. Write **one word** in each gap.', cols: true,
+    { id: 'l2-det', stage: 'l2', type: 'listen', audio: 'trip', tag: 'Listening 2 · while listening', title: 'Complete the ==notes==', task: 'Listen twice. Write **one word** in each gap.',
       items: [
         { q: 'The trip to Brazil was ___.', a: 'wonderful' },
         { q: 'She had such a great ___.', a: 'time' },
@@ -176,7 +176,7 @@ window.A2_UNITS[5] = {
         ['🍂', 'autumn', '/ˈɔːtəm/', 'noun', 'mùa thu', 'The leaves are red in **autumn**.'],
         ['💆', 'massage', '/ˈmæsɑːʒ/', 'noun', 'mát-xa', 'We had a **massage**.'],
         ['🍀', 'lucky', '/ˈlʌki/', 'adjective', 'may mắn', 'We were **lucky** with the weather.']] },
-    { id: 'l3-det', stage: 'l3', type: 'listen', audio: 'weekend', tag: 'Listening 3 · while listening', title: 'Choose the ==correct answer==', task: 'Listen twice. Choose the answers.', cols: true,
+    { id: 'l3-det', stage: 'l3', type: 'listen', audio: 'weekend', tag: 'Listening 3 · while listening', title: 'Choose the ==correct answer==', task: 'Listen twice. Choose the answers.',
       items: [
         { q: 'Who did Jill go away with?', o: ['her mum', 'her sister', 'her friends'], a: 'her mum' },
         { q: 'How did they get to the island?', o: ['by boat', 'by plane', 'by bus'], a: 'by boat' },
@@ -276,18 +276,18 @@ window.A2_UNITS[5] = {
       model: ['**A:** How was your weekend, Huy?', '**B:** It was great, thanks!', '**A:** Where did you go?', '**B:** I went to my uncle’s farm in Long An with my cousins.', '**A:** What did you do there?', '**B:** We fed the chickens and we caught fish in the river. I caught three!', '**A:** Sounds great! Was there a problem?', '**B:** Yes, I fell in the river! My phone got wet.', '**A:** Oh no! What was the best part?', '**B:** The barbecue in the evening. We ate the fish we caught.', '**A (to another pair):** Last weekend, Huy went to a farm. He caught three fish, but he fell in the river!'] },
 
     /* ---------- WRITING ---------- */
-    { id: 'w-model', stage: 'write', type: 'read', tag: 'Writing · pre-writing', title: 'Look at ==a model summary==', lead: 'Read the summary. Answer the questions.', textTitle: 'Huy’s weekend', textIcon: '🎣', numbered: false,
-      text: ['I interviewed my classmate Huy about his weekend. Last Saturday, he went to his uncle’s farm in Long An with his cousins. They fed the chickens and caught fish in the river. Huy caught three fish, but then he fell in the water and his phone got wet!', 'In the evening, they had a barbecue and ate the fish. Huy said the barbecue was the best part. He was tired but very happy when he got home on Sunday.'],
+    { id: 'w-model', stage: 'write', type: 'read', tag: 'Writing · pre-writing', title: 'Look at ==a model paragraph==', lead: 'A paragraph has a **topic sentence**, **details** and a **closing sentence**. Find them in the model.', textTitle: 'My last weekend', textIcon: '🏖️', numbered: false,
+      text: ['My last weekend was short but wonderful. On Saturday morning, my parents and I took a bus to my uncle’s house by the sea. The water was warm, so we swam for two hours. Then we ate fresh fish and drank coconut water under the trees. In the evening, I lost my glasses on the beach, and I felt terrible. Luckily, my little cousin found them in her bucket! We didn’t want to leave on Sunday, but our bus left at four. I was tired, but I was very happy.'],
       items: [
-        { q: 'Which verb is irregular?', o: ['caught', 'interviewed', 'happened'], a: 'caught', ev: 'They fed the chickens and caught fish in the river.' },
-        { q: 'Which sentence uses the past of “to be”?', o: ['He was tired but very happy', 'They fed the chickens', 'Huy caught three fish'], a: 'He was tired but very happy', ev: 'He was tired but very happy when he got home on Sunday.' },
-        { q: 'What was the problem?', o: ['He fell in the water.', 'It rained all day.', 'He lost his cousins.'], a: 'He fell in the water.', ev: 'he fell in the water and his phone got wet!' },
-        { q: 'How does the writer report Huy’s opinion?', o: ['Huy said …', 'Huy asked …', 'Huy wrote …'], a: 'Huy said …', ev: 'Huy said the barbecue was the best part.' }] },
-    { id: 'w-task', stage: 'write', type: 'write', tag: 'Writing · task', title: 'Write ==an interview summary==',
-      task: 'Write a summary (**70–90 words**) of your interview with your partner about last weekend.',
-      plan: ['Who did you interview? What about?', 'Where did he / she go? Who with?', 'What did they do? (three irregular verbs)', 'Was there a problem? What happened?', 'What was the best part? How did he / she feel?'],
-      model: ['Huy’s weekend', 'I interviewed my classmate Huy about his weekend. Last Saturday, he went to his uncle’s farm in Long An with his cousins. They fed the chickens and caught fish in the river. Huy caught three fish, but then he fell in the water and his phone got wet!', 'In the evening, they had a barbecue and ate the fish. Huy said the barbecue was the best part. He was tired but very happy when he got home on Sunday.'],
-      checklist: ['I use was / were correctly.', 'I use at least four irregular past forms.', 'I use the past simple for all finished actions.', 'I describe one problem and the best part.', 'I report my partner’s words: He / She said …', 'My summary has 70–90 words.'],
+        { q: 'Which words give the main idea?', o: ['short but wonderful', 'tired and sad', 'long and boring'], a: 'short but wonderful', ev: 'My last weekend was short but wonderful.' },
+        { q: 'What went wrong?', o: ['The writer lost some glasses.', 'The sea was too cold.', 'The bus was late.'], a: 'The writer lost some glasses.', ev: 'In the evening, I lost my glasses on the beach' },
+        { q: 'Which word introduces the good news?', o: ['Luckily', 'Then', 'Sunday'], a: 'Luckily', ev: 'Luckily, my little cousin found them in her bucket!' },
+        { q: 'What does the closing sentence describe?', o: ['the writer’s feelings', 'the weather', 'next weekend'], a: 'the writer’s feelings', ev: 'I was tired, but I was very happy.' }] },
+    { id: 'w-task', stage: 'write', type: 'write', tag: 'Writing · task', title: 'Write about ==your last weekend==',
+      task: 'Write **one short paragraph** (**70–90 words**) about **your last weekend**.',
+      plan: ['**Topic sentence:** say what your weekend was like. *My last weekend was … but …*', '**Where and who:** say where you were and who was with you (was / were).', '**The story:** tell three or four actions with irregular verbs (went, saw, ate, took…).', '**A problem or a surprise:** say what happened. *Luckily, …*', '**Closing sentence:** say how you felt in the end.'],
+      model: ['My last weekend', 'My last weekend was short but wonderful. On Saturday morning, my parents and I took a bus to my uncle’s house by the sea. The water was warm, so we swam for two hours. Then we ate fresh fish and drank coconut water under the trees. In the evening, I lost my glasses on the beach, and I felt terrible. Luckily, my little cousin found them in her bucket! We didn’t want to leave on Sunday, but our bus left at four. I was tired, but I was very happy.'],
+      checklist: ['My first sentence says what my weekend was like.', 'I use was / were correctly.', 'I use at least four irregular past forms.', 'I use one negative with didn’t + base verb.', 'I use time words (On Saturday morning, Then, In the evening…).', 'I write one paragraph with 70–90 words.'],
       min: 70, max: 90, draft: true },
 
     /* ---------- REVIEW ---------- */
@@ -304,6 +304,6 @@ window.A2_UNITS[5] = {
         { q: 'We ___ a great time in Huế.', o: ['had', 'haved', 'have'], a: 'had' },
         { q: '– Where did you go? – ___', o: ['To the zoo.', 'Yes, I did.', 'It was great.'], a: 'To the zoo.' }] },
     { id: 'u-wrap', stage: 'review', type: 'wrap', tag: 'Review', title: 'What can you ==do now==?',
-      cando: ['I can use was / were in sentences, questions and short answers.', 'I can use common irregular past forms.', 'I can make negatives and questions with did + base verb.', 'I can understand real speakers talk about a day, a trip and a weekend.', 'I can read two news stories and find details.', 'I can interview a partner about last weekend and write a summary.'] }
+      cando: ['I can use was / were in sentences, questions and short answers.', 'I can use common irregular past forms.', 'I can make negatives and questions with did + base verb.', 'I can understand real speakers talk about a day, a trip and a weekend.', 'I can read two news stories and find details.', 'I can interview a partner about last weekend and write a short paragraph about my own weekend.'] }
   ]
 };

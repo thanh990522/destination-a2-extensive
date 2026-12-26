@@ -365,22 +365,23 @@ window.A2_HOMEWORK[5] = {
    "title": "Writing",
    "icon": "✍️",
    "instructions": "Your teacher will read this part.",
-   "task": "Write an email to a friend about **a trip or a special day out** (**80–100 words**).",
+   "task": "Write **one short paragraph** (**80–100 words**) about **a trip or a day out that you remember**.",
    "plan": [
-    "Where did you go? When? Who with?",
-    "How did you get there? What was the weather like?",
-    "What did you see, eat and do? (irregular verbs)",
-    "Was there a problem? What happened?",
-    "Ask your friend about his / her weekend."
+    "**Topic sentence:** say where you went and what the trip was like. *My trip to … was …*",
+    "**The journey:** say when you went, who was with you and how you got there.",
+    "**The place:** say what you saw, ate and did (irregular verbs).",
+    "**A problem or a surprise:** say what happened.",
+    "**Closing sentence:** say why you remember this trip."
    ],
    "min": 80,
    "max": 100,
    "checklist": [
+    "My first sentence says what the paragraph is about.",
     "I use was / were correctly.",
     "I use at least six irregular past forms.",
     "I use one negative with didn’t + base verb.",
-    "I ask one question with Did …?",
-    "My email has 80–100 words."
+    "I use First, Then, After that or In the end.",
+    "I write one paragraph with 80–100 words."
    ]
   },
   {

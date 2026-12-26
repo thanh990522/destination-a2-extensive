@@ -116,13 +116,10 @@
     return `${lead(c)}${bank(c)}<div class="set" data-set="${c.id}"><div class="cloze ${c.style || 'letter'}">${c.textTitle ? `<p class="cz-title">${md(c.textTitle)}</p>` : ''}<p>${c.style === 'dialogue' ? html.replace(/(<br>)+/g, '</p><p>') : html.replace(/<br><br>/g, '</p><p>')}</p></div>${A2.checkBar(c.id, c.items.length)}</div>${transfer(c)}${note(c)}`;
   };
 
-  /* cols: 'slide' = two columns on the slide only; the lesson column is too narrow for them */
+  /* the play button is in the card head (top corner), so the questions take the full width; two columns on a wide screen */
   R.listen = (c, U, mode, part) => {
-    const a = U.audio[c.audio];
-    const items = range(c, part);
-    return `<div class="split listen">
-      <div class="side">${A2.player(a, c.audio)}</div>
-      <div class="main">${c.task ? `<p class="lead">${md(c.task)}</p>` : lead(c)}<div class="set" data-set="${setId(c, part)}">${A2.renderItems(items, c.id, { offset: part ? part.from : 0, cols: c.cols === 'slide' ? mode === 'slide' : c.cols })}${A2.checkBar(setId(c, part), items.filter(i => !['say', 'open'].includes(i.t)).length)}</div>${transfer(c)}${note(c)}</div></div>`;
+    const items = range(c, part), id = setId(c, part);
+    return `${c.task ? `<p class="lead">${md(c.task)}</p>` : lead(c)}<div class="set" data-set="${id}">${A2.renderItems(items, c.id, { offset: part ? part.from : 0, cols: true })}<div class="listen-foot">${A2.checkBar(id, items.filter(i => !['say', 'open'].includes(i.t)).length)}${A2.credit([U.audio[c.audio]])}</div></div>${transfer(c)}${note(c)}`;
   };
 
   R.read = (c, U, mode, part) => {
@@ -182,7 +179,7 @@
     const label = c.tag || (SKILL[st.skill] || [''])[0].toUpperCase();
     const book = c.book ? `<span class="booktag">📘 Book · Exercise ${esc(c.book)}${c.page ? ' · p. ' + c.page : ''}</span>` : '';
     const pt = part && part.of > 1 ? ` <span class="part">${part.k}/${part.of}</span>` : '';
-    return `<header class="card-head sk-${st.skill}"><div class="tagrow"><span class="tag">${ic(c.icon || st.icon, 'xs')}${esc(label)}${pt}</span>${book}</div><h2>${md(c.title || '')}</h2></header>`;
+    return `<header class="card-head sk-${st.skill}"><div class="tagrow"><span class="tag">${ic(c.icon || st.icon, 'xs')}${esc(label)}${pt}</span>${book}</div><h2>${md(c.title || '')}</h2>${c.type === 'listen' ? A2.player(U.audio[c.audio], c.audio) : ''}</header>`;
   };
 
   /* --- interactions common to both views: speak, role cards, models, timer, recorder, ticks --- */

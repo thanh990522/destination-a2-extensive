@@ -338,20 +338,22 @@ window.A2_HOMEWORK[2] = {
    "title": "Writing",
    "icon": "✍️",
    "instructions": "Your teacher will read this part.",
-   "task": "Choose a photo of your family or friends (real or imagined). Describe it in **60–80 words**.",
+   "task": "Choose a photo of your family or friends (real or imagined). Write **one short paragraph** (**60–80 words**) about **the photo**.",
    "plan": [
-    "Where are the people? When is it?",
-    "What is each person doing? (present continuous)",
-    "What do they like / love / think? (stative verbs)",
-    "How do you feel about the photo?"
+    "**Topic sentence:** say who is in the photo and where you are. *In this photo, my … and I are …*",
+    "**People:** say what two or three people are wearing or doing (present continuous).",
+    "**Thoughts and feelings:** say what they like, love, want or think (stative verbs).",
+    "**Closing sentence:** say why the photo is special. *I love this photo because …*"
    ],
    "min": 60,
    "max": 80,
    "checklist": [
+    "My first sentence says what the paragraph is about.",
     "I use the present continuous for actions in the photo.",
     "I spell the -ing forms correctly.",
-    "I use at least two stative verbs in the present simple.",
-    "My text has 60–80 words."
+    "I use two stative verbs in the present simple.",
+    "My last sentence says why the photo is special.",
+    "I write one paragraph with 60–80 words."
    ]
   },
   {

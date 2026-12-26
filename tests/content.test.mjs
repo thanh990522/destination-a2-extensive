@@ -136,6 +136,59 @@ for (const n of C.built.filter(n => n > 100)) {
   });
 }
 
+test('listening cards keep one small play button in the head and give the questions the full width', () => {
+  const ui = { window: {}, location: { search: '?u=1' }, URLSearchParams, document: { addEventListener() {} } };
+  vm.createContext(ui);
+  for (const name of ['core', 'cards']) vm.runInContext(read(`assets/js/${name}.js`), ui);
+  const { A2 } = ui.window, count = (s, r) => (s.match(r) || []).length;
+  for (const n of C.built.filter(n => n < 100)) {
+    const U = ctx.window.A2_UNITS[n];
+    for (const c of U.cards) {
+      const head = A2.cardHead(c, U);
+      if (c.type !== 'listen') { assert.equal(count(head, /clip-btn/g), 0, `${n} ${c.id}`); continue; }
+      const a = U.audio[c.audio];
+      assert.equal(count(head, /class="clip-btn"/g), 1, `${n} ${c.id}: one play button`);
+      assert.ok(head.includes(a.src ? `src="${a.src}"` : `data-track="${a.track}"`), `${n} ${c.id}: the button plays the right recording`);
+      for (const mode of ['lesson', 'slide']) {
+        const body = A2.renderCard(c, U, mode);
+        assert.doesNotMatch(body, /<audio|<iframe|clip-btn|class="split/, `${n} ${c.id}: no player and no side column beside the questions`);
+        assert.match(body, /class="items cols/, `${n} ${c.id}: two columns of questions`);
+        assert.ok(body.includes(`href="${a.page}"`), `${n} ${c.id}: the source stays credited`);
+      }
+    }
+  }
+});
+
+test('every writing task is one short paragraph about the topic of the Unit', () => {
+  const topics = new Set(), other = /\b(message|e-?mail|letter|diary|post|report|profile|guide|invitation|summary|proposal|enquiry|dear)\b/i;
+  const task = (p, where) => {
+    const size = `${p.min}–${p.max} words`;
+    assert.ok(p.task.startsWith('Write **one short paragraph**') || p.task.includes('. Write **one short paragraph**'), where + ' task');
+    assert.ok(p.task.includes(`(**${size}**)`), where + ' states the length');
+    assert.match(p.plan[0], /^\*\*Topic sentence:\*\*/, where); assert.match(p.plan.at(-1), /^\*\*Closing sentence:\*\*/, where);
+    assert.match(p.checklist[0], /^My first sentence /, where); assert.ok(p.checklist.at(-1).endsWith(`one paragraph with ${size}.`), where);
+    for (const text of [p.task, ...p.plan, ...p.checklist]) assert.doesNotMatch(text, other, where);
+    assert.ok(!topics.has(p.task), where + ' has its own topic'); topics.add(p.task);
+  };
+  for (const n of C.built.filter(n => n < 100)) {
+    const U = ctx.window.A2_UNITS[n], where = 'Unit ' + n, stage = U.stages.find(s => s.skill === 'writing');
+    const cards = U.cards.filter(c => c.stage === stage.id); assert.deepEqual(Array.from(cards, c => c.type), ['read', 'write'], where);
+    const [m, w] = cards, topic = m.textTitle, low = topic[0].toLowerCase() + topic.slice(1);
+    task(w, where); task(ctx.window.A2_HOMEWORK[n].parts.find(p => p.type === 'writing'), where + ' homework');
+    assert.equal(m.text.length, 1, where + ': one paragraph in the model'); assert.deepEqual([...w.model], [topic, m.text[0]], where);
+    const words = m.text[0].split(/\s+/).length; assert.ok(words >= w.min && words <= w.max, `${where}: the model has ${words} words`);
+    const at = Array.from(m.items, it => { const k = m.text[0].indexOf(it.ev); assert.ok(it.ev && k >= 0, `${where}: ${it.q}`); return [k, k + it.ev.length]; });
+    assert.equal(at[0][0], 0, where + ': question 1 looks at the topic sentence'); assert.equal(Math.max(...at.map(x => x[1])), m.text[0].length, where + ': one question looks at the closing sentence');
+    at.sort((a, b) => a[0] - b[0]).forEach((x, i) => assert.ok(!i || x[0] >= at[i - 1][1], where + ': separate evidence for every question'));
+    assert.ok((stage.name + ' ' + stage.caption).toLowerCase().includes(topic.toLowerCase()), where + ': the stage names the topic');
+    assert.match(U.goals.at(-1), /paragraph/); assert.match(U.cards.find(c => c.type === 'wrap').cando.at(-1), /paragraph/);
+    assert.equal(C.units[n - 1][8], `A short paragraph: ${low}`);
+  }
+  assert.equal(topics.size, 36);
+  C.units.forEach(u => assert.match(u[8], /^A short paragraph: \S/, 'Unit ' + u[0]));
+  assert.equal(new Set(C.units.map(u => u[8])).size, 42);
+});
+
 test('settings and icons are consistent', () => {
   const S = ctx.window.A2_SETTINGS;
   assert.ok(S.passMark >= 50 && S.passMark <= 100);
@@ -256,9 +309,6 @@ test('Review 4 follows pp. 52–53 with a separate 50-mark book total', () => {
   const gaps = A2.renderCard(u14.cards.find(c => c.id === 'exC'), u14, 'slide');
   assert.match(gaps, /<sup>5e<\/sup>/);
   assert.match(gaps, /aria-label="Gap 6d"/);
-  const u15 = ctx.window.A2_UNITS[15], hear = u15.cards.find(c => c.id === 'l2-det');
-  assert.match(A2.renderCard(hear, u15, 'slide'), /class="items cols/, 'two listening columns on the slide');
-  assert.doesNotMatch(A2.renderCard(hear, u15, 'lesson'), /class="items cols/, 'one listening column in the lesson');
   const badge = {}, label = { textContent: '36' }, classList = { toggle() {} };
   const left = { dataset: { ml: 'exE-1' }, querySelector: sel => sel === '.num' ? label : {}, classList };
   const right = { dataset: { mr: 'reply' }, querySelector: () => badge, classList };

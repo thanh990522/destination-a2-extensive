@@ -285,31 +285,64 @@
     return [ok, total];
   };
 
-  /* ---------- audio player for real recordings ---------- */
-  A2.player = (a, key) => {
+  /* ---------- recordings: one small play button for the top corner; its ring shows the progress ---------- */
+  const playSvg = '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8.5 5v14l11-7z"/><path class="i-pause" d="M6.8 5h3.7v14H6.8zM13.5 5h3.7v14h-3.7z"/></svg>';
+  A2.player = (a, key, no) => {
     if (!a) return '';
-    const src = a.type === 'soundcloud'
-      ? `<iframe class="sc" title="${esc(a.title)} – audio player" allow="autoplay" loading="lazy" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/${esc(a.track)}&color=%231d4ed8&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&visual=false"></iframe>`
-      : `<div class="pl" data-player="${key}"><button type="button" class="pl-play" data-pl="toggle" aria-label="Play or pause">▶</button><div class="pl-mid"><div class="pl-bar" data-pl="seek"><span></span></div><div class="pl-time"><span data-pl="cur">0:00</span> / <span data-pl="dur">${esc(a.length || '–:––')}</span></div></div><button type="button" class="pl-btn" data-pl="back" title="Back 5 seconds">↺ 5s</button><button type="button" class="pl-btn" data-pl="rate" title="Speed">1×</button><audio preload="none" src="${esc(a.src)}"></audio></div>`;
-    return `<div class="audio-card"><div class="audio-head">${A2.icon('🎧', 'md')}<div><b>${esc(a.title)}</b><small>${esc(a.speakers || '')}${a.level ? ' · ' + esc(a.level) : ''}${a.length ? ' · ' + esc(a.length) : ''}</small></div></div>${src}<p class="audio-src">Source: <a href="${esc(a.page)}" target="_blank" rel="noopener">${esc(a.provider || 'ELLLO')}</a></p></div>`;
+    const name = esc(a.title + (a.length ? ` (${a.length})` : ''));
+    return `<div class="clip" data-player="${esc(key)}"${a.track ? ` data-track="${esc(a.track)}"` : ''}><button type="button" class="clip-btn" aria-label="Play or pause${no ? ` clip ${no}` : ''}: ${name}" title="${name} · double-click: from the beginning">${playSvg}</button>${no ? `<b aria-hidden="true">${no}</b>` : ''}${a.src ? `<audio preload="none" src="${esc(a.src)}"></audio>` : ''}</div>`;
   };
-  const fmt = s => (isFinite(s) ? Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0') : '–:––');
-  document.addEventListener('click', e => {
-    const b = e.target.closest('[data-pl]'); if (!b) return;
-    const box = b.closest('[data-player]'); const au = box.querySelector('audio'); const act = b.dataset.pl;
-    if (act === 'toggle') {
-      document.querySelectorAll('[data-player] audio').forEach(x => { if (x !== au) x.pause(); });
-      if (au.paused) au.play().catch(() => A2.toast('The recording could not start. Check your internet connection.')); else au.pause();
-    } else if (act === 'back') au.currentTime = Math.max(0, au.currentTime - 5);
-    else if (act === 'rate') { const r = au.playbackRate === 1 ? 0.85 : au.playbackRate === 0.85 ? 0.75 : 1; au.playbackRate = r; b.textContent = r + '×'; }
-    else if (act === 'seek') { const r = b.getBoundingClientRect(); if (au.duration) au.currentTime = ((e.clientX - r.left) / r.width) * au.duration; }
+  /* the source of each recording, in small print under the questions */
+  A2.credit = list => `<p class="audio-src">${list.map((a, i) => `${list.length > 1 ? `<b>${i + 1}</b> ` : ''}${esc([a.title, a.length].filter(Boolean).join(' · '))} · <a href="${esc(a.page)}" target="_blank" rel="noopener">${esc(a.provider || 'ELLLO')}</a>`).join('<br>')}</p>`;
+
+  const playing = (box, on) => box.classList.toggle('on', on);
+  const ring = (box, part) => box.style.setProperty('--p', Math.round(part * 100));
+  const clipOf = e => e.target.closest && e.target.closest('.clip');
+  A2.hush = except => document.querySelectorAll('.clip').forEach(box => {
+    if (box === except) return;
+    const au = box.querySelector('audio'); if (au) au.pause(); else tellSc(box, 'pause');
   });
-  document.addEventListener('play', e => { const box = e.target.closest && e.target.closest('[data-player]'); if (box) box.querySelector('.pl-play').textContent = '❚❚'; }, true);
-  document.addEventListener('pause', e => { const box = e.target.closest && e.target.closest('[data-player]'); if (box) box.querySelector('.pl-play').textContent = '▶'; }, true);
-  document.addEventListener('timeupdate', e => {
-    const box = e.target.closest && e.target.closest('[data-player]'); if (!box) return; const au = e.target;
-    box.querySelector('[data-pl="cur"]').textContent = fmt(au.currentTime);
-    if (au.duration) { box.querySelector('[data-pl="dur"]').textContent = fmt(au.duration); box.querySelector('.pl-bar span').style.width = (au.currentTime / au.duration) * 100 + '%'; }
-  }, true);
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelectorAll('[data-player] audio').forEach(a => a.pause()); });
+
+  /* A recording that ELLLO publishes only on SoundCloud: the same button drives SoundCloud's own player
+     (its Widget API messages). If that player does not start, it appears beside the button to be used directly. */
+  const SC = 'https://w.soundcloud.com';
+  const tellSc = (box, method, value) => { const f = box.querySelector('iframe'); if (f) f.contentWindow.postMessage(JSON.stringify({ method, value }), SC); };
+  const hearSc = e => {
+    if (e.origin !== SC) return;
+    const box = [...document.querySelectorAll('.clip[data-track]')].find(b => { const f = b.querySelector('iframe'); return f && f.contentWindow === e.source; });
+    let m; try { m = JSON.parse(e.data); } catch (x) { return; }
+    if (!box || !m) return;
+    if (m.method === 'ready') ['play', 'pause', 'finish', 'playProgress'].forEach(v => tellSc(box, 'addEventListener', v));
+    if (m.method === 'play' || m.method === 'playProgress') { box.classList.remove('wait', 'own'); playing(box, true); }
+    if (m.method === 'playProgress' && m.value) ring(box, m.value.relativePosition || 0);
+    if (m.method === 'pause' || m.method === 'finish') playing(box, false);
+  };
+  const toggleSc = box => {
+    if (box.classList.contains('wait')) return;
+    if (box.querySelector('iframe')) return tellSc(box, 'toggle');
+    window.addEventListener('message', hearSc);
+    const f = document.createElement('iframe');
+    f.title = 'SoundCloud player'; f.allow = 'autoplay'; f.height = 20;
+    f.src = `${SC}/player/?url=https%3A//api.soundcloud.com/tracks/${box.dataset.track}&color=%230E7490&auto_play=true&show_user=true`;
+    box.append(f); box.classList.add('wait');
+    setTimeout(() => { if (box.classList.contains('wait')) { box.classList.remove('wait'); box.classList.add('own'); } }, 6000);
+  };
+  document.addEventListener('click', e => {
+    const btn = e.target.closest('.clip-btn'); if (!btn) return;
+    const box = btn.parentElement, au = box.querySelector('audio');
+    A2.hush(box);
+    if (!au) toggleSc(box);
+    else if (au.paused) au.play().catch(x => { if (x.name !== 'AbortError') A2.toast('The recording could not start. Check your internet connection.'); });
+    else au.pause();
+  });
+  /* double-click: play again from the beginning */
+  document.addEventListener('dblclick', e => {
+    const box = clipOf(e); if (!box) return;
+    const au = box.querySelector('audio');
+    if (au) { au.currentTime = 0; au.play().catch(() => {}); } else { tellSc(box, 'seekTo', 0); tellSc(box, 'play'); }
+  });
+  document.addEventListener('play', e => { const box = clipOf(e); if (box) playing(box, true); }, true);
+  document.addEventListener('pause', e => { const box = clipOf(e); if (box) playing(box, false); }, true);
+  document.addEventListener('timeupdate', e => { const box = clipOf(e); if (box && e.target.duration) ring(box, e.target.currentTime / e.target.duration); }, true);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') A2.hush(); });
 })();

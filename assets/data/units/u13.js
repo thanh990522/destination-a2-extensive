@@ -9,7 +9,7 @@ window.A2_UNITS[13] = {
   "Make plans with be going to.",
   "Use will for quick decisions, offers and predictions.",
   "Agree on a weekend outing and a backup plan.",
-  "Write a message about your plan."
+  "Write a short paragraph about your plans for the next holiday."
  ],
  "audio": {
   "a1": {
@@ -79,7 +79,7 @@ window.A2_UNITS[13] = {
    "skill": "writing",
    "icon": "✍️",
    "name": "Writing",
-   "caption": "A plan with simple predictions."
+   "caption": "A short paragraph: my plans for the next holiday."
   },
   {
    "id": "review",
@@ -854,8 +854,7 @@ window.A2_UNITS[13] = {
      ],
      "a": "Eat a lot"
     }
-   ],
-   "cols": true
+   ]
   },
   {
    "id": "l1-say",
@@ -994,8 +993,7 @@ window.A2_UNITS[13] = {
      ],
      "a": "Excited"
     }
-   ],
-   "cols": true
+   ]
   },
   {
    "id": "l2-say",
@@ -1464,54 +1462,53 @@ window.A2_UNITS[13] = {
    "stage": "write",
    "type": "read",
    "title": "Read like a writer",
-   "lead": "Read the model. Find the details you can change in your own text.",
-   "textTitle": "Our Sunday trip",
-   "textIcon": "📝",
+   "lead": "Read the model paragraph. Find the topic sentence, the details and the closing sentence.",
+   "textTitle": "My plans for the next holiday",
+   "textIcon": "🏔️",
    "numbered": false,
    "text": [
-    "Hi Tâm, are you free on Sunday? We’re going to visit the new park by the river. We’ve already chosen a bus that leaves at nine. Shall we meet at the station fifteen minutes before that?",
-    "I’ll bring sandwiches and some water. Can you bring a ball? I think it’ll be sunny, but we can go to the sports centre if it rains. Please let me know tonight so I can buy the tickets."
+    "I’m really excited about the next school holiday. My family is going to spend five days at my aunt’s house in the mountains. We’re going to travel by train, and my parents have already bought the tickets. I’m going to help my aunt on her farm and visit a waterfall with my cousins. I think it’ll be cold at night, so I’m going to take a warm jacket. My little sister will probably ask a hundred questions on the train! I’m sure we’ll have a great time together."
    ],
    "items": [
     {
-     "q": "How will the friends travel?",
+     "q": "What does the topic sentence give?",
      "o": [
-      "By bus",
-      "By train",
-      "By bike"
+      "The topic and a feeling",
+      "The time of the train",
+      "The weather"
      ],
-     "a": "By bus",
-     "ev": "Hi Tâm, are you free on Sunday? We’re going to visit the new park by the river. We’ve already chosen a bus that leaves at nine."
+     "a": "The topic and a feeling",
+     "ev": "I’m really excited about the next school holiday."
     },
     {
-     "q": "What is the proposed meeting time?",
+     "q": "What have the parents already done?",
      "o": [
-      "8.45",
-      "9.15",
-      "9.45"
+      "Bought the tickets",
+      "Packed a jacket",
+      "Visited the farm"
      ],
-     "a": "8.45",
-     "ev": "Shall we meet at the station fifteen minutes before that?"
+     "a": "Bought the tickets",
+     "ev": "my parents have already bought the tickets"
     },
     {
-     "q": "Who will bring the food?",
+     "q": "Why is the writer going to take a jacket?",
      "o": [
-      "The writer",
-      "Tâm",
-      "The driver"
+      "The nights will be cold",
+      "It’s a present for an aunt",
+      "It’s going to rain on the train"
      ],
-     "a": "The writer",
-     "ev": "I’ll bring sandwiches and some water. Can you bring a ball?"
+     "a": "The nights will be cold",
+     "ev": "I think it’ll be cold at night, so I’m going to take a warm jacket."
     },
     {
-     "q": "The writer has a second plan for bad weather.",
+     "q": "The closing sentence is a prediction.",
      "a": "True",
      "o": [
       "True",
       "False"
      ],
      "fixed": true,
-     "ev": "I think it’ll be sunny, but we can go to the sports centre if it rains. Please let me know tonight so I can buy the tickets."
+     "ev": "I’m sure we’ll have a great time together."
     }
    ]
   },
@@ -1519,25 +1516,26 @@ window.A2_UNITS[13] = {
    "id": "w-task",
    "stage": "write",
    "type": "write",
-   "title": "A plan with simple predictions",
-   "task": "Invite a classmate to a weekend activity. Describe your plan, make an offer and predict how the day will go.",
+   "title": "Write about your plans for the next holiday",
+   "task": "Write **one short paragraph** (**70–90 words**) about **your plans for the next holiday**. Include two predictions.",
    "plan": [
-    "Give a time, place and travel plan.",
-    "Offer to bring something and make a request.",
-    "Predict the weather and suggest a second plan."
+    "**Topic sentence:** say how you feel about the holiday. *I’m … about the next holiday.*",
+    "**Plans:** say where you are going to go, how, who with and what you are going to do.",
+    "**Predictions:** write about the weather, the food or the people. *I think … will …*",
+    "**Closing sentence:** say what kind of holiday it will be."
    ],
    "checklist": [
-    "I used be going to for a plan.",
-    "I used will for an offer and a prediction.",
-    "I asked a question.",
-    "I included an alternative."
+    "My first sentence gives the topic.",
+    "I used be going to for my plans.",
+    "I used will for two predictions.",
+    "I gave one reason with because or so.",
+    "I wrote one paragraph with 70–90 words."
    ],
    "min": 70,
    "max": 90,
    "model": [
-    "Our Sunday trip",
-    "Hi Tâm, are you free on Sunday? We’re going to visit the new park by the river. We’ve already chosen a bus that leaves at nine. Shall we meet at the station fifteen minutes before that?",
-    "I’ll bring sandwiches and some water. Can you bring a ball? I think it’ll be sunny, but we can go to the sports centre if it rains. Please let me know tonight so I can buy the tickets."
+    "My plans for the next holiday",
+    "I’m really excited about the next school holiday. My family is going to spend five days at my aunt’s house in the mountains. We’re going to travel by train, and my parents have already bought the tickets. I’m going to help my aunt on her farm and visit a waterfall with my cousins. I think it’ll be cold at night, so I’m going to take a warm jacket. My little sister will probably ask a hundred questions on the train! I’m sure we’ll have a great time together."
    ],
    "draft": true
   },
@@ -1650,7 +1648,7 @@ window.A2_UNITS[13] = {
     "make plans with be going to.",
     "use will for quick decisions, offers and predictions.",
     "agree on a weekend outing and a backup plan.",
-    "write a message about your plan."
+    "write a short paragraph about your plans for the next holiday."
    ],
    "extra": "Tell a partner one thing you have planned and make one offer to help them."
   }

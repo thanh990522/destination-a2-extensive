@@ -9,7 +9,7 @@ window.A2_UNITS[17] = {
   "Use can, could and may for ability and permission.",
   "Explain rules with must, mustn’t and have to.",
   "Give advice with should and say what might happen.",
-  "Write a short message with advice."
+  "Write a short paragraph about rules that help you at school."
  ],
  "audio": {
   "a1": {
@@ -79,7 +79,7 @@ window.A2_UNITS[17] = {
    "skill": "writing",
    "icon": "✍️",
    "name": "Writing",
-   "caption": "A short advice message."
+   "caption": "A short paragraph: rules that help us at school."
   },
   {
    "id": "review",
@@ -783,8 +783,7 @@ window.A2_UNITS[17] = {
      "fixed": true,
      "why": "She says **OK. I will do that. Thanks for your advice.**"
     }
-   ],
-   "cols": "slide"
+   ]
   },
   {
    "id": "l1-say",
@@ -934,8 +933,7 @@ window.A2_UNITS[17] = {
      ],
      "a": "On the website"
     }
-   ],
-   "cols": "slide"
+   ]
   },
   {
    "id": "l2-say",
@@ -1468,57 +1466,53 @@ window.A2_UNITS[17] = {
    "stage": "write",
    "type": "read",
    "title": "Read like a writer",
-   "lead": "Read the model. Find the details you can change in your own text.",
-   "textTitle": "Advice for Tú",
-   "textIcon": "💌",
+   "lead": "Read the model paragraph. Find the topic sentence, the details and the closing sentence.",
+   "textTitle": "Rules that help us at school",
+   "textIcon": "✅",
    "numbered": false,
    "text": [
-    "Hi Tú,",
-    "I’m sorry you’re so tired. I think you should go to bed earlier, and you shouldn’t take your phone to your room. You might sleep much better without it.",
-    "You don’t have to finish all your projects this week. You could ask Ms Lan for more time. She’s very kind, so she may say yes. You must eat breakfast, though! You can’t study well when you’re hungry.",
-    "Call me tonight if you want to talk. I can help you with the science poster.",
-    "Take care, Vân"
+    "I don’t love every school rule, but I think good rules help us. At my school, lessons start at seven, so we must arrive on time. We have to wear a uniform from Monday to Friday, but we don’t have to wear one on Saturday. We mustn’t run on the stairs because somebody might fall. We can use our phones at lunchtime, but we should put them away before class. New pupils may find these rules difficult at first. They shouldn’t worry, because the rules keep everyone safe."
    ],
    "items": [
     {
-     "q": "Why is Vân writing to Tú?",
+     "q": "What is the writer’s opinion?",
      "o": [
-      "Tú is very tired",
-      "Tú has lost a phone",
-      "Tú was late for school"
+      "Good rules are useful",
+      "All rules are boring",
+      "Schools need more rules"
      ],
-     "a": "Tú is very tired",
-     "ev": "I’m sorry you’re so tired."
+     "a": "Good rules are useful",
+     "ev": "I don’t love every school rule, but I think good rules help us."
     },
     {
-     "q": "What does Vân say about Tú’s phone?",
+     "q": "Pupils have to wear a uniform on Saturday.",
+     "a": "False",
      "o": [
-      "Don’t take it to the bedroom",
-      "Use it to study",
-      "Give it to Ms Lan"
+      "True",
+      "False"
      ],
-     "a": "Don’t take it to the bedroom",
-     "ev": "I think you should go to bed earlier, and you shouldn’t take your phone to your room."
+     "fixed": true,
+     "ev": "we don’t have to wear one on Saturday"
     },
     {
-     "q": "Is Ms Lan certain to give more time?",
+     "q": "Why mustn’t pupils run on the stairs?",
      "o": [
-      "No, but it’s possible",
-      "Yes, she is",
-      "No, she can’t"
+      "It’s dangerous",
+      "It’s noisy",
+      "It’s too slow"
      ],
-     "a": "No, but it’s possible",
-     "ev": "She’s very kind, so she may say yes."
+     "a": "It’s dangerous",
+     "ev": "We mustn’t run on the stairs because somebody might fall."
     },
     {
-     "q": "What does Vân offer to do?",
+     "q": "What does the closing sentence do?",
      "o": [
-      "Help with a poster",
-      "Cook breakfast",
-      "Call Ms Lan"
+      "It gives advice and a reason",
+      "It adds a new rule",
+      "It asks a question"
      ],
-     "a": "Help with a poster",
-     "ev": "I can help you with the science poster."
+     "a": "It gives advice and a reason",
+     "ev": "They shouldn’t worry, because the rules keep everyone safe."
     }
    ]
   },
@@ -1526,28 +1520,26 @@ window.A2_UNITS[17] = {
    "id": "w-task",
    "stage": "write",
    "type": "write",
-   "title": "A short advice message",
-   "task": "Write to a friend who has a problem. Give advice, say what isn’t necessary and offer to help.",
+   "title": "Write about rules that help you at school",
+   "task": "Write **one short paragraph** (**70–90 words**) about **rules that help you at school**. Say why they are useful.",
    "plan": [
-    "Say what the problem is and show you care.",
-    "Give two pieces of advice. Say one thing your friend doesn’t have to do.",
-    "Say what might happen and offer to help."
+    "**Topic sentence:** give your opinion about school rules. *I think good rules …*",
+    "**Rules:** explain two rules with must, mustn’t or have to. Give a reason.",
+    "**Choices:** say one thing you can do and one thing you don’t have to do.",
+    "**Closing sentence:** give advice to a new pupil. *New pupils should …*"
    ],
    "checklist": [
-    "I used should and shouldn’t for advice.",
+    "My first sentence gives my opinion.",
+    "I used must, mustn’t or have to for rules.",
     "I used don’t have to for something that isn’t necessary.",
-    "I used may, might or could for a possibility.",
-    "I offered to help."
+    "I used should, may, might or could once.",
+    "I wrote one paragraph with 70–90 words."
    ],
    "min": 70,
    "max": 90,
    "model": [
-    "A short advice message",
-    "Hi Tú,",
-    "I’m sorry you’re so tired. I think you should go to bed earlier, and you shouldn’t take your phone to your room. You might sleep much better without it.",
-    "You don’t have to finish all your projects this week. You could ask Ms Lan for more time. She’s very kind, so she may say yes. You must eat breakfast, though! You can’t study well when you’re hungry.",
-    "Call me tonight if you want to talk. I can help you with the science poster.",
-    "Take care, Vân"
+    "Rules that help us at school",
+    "I don’t love every school rule, but I think good rules help us. At my school, lessons start at seven, so we must arrive on time. We have to wear a uniform from Monday to Friday, but we don’t have to wear one on Saturday. We mustn’t run on the stairs because somebody might fall. We can use our phones at lunchtime, but we should put them away before class. New pupils may find these rules difficult at first. They shouldn’t worry, because the rules keep everyone safe."
    ],
    "draft": true
   },
@@ -1660,7 +1652,7 @@ window.A2_UNITS[17] = {
     "use can, could and may for ability and permission.",
     "explain rules with must, mustn’t and have to.",
     "give advice with should and say what might happen.",
-    "write a short message with advice."
+    "write a short paragraph about rules that help you at school."
    ],
    "extra": "Write three rules and three pieces of advice for a new student at your school. Ask a friend to add one more."
   }

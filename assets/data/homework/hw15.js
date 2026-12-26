@@ -396,18 +396,21 @@ window.A2_HOMEWORK[15] = {
    "instructions": "Write 80–100 words. Follow the plan and check your work.",
    "auto": false,
    "type": "writing",
-   "task": "Write about a job you would like to do one day. Explain why it would suit you.",
+   "task": "Write **one short paragraph** (**80–100 words**) about **someone you know who has an interesting job**.",
    "plan": [
-    "Name the job and say where people do it.",
-    "Describe two things you are good at that help in this job.",
-    "Say one difficult thing about it and give your opinion."
+    "**Topic sentence:** name the person and the job. *My … is a …, and it’s an interesting job.*",
+    "**A working day:** say where and when the person works and what he or she does.",
+    "**Good and bad:** describe one thing the person enjoys and one difficult thing.",
+    "**Closing sentence:** say if this job is suitable for you and why."
    ],
    "min": 80,
    "max": 100,
    "checklist": [
+    "My first sentence names the person and the job.",
     "I used at least five work words.",
-    "I gave reasons with because.",
-    "I used I’d like to or I’m interested in."
+    "I used the present simple correctly (he / she + -s).",
+    "I gave one reason with because or so.",
+    "I wrote one paragraph with 80–100 words."
    ]
   },
   {

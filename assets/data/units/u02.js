@@ -6,7 +6,7 @@ window.A2_UNITS[2] = {
   n: 2, type: 'Grammar', title: 'Life at home right now',
   focus: 'Present continuous · stative verbs',
   book: 'Destination A2 · Unit 2 · pages 9–11',
-  goals: ['Use the present continuous for actions now and for a limited time.', 'Choose between the present simple, the present continuous and stative verbs.', 'Understand three short real recordings about home life.', 'Describe your home in a video call and write a live update.'],
+  goals: ['Use the present continuous for actions now and for a limited time.', 'Choose between the present simple, the present continuous and stative verbs.', 'Understand three short real recordings about home life.', 'Describe your home in a video call and write a paragraph about it.'],
   audio: {
     fam: { title: 'Where’s Mom?', speakers: 'A brother and a sister', level: 'A2', length: '0:38', provider: 'ELLLO Sound Grammar A2-03 · Conversation 2', src: 'https://elllo.org/Audio/SoundGrammar/A2-Audio4x/A2-03-2-Present-Continuous-Family.mp3', page: 'https://elllo.org/book/A2/A2-03-Present-Continuous.html' },
     now: { title: 'What are you doing right now?', speakers: 'Elizabeth, USA', level: 'A2', length: '1:01', provider: 'ELLLO One Minute English A2-042', src: 'https://elllo.org/Audio/1ME-A2BEG/A2-042-ELISABETH-WHAT-DOING-RIGHT-NOW.mp3', page: 'https://elllo.org/video/A2BEG/A2-042-ELISABETH-WHAT-DOING-RIGHT-NOW.htm' },
@@ -20,7 +20,7 @@ window.A2_UNITS[2] = {
     { id: 'l3', skill: 'listening', icon: '🍲', name: 'Listening 3: It smells great!', caption: 'Pre-listening words → multiple choice → speaking.' },
     { id: 'read', skill: 'reading', icon: '📱', name: 'Reading: At home this week', caption: 'Two texts, from easier to harder. Pre-reading words, then read for details.' },
     { id: 'speak', skill: 'speaking', icon: '📞', name: 'Speaking: A video call', caption: 'Useful phrases → spot the difference → role play.' },
-    { id: 'write', skill: 'writing', icon: '✍️', name: 'Writing: A live update', caption: 'Model text → plan, write and check.' },
+    { id: 'write', skill: 'writing', icon: '✍️', name: 'Writing: My home right now', caption: 'Model paragraph → plan, write and check.' },
     { id: 'review', skill: 'review', icon: '🏁', name: 'Review', caption: 'Unit check, can-do list and homework.' }
   ],
   cards: [
@@ -122,7 +122,7 @@ window.A2_UNITS[2] = {
         ['📻', 'radio', '/ˈreɪdiəʊ/', 'noun', 'đài, ra-đi-ô', 'He’s listening to the **radio**.'],
         ['📰', 'the news', '/ðə njuːz/', 'noun', 'tin tức, thời sự', 'I watch **the news** at seven.'],
         ['🔧', 'not working', '/nɒt ˈwɜːkɪŋ/', 'phrase', 'bị hỏng, không hoạt động', 'The TV **isn’t working**.']] },
-    { id: 'l1-det', stage: 'l1', type: 'listen', audio: 'fam', tag: 'Listening 1 · while listening', title: 'Complete the ==notes==', task: 'Listen twice. Write **one word** in each gap.', cols: true,
+    { id: 'l1-det', stage: 'l1', type: 'listen', audio: 'fam', tag: 'Listening 1 · while listening', title: 'Complete the ==notes==', task: 'Listen twice. Write **one word** in each gap.',
       items: [
         { q: 'Mom is in the ___.', a: 'kitchen' },
         { q: 'She is cooking ___.', a: 'dinner' },
@@ -147,7 +147,7 @@ window.A2_UNITS[2] = {
         ['🐕', 'walk the dog', '/wɔːk ðə dɒɡ/', 'phrase', 'dắt chó đi dạo', 'I **walk the dog** every morning.'],
         ['🍵', 'brew a cup of tea', '/bruː ə kʌp əv tiː/', 'phrase', 'pha một tách trà', 'I **brew a cup of tea** at three.'],
         ['✅', 'finish up', '/ˈfɪnɪʃ ʌp/', 'phrasal verb', 'làm xong, kết thúc', 'I’m **finishing up** work for the day.']] },
-    { id: 'l2-det', stage: 'l2', type: 'listen', audio: 'now', tag: 'Listening 2 · while listening', title: 'True or ==False?==', task: 'Listen twice. Are the sentences true or false?', cols: true,
+    { id: 'l2-det', stage: 'l2', type: 'listen', audio: 'now', tag: 'Listening 2 · while listening', title: 'True or ==False?==', task: 'Listen twice. Are the sentences true or false?',
       items: [
         { q: 'Elizabeth is working in an office in the city.', o: ['True', 'False'], a: 'False', why: 'She is working in her home office.' },
         { q: 'There is a lot of natural light in her room.', o: ['True', 'False'], a: 'True' },
@@ -170,7 +170,7 @@ window.A2_UNITS[2] = {
         ['😋', 'have a taste', '/hæv ə teɪst/', 'phrase', 'nếm thử', 'Here, **have a taste**!'],
         ['🤩', 'fantastic', '/fænˈtæstɪk/', 'adjective', 'tuyệt vời', 'This tastes **fantastic**!'],
         ['😊', 'glad', '/ɡlæd/', 'adjective', 'vui mừng', 'I’m **glad** you like it.']] },
-    { id: 'l3-det', stage: 'l3', type: 'listen', audio: 'smell', tag: 'Listening 3 · while listening', title: 'Choose the ==correct answer==', task: 'Listen twice. Choose the answers.', cols: true,
+    { id: 'l3-det', stage: 'l3', type: 'listen', audio: 'smell', tag: 'Listening 3 · while listening', title: 'Choose the ==correct answer==', task: 'Listen twice. Choose the answers.',
       items: [
         { q: 'What is the woman making?', o: ['chicken stew', 'chicken soup', 'fried chicken'], a: 'chicken stew' },
         { q: 'The man says the food ___ great.', o: ['smells', 'sounds', 'feels'], a: 'smells' },
@@ -271,18 +271,18 @@ window.A2_UNITS[2] = {
       model: ['**A:** Hi Lan! What are you up to?', '**B:** Hi! I’m just doing my homework. My brother is playing the guitar, so it’s really noisy!', '**A:** Oh no! I’m in the kitchen. My dad is making pizza. It smells fantastic.', '**B:** Lucky you! What’s your sister doing?', '**A:** She’s sleeping. Are you free at five? Let’s go to the park.', '**B:** Good idea. See you at five. Talk to you soon!'] },
 
     /* ---------- WRITING ---------- */
-    { id: 'w-model', stage: 'write', type: 'read', tag: 'Writing · pre-writing', title: 'Look at ==a model update==', lead: 'Read Mai’s message. Answer the questions.', textTitle: 'Hi Lan!', textIcon: '💬', numbered: false,
-      text: ['I’m sitting on the balcony with a cup of tea. It’s a lovely afternoon. My mum is cooking dinner in the kitchen, and it smells wonderful. My brother is playing the guitar in his room. He isn’t very good, but he loves it! My dad is watering the plants.', 'I’m doing my English homework right now, but I want to go out later. Are you free at six?', 'Love, Mai'],
+    { id: 'w-model', stage: 'write', type: 'read', tag: 'Writing · pre-writing', title: 'Look at ==a model paragraph==', lead: 'A paragraph has a **topic sentence**, **details** and a **closing sentence**. Find them in the model.', textTitle: 'My home right now', textIcon: '🏠', numbered: false,
+      text: ['It’s Sunday evening, and my home is full of life. My mum and my grandmother are cooking in the kitchen. They’re making fish soup, and it smells wonderful. My brother is playing the guitar in his room. He doesn’t play very well, but he loves it! My dad is watering the plants, and our cat is sleeping under a chair. I’m sitting on the balcony with a cup of tea. I love Sunday evenings because we’re all together.'],
       items: [
-        { q: 'Where is Mai?', o: ['on the balcony', 'in the kitchen', 'in her room'], a: 'on the balcony', ev: 'I’m sitting on the balcony with a cup of tea.' },
-        { q: 'Which verb is a stative verb?', o: ['loves', 'cooking', 'playing'], a: 'loves', ev: 'he loves it!' },
-        { q: 'Which phrase uses a sense verb?', o: ['it smells wonderful', 'He isn’t very good', 'Are you free at six?'], a: 'it smells wonderful', ev: 'it smells wonderful' },
-        { q: 'What does Mai want to do?', o: ['go out later', 'cook dinner', 'play the guitar'], a: 'go out later', ev: 'I want to go out later' }] },
-    { id: 'w-task', stage: 'write', type: 'write', tag: 'Writing · task', title: 'Write ==a live update==',
-      task: 'Write a message (**60–80 words**) to a friend. Tell them what is happening at your home **right now**.',
-      plan: ['Say where you are and what you are doing.', 'Say what two or three family members (or pets) are doing.', 'Use at least two stative verbs (like, love, want, think…).', 'Use one sense verb + adjective (It smells / looks…).', 'Ask a question or suggest a plan.'],
-      model: ['Hi Lan!', 'I’m sitting on the balcony with a cup of tea. It’s a lovely afternoon. My mum is cooking dinner in the kitchen, and it smells wonderful. My brother is playing the guitar in his room. He isn’t very good, but he loves it! My dad is watering the plants.', 'I’m doing my English homework right now, but I want to go out later. Are you free at six?', 'Love, Mai'],
-      checklist: ['I use the present continuous for actions now.', 'I spell the -ing forms correctly.', 'I use at least two stative verbs in the present simple.', 'I use one sense verb + adjective.', 'I ask a question or suggest a plan.', 'My message has 60–80 words.'],
+        { q: 'What is the paragraph about?', o: ['a family at home now', 'a family trip last Sunday', 'a new flat'], a: 'a family at home now', ev: 'It’s Sunday evening, and my home is full of life.' },
+        { q: 'Which part uses a sense verb + adjective?', o: ['it smells wonderful', 'he loves it', 'they’re making fish soup'], a: 'it smells wonderful', ev: 'it smells wonderful' },
+        { q: 'Which verb is a stative verb?', o: ['loves', 'playing', 'watering'], a: 'loves', ev: 'He doesn’t play very well, but he loves it!' },
+        { q: 'How does the writer finish the paragraph?', o: ['with a feeling and a reason', 'with a new activity', 'with a question'], a: 'with a feeling and a reason', ev: 'I love Sunday evenings because we’re all together.' }] },
+    { id: 'w-task', stage: 'write', type: 'write', tag: 'Writing · task', title: 'Write about ==your home right now==',
+      task: 'Write **one short paragraph** (**60–80 words**) about **your home right now**. Say what two or three people (or pets) are doing.',
+      plan: ['**Topic sentence:** say what time it is and what your home is like now. *It’s … o’clock, and my home is …*', '**People:** say where they are and what they are doing. *My … is …-ing in the …*', '**Senses and feelings:** *It smells / looks / sounds …* · *He / She likes / loves / wants …*', '**Closing sentence:** say how you feel and why. *I’m happy because …*'],
+      model: ['My home right now', 'It’s Sunday evening, and my home is full of life. My mum and my grandmother are cooking in the kitchen. They’re making fish soup, and it smells wonderful. My brother is playing the guitar in his room. He doesn’t play very well, but he loves it! My dad is watering the plants, and our cat is sleeping under a chair. I’m sitting on the balcony with a cup of tea. I love Sunday evenings because we’re all together.'],
+      checklist: ['My first sentence says what the paragraph is about.', 'I use the present continuous for actions now.', 'I spell the -ing forms correctly.', 'I use two stative verbs in the present simple (like, love, want, think…).', 'I use one sense verb + adjective.', 'I write one paragraph with 60–80 words.'],
       min: 60, max: 80, draft: true },
 
     /* ---------- REVIEW ---------- */
@@ -299,6 +299,6 @@ window.A2_UNITS[2] = {
         { q: 'Grandma is watering her plants on the…', o: ['balcony', 'fridge', 'radio'], a: 'balcony' },
         { q: 'Please take ___ the rubbish.', o: ['out', 'up', 'off'], a: 'out' }] },
     { id: 'u-wrap', stage: 'review', type: 'wrap', tag: 'Review', title: 'What can you ==do now==?',
-      cando: ['I can use the present continuous for actions now and for a limited time.', 'I can choose between the present simple and the present continuous.', 'I can use stative verbs correctly.', 'I can understand short real recordings about home life.', 'I can read two texts and find details.', 'I can describe my home in a video call and write a live update.'] }
+      cando: ['I can use the present continuous for actions now and for a limited time.', 'I can choose between the present simple and the present continuous.', 'I can use stative verbs correctly.', 'I can understand short real recordings about home life.', 'I can read two texts and find details.', 'I can describe my home in a video call and write a short paragraph about it.'] }
   ]
 };

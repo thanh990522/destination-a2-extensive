@@ -6,7 +6,7 @@ window.A2_UNITS[4] = {
   n: 4, type: 'Grammar', title: 'A memorable day',
   focus: 'Past simple 1 · regular verbs',
   book: 'Destination A2 · Unit 4 · pages 18–20',
-  goals: ['Make past simple sentences, negatives, questions and short answers with regular verbs.', 'Spell and say -ed endings correctly and use past time expressions.', 'Understand three real speakers talk about what they did.', 'Tell the story of a day in order and write a diary entry.'],
+  goals: ['Make past simple sentences, negatives, questions and short answers with regular verbs.', 'Spell and say -ed endings correctly and use past time expressions.', 'Understand three real speakers talk about what they did.', 'Tell the story of a day in order and write a paragraph about it.'],
   audio: {
     chores: { title: 'Weekend chores', speakers: 'A man and a woman', level: 'A2', length: '0:36', provider: 'ELLLO Sound Grammar A2-06 · Conversation 1', src: 'https://elllo.org/Audio/SoundGrammar/A2-Audio4x/A2-06-1-Past-Tense-Regular.mp3', page: 'https://elllo.org/book/A2/A2-06-Past-Tense-Ed.html' },
     night: { title: 'What did you do last night?', speakers: 'Jill, Australia', level: 'A2', length: '1:07', provider: 'ELLLO One Minute English A2-023', src: 'https://elllo.org/Audio/1ME-A2BEG/A2-023-JILL-LAST-NIGHT.mp3', page: 'https://elllo.org/video/A2BEG/A2-023-JILL-LAST-NIGHT.htm' },
@@ -20,7 +20,7 @@ window.A2_UNITS[4] = {
     { id: 'l3', skill: 'listening', icon: '💻', name: 'Listening 3: Old friends', caption: 'Pre-listening words → true or false → speaking.' },
     { id: 'read', skill: 'reading', icon: '📔', name: 'Reading: Days to remember', caption: 'Two texts, from easier to harder. Pre-reading words, then read for details.' },
     { id: 'speak', skill: 'speaking', icon: '🗣️', name: 'Speaking: Tell the story', caption: 'Story phrases → two Saturdays information gap → tell a memorable day.' },
-    { id: 'write', skill: 'writing', icon: '✍️', name: 'Writing: A diary entry', caption: 'Model text → plan, write and check.' },
+    { id: 'write', skill: 'writing', icon: '✍️', name: 'Writing: A memorable day', caption: 'Model paragraph → plan, write and check.' },
     { id: 'review', skill: 'review', icon: '🏁', name: 'Review', caption: 'Unit check, can-do list and homework.' }
   ],
   cards: [
@@ -143,7 +143,7 @@ window.A2_UNITS[4] = {
         ['👕', 'pick up (clothes)', '/pɪk ʌp/', 'phrasal verb', 'nhặt (quần áo) lên', 'I **picked up** my dirty clothes.'],
         ['🗑️', 'empty the rubbish', '/ˈempti ðə ˈrʌbɪʃ/', 'phrase', 'đổ rác', 'He **emptied the rubbish**.'],
         ['✨', 'respectable', '/rɪˈspektəbl/', 'adjective', 'tươm tất, coi được', 'Now my room looks **respectable**.']] },
-    { id: 'l1-det', stage: 'l1', type: 'listen', audio: 'chores', tag: 'Listening 1 · while listening', title: 'Who ==did== it?', task: 'Listen twice. Choose **the woman**, **the man** or **both**.', cols: true,
+    { id: 'l1-det', stage: 'l1', type: 'listen', audio: 'chores', tag: 'Listening 1 · while listening', title: 'Who ==did== it?', task: 'Listen twice. Choose **the woman**, **the man** or **both**.',
       items: [
         { q: 'Who washed the dishes?', o: ['the woman', 'the man', 'both'], a: 'the woman' },
         { q: 'Who vacuumed?', o: ['the woman', 'the man', 'both'], a: 'the woman' },
@@ -170,7 +170,7 @@ window.A2_UNITS[4] = {
         ['🍰', 'dessert', '/dɪˈzɜːt/', 'noun', 'món tráng miệng', 'We **wanted** some **dessert**.'],
         ['🧋', 'bubble tea shop', '/ˈbʌbl tiː ʃɒp/', 'noun', 'quán trà sữa', 'We **walked** to a **bubble tea shop**.'],
         ['🚪', 'get kicked out', '/ɡet kɪkt aʊt/', 'phrase', 'bị đuổi ra ngoài', 'We were scared we would **get kicked out**.']] },
-    { id: 'l2-det', stage: 'l2', type: 'listen', audio: 'night', tag: 'Listening 2 · while listening', title: 'Complete ==Jill’s night==', task: 'Listen twice. Write **one word** in each gap.', cols: true,
+    { id: 'l2-det', stage: 'l2', type: 'listen', audio: 'night', tag: 'Listening 2 · while listening', title: 'Complete ==Jill’s night==', task: 'Listen twice. Write **one word** in each gap.',
       items: [
         { q: 'Jill’s friend ___ dinner for them.', a: 'cooked' },
         { q: 'They ate, talked, laughed and ___ a little.', a: 'danced' },
@@ -195,7 +195,7 @@ window.A2_UNITS[4] = {
         ['🤝', 'reunite', '/ˌriːjuːˈnaɪt/', 'verb', 'gặp lại, đoàn tụ', 'We **reunited** on Facebook.'],
         ['🪖', 'army buddies', '/ˈɑːmi ˈbʌdiz/', 'noun', 'bạn trong quân đội', 'He misses his **army buddies**.'],
         ['🎉', 'a lot of fun', '/ə lɒt əv fʌn/', 'phrase', 'rất vui', 'It’s **a lot of fun**.']] },
-    { id: 'l3-det', stage: 'l3', type: 'listen', audio: 'friends', tag: 'Listening 3 · while listening', title: 'True or ==False==?', task: 'Listen twice. Are the sentences true or false?', cols: true,
+    { id: 'l3-det', stage: 'l3', type: 'listen', audio: 'friends', tag: 'Listening 3 · while listening', title: 'True or ==False==?', task: 'Listen twice. Are the sentences true or false?',
       items: [
         { q: 'The woman went out last night.', o: ['True', 'False'], a: 'False' },
         { q: 'She talked with her friends on Zoom.', o: ['True', 'False'], a: 'True' },
@@ -296,18 +296,18 @@ window.A2_UNITS[4] = {
       model: ['**A:** Two years ago, my family travelled to Phú Quốc for my birthday.', '**B:** Lucky you! What did you do?', '**A:** First, we checked in at the hotel. Then we walked to the beach and played in the sea. After that, we tried grilled seafood.', '**B:** That sounds fun! Did anything go wrong?', '**A:** Yes! On the second day it rained, so we didn’t visit the island. We stayed in and played cards.', '**B:** Oh no! What happened next?', '**A:** In the end, the sun appeared in the evening and we watched the sunset. It was my best birthday!'] },
 
     /* ---------- WRITING ---------- */
-    { id: 'w-model', stage: 'write', type: 'read', tag: 'Writing · pre-writing', title: 'Look at ==a model diary entry==', lead: 'Read the diary entry. Answer the questions.', textTitle: 'Sunday 8 March', textIcon: '📔', numbered: false,
-      text: ['Today I visited the flower market with my mum. First, we walked around and looked at the flowers. Then Mum chose some yellow ones for our living room and I carried them to the car. After that, we stopped at a small café and I tried egg coffee for the first time.', 'In the afternoon, I wanted to practise the piano, but my little brother cried all the time! In the end, I helped him with his puzzle and we laughed a lot. It was a lovely, simple day.'],
+    { id: 'w-model', stage: 'write', type: 'read', tag: 'Writing · pre-writing', title: 'Look at ==a model paragraph==', lead: 'A paragraph has a **topic sentence**, **details** and a **closing sentence**. Find them in the model.', textTitle: 'A memorable day', textIcon: '🍲', numbered: false,
+      text: ['Last Saturday was a day to remember. My grandad and I decided to cook lunch for the whole family. First, we walked to the market and picked some fresh vegetables. Then we washed them, chopped them and cooked a big pot of soup. After that, Grandad dropped all the salt into the pot! We didn’t want to start again, so we added more water and carried the soup to the table. In the end, everybody finished it and asked for more. I still smile when I remember that lunch.'],
       items: [
-        { q: 'Which word shows the order of actions?', o: ['Then', 'Today', 'lovely'], a: 'Then', ev: 'Then Mum chose some yellow ones for our living room' },
-        { q: 'Which past form follows the -y → -ied rule?', o: ['carried', 'stopped', 'walked'], a: 'carried', ev: 'I carried them to the car' },
-        { q: 'Which past form doubles the final consonant?', o: ['stopped', 'visited', 'helped'], a: 'stopped', ev: 'we stopped at a small café' },
-        { q: 'What problem does the writer describe?', o: ['Her brother cried all the time.', 'The café was closed.', 'The flowers were expensive.'], a: 'Her brother cried all the time.', ev: 'my little brother cried all the time!' }] },
-    { id: 'w-task', stage: 'write', type: 'write', tag: 'Writing · task', title: 'Write ==a diary entry==',
-      task: 'Write a diary entry (**70–90 words**) about a day last week or last month.',
-      plan: ['Write the day and date as the title.', 'Morning: where did you go, who were you with?', 'Use First, Then, After that to tell three or four actions.', 'Say one thing you didn’t do or a small problem.', 'In the end: how did you feel?'],
-      model: ['Sunday 8 March', 'Today I visited the flower market with my mum. First, we walked around and looked at the flowers. Then Mum chose some yellow ones for our living room and I carried them to the car. After that, we stopped at a small café and I tried egg coffee for the first time.', 'In the afternoon, I wanted to practise the piano, but my little brother cried all the time! In the end, I helped him with his puzzle and we laughed a lot. It was a lovely, simple day.'],
-      checklist: ['I use the past simple for every finished action.', 'I spell -ed forms correctly (tried, stopped, travelled).', 'I use at least one negative: didn’t + base verb.', 'I use First, Then, After that, In the end.', 'I use one past time expression (yesterday, last…, … ago).', 'My diary entry has 70–90 words.'],
+        { q: 'Which sentence is the topic sentence?', o: ['Last Saturday was a day to remember.', 'We walked to the market.', 'Everybody finished it and asked for more.'], a: 'Last Saturday was a day to remember.', ev: 'Last Saturday was a day to remember.' },
+        { q: 'Which word shows that the story starts?', o: ['First', 'After that', 'In the end'], a: 'First', ev: 'First, we walked to the market and picked some fresh vegetables.' },
+        { q: 'What was the problem?', o: ['There was too much salt in the soup.', 'They didn’t have any vegetables.', 'Nobody wanted lunch.'], a: 'There was too much salt in the soup.', ev: 'Grandad dropped all the salt into the pot!' },
+        { q: 'What does the closing sentence tell you?', o: ['how the writer feels about the day', 'what the family cooked next', 'where the market is'], a: 'how the writer feels about the day', ev: 'I still smile when I remember that lunch.' }] },
+    { id: 'w-task', stage: 'write', type: 'write', tag: 'Writing · task', title: 'Write about ==a memorable day==',
+      task: 'Write **one short paragraph** (**70–90 words**) about **a memorable day**. Tell the story in order.',
+      plan: ['**Topic sentence:** say when it was. *Last … was a day to remember.*', '**The start:** say who was with you and what you wanted to do.', '**The story:** tell three or four actions with *First, Then, After that*.', '**A problem or a surprise:** say what didn’t go as planned.', '**Closing sentence:** say how you feel about that day now.'],
+      model: ['A memorable day', 'Last Saturday was a day to remember. My grandad and I decided to cook lunch for the whole family. First, we walked to the market and picked some fresh vegetables. Then we washed them, chopped them and cooked a big pot of soup. After that, Grandad dropped all the salt into the pot! We didn’t want to start again, so we added more water and carried the soup to the table. In the end, everybody finished it and asked for more. I still smile when I remember that lunch.'],
+      checklist: ['My first sentence says what the paragraph is about.', 'I use the past simple for every finished action.', 'I spell -ed forms correctly (tried, stopped, travelled).', 'I use one negative: didn’t + base verb.', 'I use First, Then, After that, In the end.', 'I write one paragraph with 70–90 words.'],
       min: 70, max: 90, draft: true },
 
     /* ---------- REVIEW ---------- */
@@ -324,6 +324,6 @@ window.A2_UNITS[4] = {
         { q: 'In which word is -ed said /ɪd/?', o: ['wanted', 'played', 'washed'], a: 'wanted' },
         { q: 'First we had lunch. ___, we walked to the park.', o: ['After that', 'Before', 'Last'], a: 'After that' }] },
     { id: 'u-wrap', stage: 'review', type: 'wrap', tag: 'Review', title: 'What can you ==do now==?',
-      cando: ['I can make past simple sentences, negatives, questions and short answers with regular verbs.', 'I can spell -ed forms and say -ed as /t/, /d/ or /ɪd/.', 'I can use past time expressions: yesterday, last week, two days ago, in 2014.', 'I can understand real speakers talk about what they did.', 'I can read two texts and find details.', 'I can tell the story of a day in order and write a diary entry.'] }
+      cando: ['I can make past simple sentences, negatives, questions and short answers with regular verbs.', 'I can spell -ed forms and say -ed as /t/, /d/ or /ɪd/.', 'I can use past time expressions: yesterday, last week, two days ago, in 2014.', 'I can understand real speakers talk about what they did.', 'I can read two texts and find details.', 'I can tell the story of a day in order and write a short paragraph about it.'] }
   ]
 };

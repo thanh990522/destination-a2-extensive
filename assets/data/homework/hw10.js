@@ -412,18 +412,21 @@ window.A2_HOMEWORK[10] = {
    "instructions": "Write 80–100 words. Follow the plan and check your work.",
    "auto": false,
    "type": "writing",
-   "task": "Write a post about two new things you have tried and one thing you still want to try.",
+   "task": "Write **one short paragraph** (**80–100 words**) about **something you have never done but want to do one day**.",
    "plan": [
-    "Name the activities.",
-    "Explain how each one went and who helped.",
-    "Choose a new challenge and say why."
+    "**Topic sentence:** name it. *I’ve never …, but I want to do it one day.*",
+    "**Until now:** say why you haven’t done it yet. Has anyone in your family done it?",
+    "**First steps:** write about something similar you have already tried or learnt.",
+    "**Closing sentence:** say why you want to do it."
    ],
    "min": 80,
    "max": 100,
    "checklist": [
+    "My first sentence gives the topic.",
     "I used three different past participles.",
-    "I included never or yet.",
-    "I explained how I felt."
+    "I included never, yet or already.",
+    "My last sentence gives a reason.",
+    "I wrote one paragraph with 80–100 words."
    ]
   },
   {

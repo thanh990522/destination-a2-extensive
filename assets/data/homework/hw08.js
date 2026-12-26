@@ -374,20 +374,23 @@ window.A2_HOMEWORK[8] = {
    "title": "Writing",
    "icon": "✍️",
    "instructions": "Your teacher will read this part.",
-   "task": "Write **tips for a new student** at your school (**80–100 words**): how to have a great first week.",
+   "task": "Write **one short paragraph** (**80–100 words**) about **how to have a great first week at a new school**.",
    "plan": [
-    "Start with a friendly sentence.",
-    "Give four or five tips with imperatives (do / don’t).",
-    "Use one verb + -ing (enjoy, try, avoid…) and one verb + to-infinitive (remember, decide, want…).",
-    "Finish with a sentence of encouragement."
+    "**Topic sentence:** say something positive. *Your first week at a new school can be fun.*",
+    "**Before school:** give one or two instructions for the evening before.",
+    "**At school:** give three tips with *First, Also, Finally*. Use *Don’t …* once.",
+    "**Feelings:** use one verb + -ing (enjoy, finish, miss…) and one verb + to-infinitive (want, decide, promise…).",
+    "**Closing sentence:** encourage the new student."
    ],
    "min": 80,
    "max": 100,
    "checklist": [
-    "I use at least five imperatives, including two negatives.",
+    "My first sentence says what the paragraph is about.",
+    "I use at least five imperatives, including one with Don’t.",
     "I use one verb + -ing and one verb + to-infinitive.",
-    "I use First / Also / Finally.",
-    "My tips have 80–100 words."
+    "I use First, Also and Finally.",
+    "My last sentence encourages the reader.",
+    "I write one paragraph with 80–100 words."
    ]
   },
   {

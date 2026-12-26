@@ -52,8 +52,8 @@ window.COURSE = {
    "Use short personal exchanges after language practice. Build towards an information gap or role play with a clear outcome."
   ],
   [
-   "A complete message at the end",
-   "Writing rehearses or follows the speaking task. Use a model, a short plan, a checklist and a revision step."
+   "One short paragraph in every Unit",
+   "Writing is always one short paragraph about the topic of the Unit: a topic sentence, details and a closing sentence. Use a model, a plan and a checklist."
   ]
  ],
  "note": "Units 1–18 and Reviews 1–6 are complete. Each Unit includes a lesson, slides and six homework parts. Each Review includes book exercises, extra practice and 100 homework questions. Units 19–42 are planned.",
@@ -67,7 +67,7 @@ window.COURSE = {
    "A welcome message",
    "ELLLO Views 1554 My Day + Views 1571 My Hometown (verified)",
    "Meet a neighbour and agree on a plan",
-   "A friendly welcome message",
+   "A short paragraph: my neighbourhood",
    6
   ],
   [
@@ -79,7 +79,7 @@ window.COURSE = {
    "A family group chat",
    "ELLLO Sound Grammar A2-03 (Family), One Minute English A2-042 (Right now), Sound Grammar A2-21 (Smells great) (verified)",
    "Describe a scene and find differences",
-   "A live update to a friend",
+   "A short paragraph: my home right now",
    9
   ],
   [
@@ -91,7 +91,7 @@ window.COURSE = {
    "A personal profile",
    "ELLLO Views 1467 My English Family + Sound Grammar A2-01 (Parents) (verified)",
    "Introduce a relative and ask about a friend",
-   "A friend or family profile",
+   "A short paragraph: a person who matters to me",
    12
   ],
   [
@@ -103,7 +103,7 @@ window.COURSE = {
    "A diary entry · a school-trip blog",
    "ELLLO Sound Grammar A2-06 (Chores, Old friends), One Minute English A2-023 (Last night) (verified)",
    "Tell the story of a memorable day in order",
-   "A diary entry",
+   "A short paragraph: a memorable day",
    18
   ],
   [
@@ -115,7 +115,7 @@ window.COURSE = {
    "A magazine interview · a news story",
    "ELLLO One Minute English A2-014 (My day), A2-049 (Weekend), Sound Grammar A2-07 (Brazil trip) (verified)",
    "Interview someone about last weekend",
-   "An interview summary",
+   "A short paragraph: my last weekend",
    21
   ],
   [
@@ -127,7 +127,7 @@ window.COURSE = {
    "Weekend activity notices · a hobby article",
    "ELLLO Views #928 (Free time in Wales), #918 (Films, books and concerts) (verified)",
    "Choose an activity together",
-   "A weekend recommendation",
+   "A short paragraph: my favourite free-time activity",
    24
   ],
   [
@@ -139,7 +139,7 @@ window.COURSE = {
    "Storm posts · an eyewitness report",
    "ELLLO Sound Grammar B2-11 (Movie night, A terrible holiday, Why didn’t you text back?) (verified)",
    "Explain what was happening as a witness",
-   "A short incident account",
+   "A short paragraph: an unexpected moment",
    30
   ],
   [
@@ -151,7 +151,7 @@ window.COURSE = {
    "Climbing-wall rules · a 30-day challenge blog",
    "ELLLO Sound Grammar A2-17 (Cook dinner, Any tips?), Views #1504 (Meg and Todd: likes and dislikes) (verified)",
    "Explain a task and check understanding",
-   "A short how-to guide",
+   "A short paragraph: learning something new",
    33
   ],
   [
@@ -163,7 +163,7 @@ window.COURSE = {
    "A sports-centre leaflet · an athlete’s story",
    "ELLLO One Minute English A2-034 (Sports on TV), Views #927 (Netball) (verified)",
    "Recommend a suitable sports club",
-   "A club invitation",
+   "A short paragraph: my favourite sport",
    36
   ],
   [
@@ -175,7 +175,7 @@ window.COURSE = {
    "A personal experiences list",
    "ELLLO Sound Grammar B1-07 (Travel and food experiences) (verified)",
    "Find shared experiences",
-   "A short experience profile",
+   "A short paragraph: new things I have tried",
    42
   ],
   [
@@ -187,7 +187,7 @@ window.COURSE = {
    "A progress update",
    "ELLLO Sound Grammar B1-20 (A meeting and a report) (verified)",
    "Exchange news and ask follow-ups",
-   "A progress update",
+   "A short paragraph: how my school has changed",
    45
   ],
   [
@@ -199,7 +199,7 @@ window.COURSE = {
    "A school information page",
    "ELLLO Sound Grammar A1-10 (A helpful teacher), Views #354 (Cat remembers high school) (verified)",
    "Plan an ideal school day",
-   "A school-day proposal",
+   "A short paragraph: my ideal school",
    48
   ],
   [
@@ -211,7 +211,7 @@ window.COURSE = {
    "Messages about weekend plans",
    "ELLLO Sound Grammar A2-04 (A company picnic), A2-05 (A camping trip) (verified)",
    "Agree on a weekend plan",
-   "A plan with simple predictions",
+   "A short paragraph: my plans for the next holiday",
    54
   ],
   [
@@ -223,7 +223,7 @@ window.COURSE = {
    "A lost-property notice",
    "ELLLO Sound Grammar A1-17 (A jacket), A1-10 (Keys and a wallet) (verified)",
    "Solve a lost-property problem",
-   "A lost-property message",
+   "A short paragraph: something special that is mine",
    57
   ],
   [
@@ -235,7 +235,7 @@ window.COURSE = {
    "Short job advertisements",
    "ELLLO Sound Grammar A2-01 (What do you do?), A2-11 (A new job) (verified)",
    "Choose a suitable job and explain why",
-   "A simple job enquiry",
+   "A short paragraph: a job that suits me",
    60
   ],
   [
@@ -247,7 +247,7 @@ window.COURSE = {
    "An event schedule and messages",
    "ELLLO Sound Grammar A2-14 (Dinner plans), A1-15 (Bus times) (verified)",
    "Arrange a meeting around a timetable",
-   "A meeting confirmation",
+   "A short paragraph: my plans for next week",
    66
   ],
   [
@@ -259,7 +259,7 @@ window.COURSE = {
    "A rules and advice page",
    "ELLLO Sound Grammar B1-05 (Feeling sick), B1-08 (A summer camp job) (verified)",
    "Give advice and discuss rules",
-   "A short advice message",
+   "A short paragraph: rules that help us at school",
    69
   ],
   [
@@ -271,7 +271,7 @@ window.COURSE = {
    "Product information and receipts",
    "ELLLO Sound Grammar A1-11 (Buying things for the kitchen), A2-20 (Ordering at a café) (verified)",
    "Ask for information and make a purchase",
-   "A product enquiry",
+   "A short paragraph: a useful thing I bought",
    72
   ],
   [
@@ -283,7 +283,7 @@ window.COURSE = {
    "A short product-process text",
    "A simple process description",
    "Explain a familiar process",
-   "A short process description",
+   "A short paragraph: how something is made",
    78
   ],
   [
@@ -295,7 +295,7 @@ window.COURSE = {
    "A local visitor guide",
    "Places and first/subsequent mentions",
    "Describe a route and identify a place",
-   "A short visitor guide",
+   "A short paragraph: a place in my town that visitors should see",
    81
   ],
   [
@@ -307,7 +307,7 @@ window.COURSE = {
    "A celebration invitation",
    "A personal account of a tradition",
    "Explain a familiar celebration",
-   "A celebration invitation",
+   "A short paragraph: a celebration I love",
    84
   ],
   [
@@ -319,7 +319,7 @@ window.COURSE = {
    "A simple shopping list and recipe",
    "Food quantities",
    "Plan what to buy",
-   "A shopping plan",
+   "A short paragraph: a meal I like to make for friends",
    94
   ],
   [
@@ -331,7 +331,7 @@ window.COURSE = {
    "Catering options",
    "Quantities and needs",
    "Compare needs and agree on supplies",
-   "A supply request",
+   "A short paragraph: a party with enough for everyone",
    97
   ],
   [
@@ -343,7 +343,7 @@ window.COURSE = {
    "A clothing description",
    "Clothes and preferences",
    "Choose an outfit and explain it",
-   "An outfit recommendation",
+   "A short paragraph: my favourite clothes",
    100
   ],
   [
@@ -355,7 +355,7 @@ window.COURSE = {
    "Two place or product descriptions",
    "Comparing everyday options",
    "Compare two choices and agree",
-   "A comparison message",
+   "A short paragraph: which of two places is better for a day out",
    106
   ],
   [
@@ -367,7 +367,7 @@ window.COURSE = {
    "Three short reviews",
    "Favourite places and reasons",
    "Choose the best option from three",
-   "A short review",
+   "A short paragraph: the best place in my town",
    109
   ],
   [
@@ -379,7 +379,7 @@ window.COURSE = {
    "A neighbourhood guide",
    "Places and local facilities",
    "Recommend places to a visitor",
-   "A local guide",
+   "A short paragraph: a good neighbourhood for visitors",
    112
   ],
   [
@@ -391,7 +391,7 @@ window.COURSE = {
    "A description of someone’s habits",
    "How people do everyday activities",
    "Describe habits and explain preferences",
-   "A habits profile",
+   "A short paragraph: how I do things every day",
    118
   ],
   [
@@ -403,7 +403,7 @@ window.COURSE = {
    "A map description and event notice",
    "Directions and meeting times",
    "Give directions and confirm a meeting",
-   "Directions in a message",
+   "A short paragraph: my way to school",
    121
   ],
   [
@@ -415,7 +415,7 @@ window.COURSE = {
    "A travel information page",
    "Travel arrangements or problems",
    "Handle a travel situation",
-   "A travel enquiry or update",
+   "A short paragraph: a journey I remember",
    124
   ],
   [
@@ -427,7 +427,7 @@ window.COURSE = {
    "A plan with alternatives",
    "Plans and likely problems",
    "Make a practical backup plan",
-   "A plan with conditions",
+   "A short paragraph: what I will do if my plan changes",
    130
   ],
   [
@@ -439,7 +439,7 @@ window.COURSE = {
    "A short hypothetical interview",
    "Imagined choices",
    "Discuss what you would do and why",
-   "A personal hypothetical response",
+   "A short paragraph: my life in a different place",
    133
   ],
   [
@@ -451,7 +451,7 @@ window.COURSE = {
    "Simple health and fitness advice",
    "Health habits or a consultation",
    "Describe a problem and agree on advice",
-   "A healthy-routine plan",
+   "A short paragraph: a healthy routine",
    136
   ],
   [
@@ -463,7 +463,7 @@ window.COURSE = {
    "Messages about likes and dislikes",
    "Opinions and shared preferences",
    "Find shared tastes and choose an activity",
-   "A message about shared interests",
+   "A short paragraph: what my friend and I have in common",
    142
   ],
   [
@@ -475,7 +475,7 @@ window.COURSE = {
    "A short dialogue",
    "Checking and confirming information",
    "Confirm details politely",
-   "A conversation script",
+   "A short paragraph: a classmate I know well",
    145
   ],
   [
@@ -487,7 +487,7 @@ window.COURSE = {
    "A simple device guide",
    "Technology habits and problems",
    "Explain a problem and offer help",
-   "A help request",
+   "A short paragraph: a useful app or device",
    148
   ],
   [
@@ -499,7 +499,7 @@ window.COURSE = {
    "Descriptions for a guessing game",
    "Descriptions and identifying details",
    "Describe something for a partner to identify",
-   "A clear descriptive paragraph",
+   "A short paragraph: a person I admire",
    154
   ],
   [
@@ -511,7 +511,7 @@ window.COURSE = {
    "A short story with a cause",
    "Events in chronological order",
    "Explain what had happened earlier",
-   "A short past-event story",
+   "A short paragraph: a day that went wrong",
    157
   ],
   [
@@ -523,7 +523,7 @@ window.COURSE = {
    "A nature-visit guide",
    "An outdoor place or experience",
    "Plan a nature visit",
-   "An outdoor recommendation",
+   "A short paragraph: a day in nature",
    160
   ],
   [
@@ -535,7 +535,7 @@ window.COURSE = {
    "An exchange of messages",
    "Messages to relay",
    "Pass on a message accurately",
-   "A reported message",
+   "A short paragraph: good advice that someone gave me",
    166
   ],
   [
@@ -547,7 +547,7 @@ window.COURSE = {
    "A life-story profile",
    "Past, present and future experiences",
    "Complete a life-story interview",
-   "A personal profile across time",
+   "A short paragraph: my life, then and now",
    169
   ],
   [
@@ -559,7 +559,7 @@ window.COURSE = {
    "A simple awareness text",
    "A problem and practical action",
    "Agree on a realistic class action",
-   "A short awareness message",
+   "A short paragraph: a small action that helps my town",
    172
   ]
  ],

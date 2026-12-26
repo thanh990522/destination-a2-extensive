@@ -26,7 +26,7 @@ Each MP3 endpoint was downloaded and decoded (duration checked) and each questio
 | Unit | Use | Lesson | Audio |
 | --- | --- | --- | --- |
 | 1 | Listening 1 | Views #1554 *My Day* – <https://elllo.org/english/1551/1554-Nat-Verbs-Schedule.htm> | `https://elllo.org/Audio/A1551/1554-Nat-Verbs-Schedule.mp3` (4:12) |
-| 1 | Listening 2 | Views #1571 *My Hometown* – <https://www.elllo.org/english/1551/1571-Sarah-There-is-are-Hometowns.htm> | `https://www.elllo.org/Audio/A1551/1571-John-There-is-are-Hometowns.mp3` (2:34) |
+| 1 | Listening 2 | Views #1571 *My Hometown* – <https://www.elllo.org/english/1551/1571-Sarah-There-is-are-Hometowns.htm> | `https://elllo.org/Audio/A1551/1571-John-There-is-are-Hometowns.mp3` (2:34) |
 | 1 | Homework | Sound Grammar A2-01, Conversation 4 – <https://elllo.org/book/A2/A2-01-Present-Simple.html> | `…/SoundGrammar/A2-Audio4x/A2-01-4-Present-Simple-House.mp3` (0:52) |
 | 2 | Listening 1 | Sound Grammar A2-03, Conversation 2 – <https://elllo.org/book/A2/A2-03-Present-Continuous.html> | `…/A2-03-2-Present-Continuous-Family.mp3` (0:38) |
 | 2 | Listening 2 | One Minute English A2-042 *What are you doing right now?* – <https://elllo.org/video/A2BEG/A2-042-ELISABETH-WHAT-DOING-RIGHT-NOW.htm> | `https://elllo.org/Audio/1ME-A2BEG/A2-042-ELISABETH-WHAT-DOING-RIGHT-NOW.mp3` (1:01) |
@@ -52,7 +52,7 @@ Each MP3 endpoint was downloaded and decoded (duration checked) and each questio
 | 7 | Homework | Sound Grammar B2-11, Conversation 3 | `…/B2-Audio4x/B2-11-3-Past-Continous-Game.mp3` (0:51) |
 | 8 | Listening 1 | Sound Grammar A2-17, Conversation 1 – <https://elllo.org/book/A2/A2-17-Imperatives.html> | `…/A2-17-1-Imperatives-Dinner.mp3` (0:46) |
 | 8 | Listening 2 | Sound Grammar A2-17, Conversation 4 | `…/A2-17-4-Imperatives.mp3` (0:48) |
-| 8 | Listening 3 | Views #1504 *Free Time* (Meg and Todd) – <https://elllo.org/english/1501/1504-MegTodd-FreeTime-Gerunds.htm> | ELLLO SoundCloud player, track 507739239 (title confirmed through SoundCloud oEmbed) |
+| 8 | Listening 3 | Views #1504 *Free Time* (Meg and Todd) – <https://elllo.org/english/1501/1504-MegTodd-FreeTime-Gerunds.htm> | `https://elllo.org/Audio/A1501/1504-MegTodd-FreeTime-Gerunds.mp3` (5:53) |
 | 8 | Homework | Sound Grammar A2-17, Conversations 3 and 2 | `…/A2-17-3-Imperatives-Homework.mp3` (0:40), `…/A2-17-2-Imperatives-Library.mp3` (0:35) |
 | 9 | Listening 1 | One Minute English A2-034 *Do you watch sports on TV?* – <https://elllo.org/video/A2BEG/A2-034-HAZAL-DO-YOU-WATCH-SPORTS-ON-TV.htm> | `https://elllo.org/Audio/1ME-A2BEG/A2-034-HAZAL-DO-YOU-WATCH-SPORTS-ON-TV.mp3` (0:58) |
 | 9 | Listening 2 | Views #927 *Netball* (Naomi and Dai) – <https://elllo.org/english/0901/T927-Naomi-Netball.htm> | `https://elllo.org/Audio/A0901/927-Naomi-Netball.mp3` (2:00) |
@@ -93,6 +93,8 @@ Each MP3 endpoint was downloaded and decoded (duration checked) and each questio
 | 18 | Listening 2 | ELLLO Sound Grammar A2-20 · Conversation 4 · *At the counter* – <https://elllo.org/book/A2/A2-20-Can-Requests.html> | `https://elllo.org/Audio/SoundGrammar/A2-Audio4x/A2-20-4-Can-Requests.mp3` (0:43) |
 | 18 | Homework 1 | ELLLO Sound Grammar A2-11 · Conversation 1 · *Two food markets* – <https://elllo.org/book/A2/A2-11-Adverbs-of-Degree.html> | `https://elllo.org/Audio/SoundGrammar/A2-Audio4x/A2-11-1-Adverbs-of-Degree-Groceries.mp3` (0:34) |
 | 18 | Homework 2 | ELLLO Sound Grammar A2-22 · Conversation 3 · *Clothes for a ski trip* – <https://elllo.org/book/A2/A2-22-Determiner-Nouns.html> | `https://elllo.org/Audio/SoundGrammar/A2-Audio4x/A2-22-3-Determiner-Nouns-Gear.mp3` (0:47) |
+
+Unit 8, Listening 3 used the ELLLO SoundCloud player until 26 December 2026. It now uses the MP3 of the same lesson. The file was decoded and compared with the script by automatic speech recognition: 78% of the content words were recognised, in the right order, from the first line to the last. Nobody has checked it by ear yet. Unit 3, Listening 1 is the only recording that still needs SoundCloud, because no public MP3 was found.
 
 Units 15–18: the 16 recordings were downloaded, decoded and checked against the scripts printed on the lesson pages between 23 and 26 December 2026. Nobody has checked them by ear yet, so listen to each recording once before teaching it.
 

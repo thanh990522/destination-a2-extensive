@@ -9,7 +9,7 @@ window.A2_UNITS[14] = {
   "Use subject and object pronouns to avoid repeating names.",
   "Distinguish my bag from mine and its from it’s.",
   "Match lost items to their owners and explain your decision.",
-  "Write a useful lost-property message."
+  "Write a short paragraph about something special that is yours."
  ],
  "audio": {
   "a1": {
@@ -79,7 +79,7 @@ window.A2_UNITS[14] = {
    "skill": "writing",
    "icon": "✍️",
    "name": "Writing",
-   "caption": "A lost-property message."
+   "caption": "A short paragraph: something special that is mine."
   },
   {
    "id": "review",
@@ -939,8 +939,7 @@ window.A2_UNITS[14] = {
      ],
      "fixed": true
     }
-   ],
-   "cols": true
+   ]
   },
   {
    "id": "l1-say",
@@ -1069,8 +1068,7 @@ window.A2_UNITS[14] = {
      ],
      "a": "Help him look"
     }
-   ],
-   "cols": true
+   ]
   },
   {
    "id": "l2-say",
@@ -1571,54 +1569,53 @@ window.A2_UNITS[14] = {
    "stage": "write",
    "type": "read",
    "title": "Read like a writer",
-   "lead": "Read the model. Find the details you can change in your own text.",
-   "textTitle": "Found near the music room",
-   "textIcon": "📝",
+   "lead": "Read the model paragraph. Find the topic sentence, the details and the closing sentence.",
+   "textTitle": "Something special that is mine",
+   "textIcon": "🎁",
    "numbered": false,
    "text": [
-    "Hi everyone, I found a small brown bag on the bench outside the music room after lunch. Its strap is blue and there’s a little fish on the front. I asked my classmates, but none of them said it was theirs.",
-    "If it’s yours, please tell the teacher what’s inside the front pocket. Don’t post your answer in the group. I’ve given the bag to her, so you can collect it from the school office before four."
+    "My favourite thing is an old wooden box. It isn’t expensive, but it’s very special to me. My grandfather made it himself and gave it to me on my tenth birthday. My sister has one too. Hers has a flower on its front, and mine has a little bird. I keep my letters and photos in it, and I always clean it by myself. We never open each other’s boxes. When I look at mine, I think of our grandfather and his kind smile."
    ],
    "items": [
     {
-     "q": "What colour is the strap?",
+     "q": "What is the paragraph about?",
      "o": [
-      "Blue",
-      "Brown",
-      "Green"
+      "A wooden box",
+      "A birthday party",
+      "A family photo"
      ],
-     "a": "Blue",
-     "ev": "Hi everyone, I found a small brown bag on the bench outside the music room after lunch. Its strap is blue and there’s a little fish on the front."
+     "a": "A wooden box",
+     "ev": "My favourite thing is an old wooden box."
     },
     {
-     "q": "A classmate has claimed the bag.",
-     "a": "False",
+     "q": "Who made the box?",
      "o": [
-      "True",
-      "False"
+      "The writer’s grandfather",
+      "The writer",
+      "The writer’s sister"
      ],
-     "fixed": true,
-     "ev": "I asked my classmates, but none of them said it was theirs."
+     "a": "The writer’s grandfather",
+     "ev": "My grandfather made it himself"
     },
     {
-     "q": "How can the owner prove it’s theirs?",
+     "q": "What does “hers” mean in the paragraph?",
      "o": [
-      "Describe the contents privately",
-      "Share a public photo",
-      "Name a friend"
+      "The sister’s box",
+      "The sister’s flower",
+      "The writer’s box"
      ],
-     "a": "Describe the contents privately",
-     "ev": "If it’s yours, please tell the teacher what’s inside the front pocket. Don’t post your answer in the group."
+     "a": "The sister’s box",
+     "ev": "Hers has a flower on its front"
     },
     {
-     "q": "Where is the bag now?",
+     "q": "What does the closing sentence explain?",
      "o": [
-      "At the school office",
-      "On the bench",
-      "In the classroom"
+      "Why the box is special",
+      "Where the box is",
+      "How much the box cost"
      ],
-     "a": "At the school office",
-     "ev": "I’ve given the bag to her, so you can collect it from the school office before four."
+     "a": "Why the box is special",
+     "ev": "When I look at mine, I think of our grandfather and his kind smile."
     }
    ]
   },
@@ -1626,25 +1623,26 @@ window.A2_UNITS[14] = {
    "id": "w-task",
    "stage": "write",
    "type": "write",
-   "title": "A lost-property message",
-   "task": "Write a message about something you found at school. Leave one detail private so the owner can prove it is theirs.",
+   "title": "Write about something special that is yours",
+   "task": "Write **one short paragraph** (**70–90 words**) about **something special that is yours**. Say where it came from and why it matters to you.",
    "plan": [
-    "Say when and where you found it.",
-    "Describe two features. Say who has it now.",
-    "Ask for a private detail and explain how to collect it."
+    "**Topic sentence:** name the thing. *My favourite thing is …*",
+    "**Its story:** say who gave it to you, who made it or where you found it.",
+    "**Details:** describe it. Compare it with someone else’s. *Hers is …, and mine is …*",
+    "**Closing sentence:** say why it is special to you."
    ],
    "checklist": [
+    "My first sentence gives the topic.",
     "I used its and it’s correctly.",
-    "I used an object pronoun.",
-    "I used a possessive pronoun.",
-    "I kept one detail secret."
+    "I used mine, his, hers, ours or theirs.",
+    "I used himself, herself, by myself or another reflexive pronoun.",
+    "I wrote one paragraph with 70–90 words."
    ],
    "min": 70,
    "max": 90,
    "model": [
-    "Found near the music room",
-    "Hi everyone, I found a small brown bag on the bench outside the music room after lunch. Its strap is blue and there’s a little fish on the front. I asked my classmates, but none of them said it was theirs.",
-    "If it’s yours, please tell the teacher what’s inside the front pocket. Don’t post your answer in the group. I’ve given the bag to her, so you can collect it from the school office before four."
+    "Something special that is mine",
+    "My favourite thing is an old wooden box. It isn’t expensive, but it’s very special to me. My grandfather made it himself and gave it to me on my tenth birthday. My sister has one too. Hers has a flower on its front, and mine has a little bird. I keep my letters and photos in it, and I always clean it by myself. We never open each other’s boxes. When I look at mine, I think of our grandfather and his kind smile."
    ],
    "draft": true
   },
@@ -1757,7 +1755,7 @@ window.A2_UNITS[14] = {
     "use subject and object pronouns to avoid repeating names.",
     "distinguish my bag from mine and its from it’s.",
     "match lost items to their owners and explain your decision.",
-    "write a useful lost-property message."
+    "write a short paragraph about something special that is yours."
    ],
    "extra": "Point to three objects and say who owns each one in two different ways."
   }

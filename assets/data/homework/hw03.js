@@ -350,22 +350,23 @@ window.A2_HOMEWORK[3] = {
    "title": "Writing",
    "icon": "✍️",
    "instructions": "Your teacher will read this part.",
-   "task": "Write an email to a pen friend about your family (**80–100 words**).",
+   "task": "Write **one short paragraph** (**80–100 words**) about **your family**.",
    "plan": [
-    "Who is in your family? Who do you live with?",
-    "Who do you look like? Describe hair or appearance politely.",
-    "Describe two people’s personalities (clever, lazy, friendly…).",
-    "Who do you get on well with? What do you do together?",
-    "Ask your pen friend two questions."
+    "**Topic sentence:** say how many people there are and what your family is like. *There are … people in my family, and we are …*",
+    "**Looks:** describe hair or appearance politely. Say who looks like who.",
+    "**Personality:** describe two people (clever, lazy, friendly…) and give one example.",
+    "**Together:** say who you get on well with and what you do together.",
+    "**Closing sentence:** say what you love about your family."
    ],
    "min": 80,
    "max": 100,
    "checklist": [
+    "My first sentence introduces my family.",
     "I use at least four family words.",
-    "I use look like / alike / similar to correctly.",
-    "I use at least one phrasal verb and one word-formation word.",
-    "I ask two questions.",
-    "My email has 80–100 words."
+    "I use look like, alike or similar to correctly.",
+    "I use one phrasal verb and one word-formation word (friendly, helpful, messy…).",
+    "I use and, but, so or because to join my ideas.",
+    "I write one paragraph with 80–100 words."
    ]
   },
   {

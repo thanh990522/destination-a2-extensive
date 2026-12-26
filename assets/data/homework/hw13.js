@@ -410,18 +410,22 @@ window.A2_HOMEWORK[13] = {
    "instructions": "Write 80–100 words. Follow the plan and check your work.",
    "auto": false,
    "type": "writing",
-   "task": "Invite a friend to a class event next weekend. Explain what you will do if plans change.",
+   "task": "Write **one short paragraph** (**80–100 words**) about **your life in twenty years**.",
    "plan": [
-    "Give the time and location.",
-    "Explain two things you have planned.",
-    "Offer help, make a prediction and give a backup plan."
+    "**Topic sentence:** give your main prediction. *In twenty years, I think my life will be …*",
+    "**Home and work:** make two predictions with will or won’t.",
+    "**Family and free time:** *I’ll probably …*",
+    "**Now:** name one thing you are going to do this year to prepare.",
+    "**Closing sentence:** say how you feel about the future."
    ],
    "min": 80,
    "max": 100,
    "checklist": [
-    "I used be going to plus a base verb.",
-    "I included an offer with will or shall.",
-    "I asked for a reply."
+    "My first sentence gives the topic.",
+    "I used will or won’t with a base verb for predictions.",
+    "I used be going to for one plan.",
+    "I gave one reason with because or so.",
+    "I wrote one paragraph with 80–100 words."
    ]
   },
   {
