@@ -33,7 +33,7 @@ function checkItem(it, where) {
 test('the programme keeps the 42 Units, 14 Reviews and lists the built Units', () => {
   assert.equal(C.units.length, 42); assert.equal(C.reviews.length, 14);
   C.units.forEach((u, i) => { assert.equal(u[0], i + 1); assert.equal(u.length, 10); });
-  assert.deepEqual([...C.built], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 101, 102, 103, 104, 105, 106]);
+  assert.deepEqual([...C.built], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 101, 102, 103, 104, 105, 106, 107]);
   assert.match(C.units[0][2], /Present simple/); assert.match(C.units[1][2], /Present continuous/); assert.match(C.units[2][2], /Family and friends/);
 });
 
@@ -184,9 +184,42 @@ test('every writing task is one short paragraph about the topic of the Unit', ()
     assert.match(U.goals.at(-1), /paragraph/); assert.match(U.cards.find(c => c.type === 'wrap').cando.at(-1), /paragraph/);
     assert.equal(C.units[n - 1][8], `A short paragraph: ${low}`);
   }
-  assert.equal(topics.size, 36);
+  assert.equal(topics.size, 42);
   C.units.forEach(u => assert.match(u[8], /^A short paragraph: \S/, 'Unit ' + u[0]));
   assert.equal(new Set(C.units.map(u => u[8])).size, 42);
+});
+
+test('the text of a numbered task step stays in one piece', () => {
+  const ui = { window: {}, location: { search: '?u=20' }, URLSearchParams, document: { addEventListener() {} } };
+  vm.createContext(ui);
+  for (const name of ['core', 'cards']) vm.runInContext(read(`assets/js/${name}.js`), ui);
+  const U = ctx.window.A2_UNITS[20], html = ui.window.A2.renderCard(U.cards.find(c => c.type === 'speak'), U, 'slides');
+  assert.match(html, /<li><span>Give four directions\. Use <i>a<\/i> for a new place and <i>the<\/i> when your partner knows it\.<\/span><\/li>/);
+  for (const file of ['cards', 'homework']) assert.doesNotMatch(read(`assets/js/${file}.js`), /class="steps">[^`]*`<li>\$\{/, 'a step is one flex item, so its markup needs a wrapper');
+});
+
+test('the size of a gap in Unit 20 does not show where no article is needed', () => {
+  const ui = { window: {}, location: { search: '?u=20' }, URLSearchParams, document: { addEventListener() {} } };
+  vm.createContext(ui);
+  for (const name of ['core', 'cards']) vm.runInContext(read(`assets/js/${name}.js`), ui);
+  const U = ctx.window.A2_UNITS[20], H = ctx.window.A2_HOMEWORK[20], { A2 } = ui.window;
+  for (const [id, gaps] of [['exA', 8], ['exD', 18], ['exF', 27], ['exG', 14]]) {
+    const widths = Array.from(A2.renderCard(U.cards.find(c => c.id === id), U, 'lesson').matchAll(/<input[^>]*width:\s*(\d+)ch/g), m => +m[1]);
+    assert.equal(widths.length, gaps, id); assert.equal(new Set(widths).size, 1, id);
+  }
+  const longest = Array.from(H.parts.find(p => p.id === 'forms').items, it => Math.max(...keys(it).map(a => a.length)));
+  assert.ok(longest.every(n => n <= 3), 'homework gaps have one size too');
+});
+
+test('every picture in the lessons and homework has its own 3D icon', () => {
+  const key = e => Array.from(e).map(c => c.codePointAt(0).toString(16)).filter(h => h !== 'fe0f').join('-');
+  const missing = new Set(); let pictures = 0;
+  const walk = o => {
+    if (o && typeof o === 'object') Object.values(o).forEach(walk);
+    else if (typeof o === 'string' && /^\p{Extended_Pictographic}/u.test(o) && Array.from(o).length <= 4) { pictures++; if (!ctx.window.A2_ICONS[key(o)]) missing.add(o); }
+  };
+  walk(ctx.window.A2_UNITS); walk(ctx.window.A2_HOMEWORK);
+  assert.ok(pictures > 1000, 'icons, word cards, text cards and warm-up pictures are all checked'); assert.deepEqual([...missing], []);
 });
 
 test('settings and icons are consistent', () => {
@@ -238,7 +271,7 @@ test('Review 3 book score counts current answers, doubles C and excludes extra p
   assert.deepEqual(score(), { earned: 47, total: 50, answered: 43, count: 44 });
 });
 
-test('Units 10–18 follow the printed exercises, with separate listening for class and homework', () => {
+test('Units 10–21 follow the printed exercises, with separate listening for class and homework', () => {
   const expected = [
     [10, 43, 'ABC', 'DEF'],
     [11, 46, 'ABC', 'DEF'],
@@ -248,7 +281,10 @@ test('Units 10–18 follow the printed exercises, with separate listening for cl
     [15, 61, 'ABC', 'DEF', 'GHI'],
     [16, 67, 'ABC', 'DEF'],
     [17, 70, 'ABCD', 'EFG'],
-    [18, 73, 'ABC', 'DEFG', 'HIJK']
+    [18, 73, 'ABC', 'DEFG', 'HIJK'],
+    [19, 79, 'ABC', 'DEF'],
+    [20, 82, 'ABCD', 'EFG'],
+    [21, 85, 'ABC', 'DEFG', 'HIJ']
   ];
   const recordings = new Set();
   for (const [n, start, ...pages] of expected) {
@@ -276,7 +312,7 @@ test('Units 10–18 follow the printed exercises, with separate listening for cl
       }
     }
   }
-  assert.equal(recordings.size, 36);
+  assert.equal(recordings.size, 48);
 });
 
 test('Review 4 follows pp. 52–53 with a separate 50-mark book total', () => {
@@ -319,9 +355,11 @@ test('Review 4 follows pp. 52–53 with a separate 50-mark book total', () => {
 
 for (const [n, pages, rows, double] of [
   [105, 'pp. 64–65', [['A', 64, 1, 6], ['B', 64, 7, 9], ['C', 64, 16, 10], ['D', 65, 26, 9], ['E', 65, 35, 8]], 'E'],
-  [106, 'pp. 76–77', [['A', 76, 1, 6], ['B', 76, 7, 8], ['C', 76, 15, 6], ['D', 77, 21, 8], ['E', 77, 29, 8], ['F', 77, 37, 6]], 'D']
+  [106, 'pp. 76–77', [['A', 76, 1, 6], ['B', 76, 7, 8], ['C', 76, 15, 6], ['D', 77, 21, 8], ['E', 77, 29, 8], ['F', 77, 37, 6]], 'D'],
+  [107, 'pp. 88–89', [['A', 88, 1, 6], ['B', 88, 7, 8], ['C', 88, 15, 10], ['D', 89, 25, 8], ['E', 89, 33, 8], ['F', 89, 41, 10]], null]
 ]) {
-  test(`Review ${n - 100} follows ${pages}: 42 questions, 50 marks, exercise ${double} counts double`, () => {
+  const count = rows.reduce((sum, row) => sum + row[3], 0);
+  test(`Review ${n - 100} follows ${pages}: ${count} questions, 50 marks${double ? `, exercise ${double} counts double` : ', one mark each'}`, () => {
     const ui = { window: {}, location: { search: '?u=' + n }, URLSearchParams, document: { addEventListener() {} } };
     vm.createContext(ui);
     for (const name of ['core', 'cards']) vm.runInContext(read('assets/js/' + name + '.js'), ui);
@@ -338,11 +376,11 @@ for (const [n, pages, rows, double] of [
     const prompts = [...U.cards, ...H.parts].flatMap(c => (c.items || []).filter(i => i.q).map(i => norm(i.q)));
     assert.equal(new Set(prompts).size, prompts.length, 'no repeated prompts');
     const answers = Object.fromEntries(Object.entries(A2.itemsIndex(U)).map(([id, it]) => [id, keys(it)[0]]));
-    assert.deepEqual({ ...A2.bookScore(U, answers) }, { earned: 50, total: 50, answered: 42, count: 42 });
+    assert.deepEqual({ ...A2.bookScore(U, answers) }, { earned: 50, total: 50, answered: count, count });
     answers['xg1-1'] = 'wrong';
-    answers[`ex${double}-1`] = 'wrong';
+    answers[`ex${double || 'E'}-1`] = 'wrong';
     delete answers['exA-1'];
-    assert.deepEqual({ ...A2.bookScore(U, answers) }, { earned: 47, total: 50, answered: 41, count: 42 });
+    assert.deepEqual({ ...A2.bookScore(U, answers) }, { earned: double ? 47 : 48, total: 50, answered: count - 1, count });
     assert.ok(A2.renderCard(U.cards.find(c => c.type === 'wrap'), U, 'lesson').includes(`Book score · A–${rows.at(-1)[0]}`), 'Finish names the exercises of this Review');
     const file = read(`assets/data/homework/hw${n}.js`);
     const raw = file.slice(file.indexOf('= ', file.indexOf('window.')) + 2, file.lastIndexOf(';'));

@@ -199,7 +199,8 @@
     } else if (t === 'gap') {
       const parts = A2.md(item.q).split('___');
       const w = Math.max(5, Math.min(18, Math.max(...A2.answers(item).map(a => String(a).length)) + 2));
-      body = `<p class="qtext">${parts[0]}<input class="gap" data-q="${id}" style="width:${w}ch" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Answer ${n}">${parts.slice(1).join('___')}</p>${item.hint ? `<span class="hint">${A2.md(item.hint)}</span>` : ''}`;
+      const rest = parts.slice(1).join('___'), stop = /^[.,;:!?’”)]/.test(rest) ? rest[0] : ''; /* the full stop stays on the line of its gap */
+      body = `<p class="qtext">${parts[0]}<span class="keep"><input class="gap" data-q="${id}" style="width:${w}ch" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Answer ${n}">${stop}</span>${rest.slice(stop.length)}</p>${item.hint ? `<span class="hint">${A2.md(item.hint)}</span>` : ''}`;
     } else if (t === 'write' || t === 'error' || t === 'order' || t === 'short') {
       const lead = t === 'error' ? `<span class="tagmini">Find and correct the mistake</span>` : t === 'order' ? `<span class="tagmini">Put the words in order</span>` : '';
       body = `${lead}<p class="qtext">${A2.md(item.q)}</p><input class="line" data-q="${id}" autocomplete="off" autocapitalize="sentences" spellcheck="false" placeholder="${t === 'error' ? 'Write the correct words' : t === 'short' ? 'Answer' : 'Write your answer'}" aria-label="Answer ${n}">`;

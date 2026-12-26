@@ -1,6 +1,6 @@
 # Source register
 
-Initial check on 14 November 2026. Units 10–14 and Reviews 3–4 checked on 14 December 2026. Units 15–18 and Reviews 5–6 checked on 26 December 2026.
+Initial check on 14 November 2026. Units 10–14 and Reviews 3–4 checked on 14 December 2026. Units 15–21 and Reviews 5–7 checked on 26 December 2026.
 
 ## Supplied book
 
@@ -16,6 +16,9 @@ Initial check on 14 November 2026. Units 10–14 and Reviews 3–4 checked on 14
 - **Units 15–18** use the supplied print pages 60–63, 66–68, 69–71 and 72–75. The corresponding PDF pages are two lower. The word lists, word-family tables, theory and exercise items follow the book, and every item was compared with the page image again on 26 December 2026. The answer keys, accepted alternatives and short explanations were written for this course (the book pages have no key).
 - **Screen adaptations in Units 15–18.** Some directions are unclear in the scan, so they are put into clear classroom English: Unit 15 H–I, Unit 16 C–F, Unit 17 B, D and E, Unit 18 A, G and K. Stray scanning marks and leftover Russian words in the directions are omitted. The letters of Unit 16 D and Unit 17 E are missing in the scan. Unit 15: the crossword (E) is shown as its Across and Down clues with the printed numbers and without the grid (every key was checked against the crossing letters), a missing full stop is added in A2, and the answers to G1 and G6 can change places. Unit 16: in C, questions 1, 2, 5 and 9 have two gaps each (1a, 1b and so on); in D, students type “correct” or “/” instead of a tick, and D4 and D6 accept more than one reading; F lists the time words to choose from. Unit 17: F says that some gaps have more than one possible answer. Unit 18: F5 needs no word (students type “–” or “x”), and I says that each word in bold is used once.
 - **Review 5** uses print pp. 64–65 (PDF pp. 62–63) and **Review 6** uses print pp. 76–77 (PDF pp. 74–75). Each has 42 questions and 50 marks. Questions 35–42 (Review 5, E) and 21–28 (Review 6, D) earn two marks each. Exercise E of Review 5 and exercises E–F of Review 6 are vocabulary, so they are placed in the vocabulary stage with a note; the printed numbers stay the same. Review 6 A is shown as six numbered sentences. Review 6 question 12 is printed “We need to go the ___”; the missing “to” is added. Transformation questions accept several correct wordings.
+- **Units 19–21** use the supplied print pages 78–80, 81–83 and 84–87. The corresponding PDF pages are two lower. The word lists, word-family tables, theory and exercise items follow the book, and every item was compared with the page image on 26 December 2026. The answer keys, accepted alternatives and short explanations were written for this course (the book pages have no key).
+- **Screen adaptations in Units 19–21.** Stray scanning marks and leftover Russian words in the directions are omitted, and a phrase printed twice in Unit 19 D is shown once. The letters of Unit 19 A and E and of Unit 20 E are missing in the scan. Unit 19: the second choice in A5 is shown in full as “does New Year celebrate”; the sign in the direction of E is printed as “(I)” and shown as “(✓)”, and students type “correct” or “/”; C8 and F12 accept two tenses; the list of irregular past participles was added for this course. Unit 20: two misprints are corrected (“Trafalgar Squire” to “Trafalgar Square”, “ot of people” in F4 to “lot of people”); some examples on p. 81 are hidden in the scan, so our own are used (*Vietnam, Canada, Mount Everest, Cyprus, the United States, She is Japanese, The Japanese have many interesting customs*); the direction of E is put into classroom English, and the half-hidden second sentence in the directions of D, F and G is completed; the 27 gaps in F are labelled 1a–8d; gaps where two articles are possible accept both. Unit 21: the six dialogues in A are shown as twelve lines with one choice each; E and H say that each word in bold is used once; the direction of I is incomplete in the scan, so the same wording as Unit 18 J is used; the word-family table is split over two cards.
+- **Review 7** uses print pp. 88–89 (PDF pp. 86–87): 50 questions, one mark each, vocabulary A–C, then grammar D–F. The word in capitals stands in brackets after each sentence in A. The direction of F is put into classroom English. Questions 2, 5, 7, 11, 12 and 48 accept more than one right answer.
 - All reading texts, skill tasks, writing models, the Review “Extra” challenge exercises and all homework are newly written.
 - The book is copyrighted by its publisher. The site is public on GitHub Pages: keep the copied book material for students who use the book, and consider closing lessons in the admin page when they are not in use.
 
@@ -93,10 +96,24 @@ Each MP3 endpoint was downloaded and decoded (duration checked) and each questio
 | 18 | Listening 2 | ELLLO Sound Grammar A2-20 · Conversation 4 · *At the counter* – <https://elllo.org/book/A2/A2-20-Can-Requests.html> | `https://elllo.org/Audio/SoundGrammar/A2-Audio4x/A2-20-4-Can-Requests.mp3` (0:43) |
 | 18 | Homework 1 | ELLLO Sound Grammar A2-11 · Conversation 1 · *Two food markets* – <https://elllo.org/book/A2/A2-11-Adverbs-of-Degree.html> | `https://elllo.org/Audio/SoundGrammar/A2-Audio4x/A2-11-1-Adverbs-of-Degree-Groceries.mp3` (0:34) |
 | 18 | Homework 2 | ELLLO Sound Grammar A2-22 · Conversation 3 · *Clothes for a ski trip* – <https://elllo.org/book/A2/A2-22-Determiner-Nouns.html> | `https://elllo.org/Audio/SoundGrammar/A2-Audio4x/A2-22-3-Determiner-Nouns-Gear.mp3` (0:47) |
+| 19 | Listening 1 | ELLLO Sound Grammar B2-01 · Conversations 1–4 · *Four quick questions* – <https://elllo.org/book/B2/B2-01-Passive-Simple.html> | `https://elllo.org/Audio/SoundGrammar/B2-Audio/B2-01-Passive-Present.mp3` (1:29) |
+| 19 | Listening 2 | ELLLO Sound Grammar B2-02 · Conversations 1–4 · *Places that changed* – <https://elllo.org/book/B2/B2-02-Past-Passive.html> | `https://elllo.org/Audio/SoundGrammar/B2-Audio/B2-02-Past-Passive.mp3` (1:23) |
+| 19 | Homework 1 | ELLLO Talks #10 · *A dish from Morocco* – <https://elllo.org/english/talks/001TLKS/010-Mustapha-Morroco-Traditional-Food.htm> | `https://elllo.org/Audio/ATLK/001TALKS/010-Mustapha-Morroco-Traditional-Food.mp3` (0:46) |
+| 19 | Homework 2 | ELLLO One Minute English B1-049 · *Is trash recycled in your country?* – <https://elllo.org/video/B1INT/B1-049-Sarah-England-Trash.htm> | `https://elllo.org/Audio/1ME-B1INT/B1-049-Sarah-England-Trash.mp3` (1:10) |
+| 20 | Listening 1 | ELLLO Sound Grammar A1-16 · Conversations 1–4 · *Where is it?* – <https://elllo.org/book/A1/A1-16-Prepositions.html> | `https://elllo.org/Audio/SoundGrammar/A1-Audio/A1-16-Prepositions.mp3` (1:39) |
+| 20 | Listening 2 | ELLLO Sound Grammar A1-24 · Conversation 3 · *My new house* – <https://elllo.org/book/A1/A1-24-Articles.html> | `https://elllo.org/Audio/SoundGrammar/A1-Audio4x/A1-24-3-Articles-House.mp3` (0:45) |
+| 20 | Homework 1 | ELLLO One Minute English A2-027 · *What is near your house?* – <https://elllo.org/video/A2BEG/A2-027-ROCiO-WHAT-IS-NEAR-YOUR-HOUSE.htm> | `https://elllo.org/Audio/1ME-A2BEG/A2-027-ROCiO-WHAT-IS-NEAR-YOUR-HOUSE.mp3` (1:06) |
+| 20 | Homework 2 | ELLLO Sound Grammar A1-21 · Conversation 2 · *A town with parks* – <https://elllo.org/book/A1/A1-21-There-is-There-are.html> | `https://elllo.org/Audio/SoundGrammar/A1-Audio4x/A1-21-2-There-is-There-are.mp3` (0:29) |
+| 21 | Listening 1 | ELLLO One Minute English A2-043 · *A year in Peru* – <https://elllo.org/video/A2BEG/A2-043-ELISE-MONTHS.htm> | `https://elllo.org/Audio/1ME-A2BEG/A2-043-ELISE-MONTHS.mp3` (1:27) |
+| 21 | Listening 2 | ELLLO Views #936 · *New Year with Santi* – <https://elllo.org/english/0901/T936-Santi-Chinese.htm> | `https://elllo.org/Audio/A0901/936-Santi-Chinese.mp3` (2:23) |
+| 21 | Homework 1 | ELLLO One Minute English B1-031 · *A fun party* – <https://elllo.org/video/B1INT/B1-031-Lilit-Fun-Party.htm> | `https://elllo.org/Audio/1ME-B1INT/B1-031-Lilit-Fun-Party.mp3` (1:23) |
+| 21 | Homework 2 | ELLLO Talks #31 · *A birthday surprise* – <https://elllo.org/english/talks/001TLKS/031-USA-Carlton-40th-bday.htm> | `https://elllo.org/Audio/ATLK/001TALKS/031-USA-Carlton-40th-bday.mp3` (0:40) |
 
 Unit 8, Listening 3 used the ELLLO SoundCloud player until 26 December 2026. It now uses the MP3 of the same lesson. The file was decoded and compared with the script by automatic speech recognition: 78% of the content words were recognised, in the right order, from the first line to the last. Nobody has checked it by ear yet. Unit 3, Listening 1 is the only recording that still needs SoundCloud, because no public MP3 was found.
 
 Units 15–18: the 16 recordings were downloaded, decoded and checked against the scripts printed on the lesson pages between 23 and 26 December 2026. Nobody has checked them by ear yet, so listen to each recording once before teaching it.
+
+Units 19–21: the 12 recordings were downloaded, decoded and checked against the scripts printed on the lesson pages on 26 December 2026. Nobody has checked them by ear yet, so listen to each recording once before teaching it. B2-01 and B2-02 are B2 lessons on ELLLO, but each conversation has only six or seven short lines, and the key words are taught first.
 
 ELLLO has no A2-level past-continuous lesson with a downloadable MP3; the B2-11 Sound Grammar conversations are short and use simple language, so they are used with pre-taught words. (One Minute English L5-14 *What were you doing this morning?* is a Vimeo video whose embedding could not be verified, so it is not used.)
 
@@ -104,9 +121,19 @@ ELLLO has no A2-level past-continuous lesson with a downloadable MP3; the B2-11 
 
 Comprehension questions and short explanations are original. No permission to redistribute ELLLO audio or scripts is claimed; use follows the provider’s terms, which may change.
 
+## Facts in the new reading texts (Units 20–21)
+
+Checked by web search on 26 December 2026. People, shops, prices and events in the other new texts are invented.
+
+- Unit 20, *A day in Hội An*: the bridge and the banknote (<https://en.wikipedia.org/wiki/Japanese_Bridge>, <https://danangfantasticity.com/japanese-covered-bridge-chua-cau>), the market and cao lầu (<https://goodmorning-hoian.com/en/hoi-an-central-market/>, <https://www.vietnam.travel/things-to-do/4-must-try-dishes-in-hoi-an>), An Bàng Beach (<https://www.vietnamairlines.com/en/useful-information/travel-guide/hoi-an-beaches>; sources give 3–5 km from the old town, so the text says “about four kilometres”).
+- Unit 20 homework, *No street names? No problem!*: Costa Rica (<https://ticotimes.net/2023/12/11/navigating-costa-rica-the-art-of-giving-directions>, <https://www.nacion.com/ancora/cinco-celebres-puntos-de-referencia-en-costa-rica/HWDMIXSXSJFSBJVLNYQFP2X6PA/story/>) and Japan (<https://www.tofugu.com/2010/01/06/how-the-japanese-address-system-works/>).
+- Unit 21, *The first visitor* (the family is invented, the custom is real): <https://vietnamnews.vn/life-style/1691418/xong-dat-remains-cherished-lunar-new-year-tradition.html>, <https://vietnamnet.vn/en/xong-dat-a-cherished-lunar-new-year-tradition-611717.html>.
+- Unit 21 model paragraph (the village is invented, fishing festivals are real): <https://vietnamnet.vn/en/unique-cau-ngu-festival-in-da-nang-excites-fishermen-2254919.html>.
+- Unit 21 homework, *The parade that came from a film*: <https://www.nationalgeographic.com/travel/article/top-ten-day-of-dead-mexico>, <https://www.cbsnews.com/sanfrancisco/news/mexico-parade-day-dead-james-bond-spectre>, <https://www.pbs.org/newshour/show/james-bonds-spectre-inspires-dia-de-los-muertos-parade-mexico-city>.
+
 ## Design, icons and fonts
 
 - Design reference: the user’s own course <https://thanh990522.github.io/communication-foundation/> (blue and yellow identity, admin with GitHub-API open/close, Google Apps Script progress sheet, auto-checked homework with a pass mark).
-- Icons and illustrations: **Microsoft Fluent Emoji 3D** (<https://github.com/microsoft/fluentui-emoji>, MIT licence), resized to WebP by `tools/icons.py`. Emoji without a Fluent image fall back to the system emoji.
+- Icons and illustrations: **Microsoft Fluent Emoji 3D** (<https://github.com/microsoft/fluentui-emoji>, MIT licence), resized to WebP by `tools/icons.py`. The 78 images added for Units 10–14 and 19–21 come from the npm package `@lobehub/fluent-emoji-3d` 1.1.0 (MIT licence), which contains the same Microsoft artwork. They are saved in the same size and quality. Emoji without a Fluent image fall back to the system emoji.
 - Font: Be Vietnam Pro (Google Fonts, SIL Open Font Licence).
 - Word pronunciation uses the browser’s built-in speech voice; it is not a recording.

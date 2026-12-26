@@ -38,7 +38,7 @@
     if (p.type === 'writing') body += `<div class="task big">${ic('📝', 'md')}<div><b>Your task</b><p>${md(p.task)}</p></div></div>${p.plan ? `<div class="plan"><b>Plan</b><ol>${p.plan.map(x => `<li>${md(x)}</li>`).join('')}</ol></div>` : ''}
       <label class="draft-l" for="hw-draft">Your text <span class="wc" data-wc="hw-${p.id}">0 words</span> · ${p.min}–${p.max} words</label><textarea class="draft" id="hw-draft" data-draft="hw-${p.id}" rows="8" placeholder="Write here…"></textarea>
       <div class="checklist"><b>Check before you send</b>${p.checklist.map((x, i) => `<label><input type="checkbox" data-tick="hw-${p.id}-${i}"> ${md(x)}</label>`).join('')}</div>`;
-    if (p.type === 'speaking') body += `<div class="task big">${ic('🎙️', 'md')}<div><b>Your task</b><p>${md(p.task)}</p></div></div>${p.prompts ? `<ol class="steps">${p.prompts.map(x => `<li>${md(x)}</li>`).join('')}</ol>` : ''}
+    if (p.type === 'speaking') body += `<div class="task big">${ic('🎙️', 'md')}<div><b>Your task</b><p>${md(p.task)}</p></div></div>${p.prompts ? `<ol class="steps">${p.prompts.map(x => `<li><span>${md(x)}</span></li>`).join('')}</ol>` : ''}
       <div class="rec"><button type="button" class="btn sm y" data-rec>● Record</button><audio controls hidden></audio><a class="btn sm ghost" data-rec-dl hidden download="unit${n}-speaking.webm">⬇ Save my recording</a></div>
       <div class="checklist">${(p.checklist || []).map((x, i) => `<label><input type="checkbox" data-tick="hw-${p.id}-${i}"> ${md(x)}</label>`).join('')}</div>`;
     const status = p.auto === false

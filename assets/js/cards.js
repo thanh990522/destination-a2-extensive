@@ -43,7 +43,7 @@
 
   R.divider = (st, U) => {
     const [label, emoji] = SKILL[st.skill] || ['', '📌'];
-    return `<div class="divider sk-${st.skill}"><div class="divider-art">${ic(st.icon || emoji, 'hero')}</div><div><p class="kicker">${esc(label.toUpperCase())}</p><h1>${md(st.name)}</h1><p class="lead">${md(st.caption || '')}</p>${st.steps ? `<ol class="steps">${st.steps.map(s => `<li>${md(s)}</li>`).join('')}</ol>` : ''}</div></div>`;
+    return `<div class="divider sk-${st.skill}"><div class="divider-art">${ic(st.icon || emoji, 'hero')}</div><div><p class="kicker">${esc(label.toUpperCase())}</p><h1>${md(st.name)}</h1><p class="lead">${md(st.caption || '')}</p>${st.steps ? `<ol class="steps">${st.steps.map(s => `<li><span>${md(s)}</span></li>`).join('')}</ol>` : ''}</div></div>`;
   };
 
   R.talk = (c, U, mode, part) => `
@@ -148,7 +148,7 @@
     <tr><th>Pronunciation</th><td>Hard to follow</td><td>Mostly clear</td><td>Clear and confident</td></tr></tbody></table></div>`;
   R.speak = (c) => `<div class="split speak">
       <div class="side"><div class="task big">${ic(c.icon || '🎯', 'md')}<div><b>Your task</b><p>${md(c.task)}</p></div></div>
-        ${c.steps ? `<ol class="steps">${c.steps.map(s => `<li>${md(s)}</li>`).join('')}</ol>` : ''}
+        ${c.steps ? `<ol class="steps">${c.steps.map(s => `<li><span>${md(s)}</span></li>`).join('')}</ol>` : ''}
         <div class="tools-row">${c.timer ? `<div class="timer" data-timer="${c.timer}"><span>${Math.floor(c.timer / 60)}:${String(c.timer % 60).padStart(2, '0')}</span><button type="button" class="btn sm" data-timer-go>▶ Start</button><button type="button" class="btn sm ghost" data-timer-reset>↺</button></div>` : ''}
         ${c.record ? `<div class="rec"><button type="button" class="btn sm y" data-rec>● Record</button><audio controls hidden></audio><a class="btn sm ghost" data-rec-dl hidden download="speaking.webm">⬇ Save</a></div>` : ''}</div>
       </div>

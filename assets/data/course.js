@@ -23,12 +23,16 @@ window.COURSE = {
   16,
   17,
   18,
+  19,
+  20,
+  21,
   101,
   102,
   103,
   104,
   105,
-  106
+  106,
+  107
  ],
  "principles": [
   [
@@ -56,7 +60,7 @@ window.COURSE = {
    "Writing is always one short paragraph about the topic of the Unit: a topic sentence, details and a closing sentence. Use a model, a plan and a checklist."
   ]
  ],
- "note": "Units 1–18 and Reviews 1–6 are complete. Each Unit includes a lesson, slides and six homework parts. Each Review includes book exercises, extra practice and 100 homework questions. Units 19–42 are planned.",
+ "note": "Units 1–21 and Reviews 1–7 are complete. Each Unit includes a lesson, slides and six homework parts. Each Review includes book exercises, extra practice and 100 homework questions. Units 22–42 are planned.",
  "units": [
   [
    1,
@@ -281,7 +285,7 @@ window.COURSE = {
    "How everyday things are made",
    "Production and process verbs",
    "A short product-process text",
-   "A simple process description",
+   "ELLLO Sound Grammar B2-01 (Four quick questions), B2-02 (Places that changed) (verified)",
    "Explain a familiar process",
    "A short paragraph: how something is made",
    78
@@ -293,7 +297,7 @@ window.COURSE = {
    "Finding the right place",
    "a / an / the and zero-article contexts",
    "A local visitor guide",
-   "Places and first/subsequent mentions",
+   "ELLLO Sound Grammar A1-16 (Where is it?), A1-24 (My new house) (verified)",
    "Describe a route and identify a place",
    "A short paragraph: a place in my town that visitors should see",
    81
@@ -305,7 +309,7 @@ window.COURSE = {
    "A celebration to share",
    "The Unit’s customs vocabulary and lexical categories",
    "A celebration invitation",
-   "A personal account of a tradition",
+   "ELLLO One Minute English A2-043 (A year in Peru), Views 936 (New Year with Santi) (verified)",
    "Explain a familiar celebration",
    "A short paragraph: a celebration I love",
    84
@@ -570,7 +574,7 @@ window.COURSE = {
   "Book Review 4 (pp. 52–53) · 50 marks · extra grammar and vocabulary challenges · 100 homework questions.",
   "Book Review 5 (pp. 64–65) · 42 questions, 50 marks · extra vocabulary and grammar challenges · 100 homework questions.",
   "Book Review 6 (pp. 76–77) · 42 questions, 50 marks · extra vocabulary and grammar challenges · 100 homework questions.",
-  "Explain a tradition and how something is made.",
+  "Book Review 7 (pp. 88–89) · 50 questions, 50 marks · extra vocabulary and grammar challenges · 100 homework questions.",
   "Plan clothes and supplies for an event.",
   "Compare places and give a recommendation.",
   "Plan a journey and explain the route.",

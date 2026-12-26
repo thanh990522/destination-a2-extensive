@@ -104,6 +104,7 @@ u{text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underli
 .opt.mini{padding:2px 9px;border-radius:9px;font-size:.96em}
 .pick{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;margin:0 2px}.pick i{color:var(--muted);font-style:normal}
 .gap{border:0;border-bottom:3px solid var(--blue);background:var(--sky);border-radius:8px 8px 0 0;padding:3px 7px;font-weight:800;color:var(--navy);min-width:5ch;max-width:100%}
+.keep{white-space:nowrap}
 .gap:focus{outline:none;background:#fff;box-shadow:0 0 0 3px var(--yellow)}
 .line,.sel{width:100%;border:2px solid var(--line);border-radius:11px;padding:9px 11px;font-weight:700;color:var(--navy);background:#fff;margin-top:6px}
 .line:focus,.sel:focus{outline:none;border-color:var(--blue)}.area{resize:vertical;min-height:58px}
@@ -245,6 +246,7 @@ u{text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underli
   .stage-head{padding:18px}.stage-head::after{display:none}.stage-head h1{font-size:26px}.stage-art .ic{width:56px;height:56px}
   .words{grid-template-columns:1fr}.item{padding:10px}.eye{width:34px;height:34px}
   .gform table{font-size:14px}.gform th,.gform td{padding:8px 7px}
+  .gform table:has(th:nth-child(4)){font-size:13px}.gform table:has(th:nth-child(4)) :is(th,td){padding:7px 4px}.gform table:has(th:nth-child(4)) :is(th,td):first-child{padding-left:7px}
   .float{font-size:14px;padding:7px 10px}
   .card.type-listen>.card-head{padding:12px 84px 10px 14px}.card.type-listen .tagrow{display:none}.card-head>.clip{right:14px}
   .hw-part.listening .hw-head{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:10px 14px}.hw-part.listening .hw-ic{display:none}

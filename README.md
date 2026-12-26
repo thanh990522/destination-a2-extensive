@@ -34,6 +34,10 @@ Giảng viên: **Mr. Hà Chí Thanh**
 | [17 · Everyday rules and advice](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=17) | Grammar | Modal verbs · A–G · tr. 70–71 | 31 | 108 | ELLLO B1-05, B1-08 |
 | [18 · A useful purchase](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=18) | Vocabulary | Shopping · A–K · tr. 73–75 | 44 | 135 | ELLLO A1-11, A2-20 |
 | **[Review 6](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=106)** · Units 16–18 | Review | A–F · tr. 76–77 · 42 câu, 50 điểm sách, 3 bài Extra mỗi phần | 14 | 102 + 100 homework | – |
+| [19 · How everyday things are made](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=19) | Grammar | The passive · A–F · tr. 79–80 | 30 | 112 | ELLLO B2-01, B2-02 |
+| [20 · Finding the right place](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=20) | Grammar | Articles · A–G · tr. 82–83 | 32 | 149 | ELLLO A1-16, A1-24 |
+| [21 · A celebration to share](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=21) | Vocabulary | Customs and traditions · A–J · tr. 85–87 | 43 | 135 | ELLLO A2-043, Views 936 |
+| **[Review 7](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=107)** · Units 19–21 | Review | A–F · tr. 88–89 · 50 câu, 50 điểm sách, 3 bài Extra mỗi phần | 14 | 110 + 100 homework | – |
 
 [Review 3](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=103) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=103) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=103). Mục **Finish** tính điểm từ câu trả lời hiện tại của học viên. Mỗi câu đúng ở bài C được 2 điểm, các câu khác được 1 điểm. Tổng điểm sách là 50, tách riêng 65 câu Extra.
 
@@ -43,7 +47,9 @@ Giảng viên: **Mr. Hà Chí Thanh**
 
 [Review 6](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=106) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=106) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=106). Phần Vocabulary (A, B, E, F) đứng trước Grammar (C–D). Số câu giữ đúng như sách. Mỗi câu đúng ở bài D (câu 21–28) được 2 điểm, các câu khác được 1 điểm. Tổng điểm sách là 50, tính riêng với 60 câu luyện thêm.
 
-Mỗi Unit có: **bài học** (`lesson.html?u=1`), **slide trình chiếu 16:9** (`slides.html?u=1`) dùng cùng dữ liệu, và **homework 6 phần** (`homework.html?u=1`). Units 19–42 có sẵn khung chương trình (xem `PROGRAMME.md`).
+[Review 7](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=107) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=107) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=107). Phần Vocabulary (A–C) đứng trước Grammar (D–F), đúng thứ tự của sách. Mỗi câu đúng được 1 điểm. Tổng điểm sách là 50, tính riêng với 60 câu luyện thêm.
+
+Mỗi Unit có: **bài học** (`lesson.html?u=1`), **slide trình chiếu 16:9** (`slides.html?u=1`) dùng cùng dữ liệu, và **homework 6 phần** (`homework.html?u=1`). Units 22–42 có sẵn khung chương trình (xem `PROGRAMME.md`).
 
 ## Cách phân bổ trong mỗi Unit
 
@@ -52,7 +58,7 @@ Mỗi Unit có: **bài học** (`lesson.html?u=1`), **slide trình chiếu 16:9*
 - **Unit ngữ pháp** (mẫu: Unit 1, 2, 4, 5): **dạy toàn bộ ngữ pháp trước** theo trang lý thuyết của sách, **làm bài tập ngữ pháp trong sách** (trích đúng 100%), rồi mới sang từng kỹ năng; **từ mới được dạy ở phần pre** của mỗi kỹ năng (pre → while → post).
 - **Nghe**: dùng audio thật (ELLLO) sát chủ đề nhất; **luôn dạy từ mới (flip card) trước khi nghe**, nghe chi tiết (mỗi bài một dạng: điền ghi chú, True/False, trắc nghiệm, “Who…?”) → nói sau khi nghe có cấu trúc gợi ý. Thẻ nghe chỉ có **một nút phát nhỏ ở góc trên**: bấm để phát hoặc dừng, bấm đúp để nghe lại từ đầu. **Câu hỏi chiếm toàn bộ phần bên dưới**, chia 2 cột (điện thoại 1 cột).
 - **Đọc, nói**: đều có bước dạy từ/cụm từ cần thiết trước, rồi mới làm nhiệm vụ. Phần nói có phrase bank, information gap, role play (đồng hồ, ghi âm, rubric).
-- **Viết**: luôn là **một đoạn văn ngắn (60–100 từ) về chủ đề của Unit**. Học sinh đọc đoạn mẫu, trả lời câu hỏi về câu chủ đề, ý chi tiết và câu kết, rồi viết theo dàn ý có câu gợi ý, checklist và bộ đếm từ. Homework có thêm một đoạn văn về chủ đề gần với bài học. Danh sách 36 chủ đề nằm trong `PROGRAMME.md`, mục *Paragraph topics*.
+- **Viết**: luôn là **một đoạn văn ngắn (60–100 từ) về chủ đề của Unit**. Học sinh đọc đoạn mẫu, trả lời câu hỏi về câu chủ đề, ý chi tiết và câu kết, rồi viết theo dàn ý có câu gợi ý, checklist và bộ đếm từ. Homework có thêm một đoạn văn về chủ đề gần với bài học. Danh sách 42 chủ đề nằm trong `PROGRAMME.md`, mục *Paragraph topics*.
 - Nội dung slide hoàn toàn bằng tiếng Anh, **trừ nghĩa tiếng Việt và giải thích ngữ pháp** (khung “VI”).
 - **Mỗi câu hỏi có nút con mắt 👁 riêng** để hiện đáp án câu đó; ngoài ra có nút Check, All answers, Reset. Khi đáp án làm slide dài ra, slide cho cuộn lên xuống.
 - **Reading** có 2 bài đọc khác nhau, khó dần, chỉ hỏi chi tiết, mỗi bài một dạng câu hỏi (Unit 1: True/False + điền ghi chú; Unit 2: “Who…?” + True/False/Not given; Unit 3: trắc nghiệm + trả lời ngắn; Unit 4: sửa từ sai + chọn đoạn văn; Unit 5: trắc nghiệm + điền tóm tắt; Unit 6: nối người với thông báo + trắc nghiệm). Khi bấm mắt hoặc All answers, **câu chứa thông tin trong bài đọc được tô vàng** kèm số câu hỏi. Bài đọc trong homework ở mức **B1–B1+** (có True/False/Not given) và cũng tô vàng bằng chứng khi mở đáp án.
