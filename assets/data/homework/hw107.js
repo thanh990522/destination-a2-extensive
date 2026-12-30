@@ -361,7 +361,7 @@ window.A2_HOMEWORK[107] = {
      "o": [
       "past",
       "against",
-      "to"
+      "of"
      ],
      "a": "past"
     },
