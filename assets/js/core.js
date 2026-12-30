@@ -18,11 +18,12 @@
   const esc = (A2.esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])));
   A2.params = new URLSearchParams(location.search);
   A2.pad = n => String(n).padStart(2, '0');
-  A2.unitParam = () => { const n = parseInt(A2.params.get('u') || '1', 10); return (n >= 1 && n <= 42) || (n >= 101 && n <= 114) ? n : 1; };
-  /* Reviews use numbers 101–114 (Review 1 = 101) */
-  A2.isReview = n => n > 100;
-  A2.name = n => (n > 100 ? `Review ${n - 100}` : `Unit ${n}`);
-  A2.tag = n => (n > 100 ? `REVIEW ${String(n - 100).padStart(2, '0')}` : `UNIT ${String(n).padStart(2, '0')}`);
+  A2.unitParam = () => { const n = parseInt(A2.params.get('u') || '1', 10); return (n >= 1 && n <= 42) || (n >= 101 && n <= 114) || n === 201 || n === 202 ? n : 1; };
+  /* Reviews use numbers 101–114 (Review 1 = 101), Progress Tests 201–202 */
+  A2.isTest = n => n > 200;
+  A2.isReview = n => n > 100 && !A2.isTest(n);
+  A2.name = n => (A2.isTest(n) ? `Progress Test ${n - 200}` : A2.isReview(n) ? `Review ${n - 100}` : `Unit ${n}`);
+  A2.tag = n => (A2.isTest(n) ? `PROGRESS TEST ${n - 200}` : A2.isReview(n) ? `REVIEW ${A2.pad(n - 100)}` : `UNIT ${A2.pad(n)}`);
   A2.loadScript = src => new Promise((resolve, reject) => {
     const s = document.createElement('script');
     s.src = src; s.onload = () => resolve(); s.onerror = () => reject(new Error('Could not load ' + src));
@@ -134,10 +135,21 @@
     .replace(/[.,!?;:"()]/g, ' ').replace(/\s+/g, ' ').trim();
   const expand = s => { let v = ' ' + s + ' '; CONTRACT.forEach(([c, f]) => { v = v.split(' ' + c + ' ').join(' ' + f + ' '); }); return v.trim(); };
   A2.answers = item => (Array.isArray(item.a) ? item.a : [item.a]).filter(v => v != null && v !== '');
+  /* "correct the mistake": the right words may stand alone or with any of the words around them, up to the whole text */
+  const inPlace = (item, typed) => {
+    const m = item.t === 'error' && /\*\*(.+?)\*\*/.exec(item.q || ''); if (!m) return false;
+    const words = s => expand(A2.norm(s)).split(' ').filter(Boolean), same = (x, y) => x.length === y.length && x.every((w, i) => w === y[i]);
+    const before = words(item.q.slice(0, m.index)), after = words(item.q.slice(m.index + m[0].length));
+    return A2.answers(item).some(a => before.concat('').some((_, i) => {
+      const start = [...before.slice(i), ...words(a)], rest = typed.length - start.length;
+      return rest >= 0 && same(typed.slice(0, start.length), start) && same(typed.slice(start.length), after.slice(0, rest));
+    }));
+  };
+  const NO_ARTICLE = /^([-–—]+|x|\/|0|ø|no article|zero article|none|nothing)$/;
   A2.isCorrect = (item, value) => {
     if (value == null || String(value).trim() === '') return false;
-    const v = expand(A2.norm(value));
-    return A2.answers(item).some(a => expand(A2.norm(a)) === v);
+    const v = expand(A2.norm(value)), keys = A2.answers(item);
+    return keys.some(a => expand(A2.norm(a)) === v) || (keys.includes('–') && NO_ARTICLE.test(v)) || inPlace(item, v.split(' '));
   };
   A2.shown = item => item.show || A2.answers(item)[0] || '';
   A2.optionsOf = item => item.o || [];
@@ -194,7 +206,11 @@
       const opts2 = t === 'tf' ? (item.o || ['True', 'False']) : item.o;
       body = `<p class="qtext">${A2.md(item.q || '')}</p><div class="opts" role="group">${opts2.map((o, k) => `<button type="button" class="opt" data-q="${id}" data-v="${esc(o)}">${opts.abc ? `<i class="abc">${'ABCDE'[k]}</i>` : ''}${A2.md(o)}</button>`).join('')}</div>`;
     } else if (t === 'pick') {
-      const html = A2.md(item.q).replace(/\{([^}]+)\}/, (m, g) => `<span class="pick" role="group">${g.split('|').map(o => `<button type="button" class="opt mini" data-q="${id}" data-v="${esc(o.trim())}">${o.trim()}</button>`).join('<i>/</i>')}</span>`);
+      const html = A2.md(item.q).replace(/\{([^}]+)\}([.,;:!?’”)]?)/, (m, g, stop) => {
+        const btns = g.split('|').map(o => `<button type="button" class="opt mini" data-q="${id}" data-v="${esc(o.trim())}">${o.trim()}</button>`);
+        if (stop) btns.push(`<span class="keep">${btns.pop()}${stop}</span>`); /* the full stop stays with the last choice */
+        return `<span class="pick" role="group">${btns.join('<i>/</i>')}</span>`;
+      });
       body = `<p class="qtext">${html}</p>`;
     } else if (t === 'gap') {
       const parts = A2.md(item.q).split('___');

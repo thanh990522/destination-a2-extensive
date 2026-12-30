@@ -4,7 +4,7 @@
   const A2 = window.A2, esc = A2.esc, md = A2.md, ic = A2.icon;
   const SKILL = {
     start: ['Warm-up', '👋'], vocab: ['Vocabulary', '📚'], grammar: ['Grammar', '🧩'], listening: ['Listening', '🎧'],
-    reading: ['Reading', '📖'], speaking: ['Speaking', '💬'], writing: ['Writing', '✍️'], review: ['Review', '🏁']
+    reading: ['Reading', '📖'], speaking: ['Speaking', '💬'], writing: ['Writing', '✍️'], review: ['Review', '🏁'], test: ['Progress test', '🏅']
   };
   A2.SKILL = SKILL;
   A2.stageOf = (U, id) => U.stages.find(s => s.id === id) || { skill: 'start', name: '', icon: '📌' };
@@ -32,13 +32,13 @@
   R.cover = (c, U) => `
     <div class="cover">
       <div class="cover-copy">
-        <p class="kicker">DESTINATION A2 · ${A2.tag(U.n)} · ${esc(U.type.toUpperCase())}</p>
+        <p class="kicker">DESTINATION A2 · ${A2.tag(U.n)}${U.n < 100 ? ` · ${esc(U.type.toUpperCase())}` : ''}</p>
         <h1>${md(c.title || U.title)}</h1>
         <p class="cover-focus">${md(U.focus)}</p>
         <ul class="goals">${(U.goals || []).map(g => `<li>${ic('✅', 'xs')}<span>${md(g)}</span></li>`).join('')}</ul>
         <div class="teacher-line"><span class="avatar">HT</span><div><b>Mr. Hà Chí Thanh</b><small>${esc(U.book)}</small></div></div>
       </div>
-      <div class="cover-path${U.stages.length > 10 ? ' many' : ''}"><p class="kicker">IN THIS UNIT</p><ol>${U.stages.filter(s => s.skill !== 'start').map((s, i) => `<li class="sk-${s.skill}"><span class="cp-n">${i + 1}</span>${ic(s.icon, 'sm')}<span><b>${md(s.name)}</b><small>${esc((SKILL[s.skill] || [''])[0])}</small></span></li>`).join('')}</ol></div>
+      <div class="cover-path${U.stages.length > 10 ? ' many' : ''}"><p class="kicker">IN THIS ${U.n < 100 ? 'UNIT' : esc(U.type.toUpperCase())}</p><ol>${U.stages.filter(s => s.skill !== 'start').map((s, i) => `<li class="sk-${s.skill}"><span class="cp-n">${i + 1}</span>${ic(s.icon, 'sm')}<span><b>${md(s.name)}</b><small>${esc((SKILL[s.skill] || [''])[0])}</small></span></li>`).join('')}</ol></div>
     </div>`;
 
   R.divider = (st, U) => {
@@ -60,7 +60,7 @@
         <div class="flip-in">
           <div class="face front">
             <div class="word-pic">${ic(e, 'lg')}</div>
-            <h3>${esc(w)}</h3>
+            <h3>${esc(w).replace(/ (\(= .+\))$/, '<small>$1</small>')}</h3>
             <p class="word-meta">${pos ? `<span class="pos">${esc(pos)}</span>` : ''}${ipa ? `<span class="ipa">${esc(ipa)}</span>` : ''}</p>
             <button type="button" class="say" data-say="${esc(w)}" aria-label="Hear ${esc(w)}">${A2.speakerSvg}</button>
           </div>
@@ -167,9 +167,9 @@
   /* letters of the book exercises in this Review, e.g. A–E */
   const bookRange = U => { const l = U.cards.filter(c => c.book).map(c => c.book).sort(); return `${l[0]}–${l[l.length - 1]}`; };
   R.wrap = (c, U) => `<div class="wrap-card"><div class="cando"><h3>${ic('🏆', 'sm')} I can…</h3>${(c.cando || []).map((x, i) => `<label><input type="checkbox" data-tick="${c.id}-${i}"> ${md(x)}</label>`).join('')}</div>
-      <div class="next">${c.bookScore ? `<div class="task">${ic('📘', 'sm')}<p><b>Book score · ${bookRange(U)}</b><br><span data-book-score></span></p></div>` : ''}
+      <div class="next">${c.bookScore ? `<div class="task">${ic('📘', 'sm')}<p><b>${A2.isTest(U.n) ? 'Test' : 'Book'} score · ${bookRange(U)}</b><br><span data-book-score></span></p></div>` : ''}
       ${c.book ? `<div class="task">${ic('📘', 'sm')}<p><b>Book practice</b><br>${md(c.book)}</p></div>` : ''}
-      <a class="btn y big" href="${A2.base}homework.html?u=${U.n}">${ic('🏠', 'xs')} Open ${A2.name(U.n)} homework</a>
+      <a class="btn y big" href="${A2.base}homework.html?u=${U.n}">${A2.isTest(U.n) ? `${ic('🏅', 'xs')} Open the marked test` : `${ic('🏠', 'xs')} Open ${A2.name(U.n)} homework`}</a>
       ${c.extra ? `<p class="note"><span>${md(c.extra)}</span></p>` : ''}</div></div>`;
 
   A2.renderCard = (c, U, mode, part) => (R[c.type] ? R[c.type](c, U, mode, part) : `<p>Unknown card type: ${esc(c.type)}</p>`);

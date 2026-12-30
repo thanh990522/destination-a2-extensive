@@ -38,6 +38,11 @@ Giảng viên: **Mr. Hà Chí Thanh**
 | [20 · Finding the right place](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=20) | Grammar | Articles · A–G · tr. 82–83 | 32 | 149 | ELLLO A1-16, A1-24 |
 | [21 · A celebration to share](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=21) | Vocabulary | Customs and traditions · A–J · tr. 85–87 | 43 | 135 | ELLLO A2-043, Views 936 |
 | **[Review 7](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=107)** · Units 19–21 | Review | A–F · tr. 88–89 · 50 câu, 50 điểm sách, 3 bài Extra mỗi phần | 14 | 110 + 100 homework | – |
+| **[Progress Test 1](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=201)** · Units 1–21 | Test | 8 bài đọc A–H · tr. 90–93 · 60 câu, mỗi câu 1 điểm (36 câu ngữ pháp, 24 câu cấu tạo từ) | 10 | 60, dùng chung cho bản trên lớp và bản chấm điểm | – |
+| [22 · Food for a small gathering](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=22) | Grammar | Countable and uncountable nouns 1 · A–F · tr. 95–96 | 31 | 117 | ELLLO A1-25, Views 209 |
+| [23 · Enough for everyone](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=23) | Grammar | Countable and uncountable nouns 2 · A–F · tr. 98–99 | 30 | 107 | ELLLO A2-24, Views 1415 |
+| [24 · Clothes for the occasion](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=24) | Vocabulary | Fashion · A–I · tr. 101–103 | 44 | 129 | ELLLO A2-018, Views 1091 |
+| **[Review 8](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=108)** · Units 22–24 | Review | A–F · tr. 104–105 · 50 câu, 50 điểm sách, 3 bài Extra mỗi phần | 14 | 110 + 100 homework | – |
 
 [Review 3](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=103) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=103) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=103). Mục **Finish** tính điểm từ câu trả lời hiện tại của học viên. Mỗi câu đúng ở bài C được 2 điểm, các câu khác được 1 điểm. Tổng điểm sách là 50, tách riêng 65 câu Extra.
 
@@ -49,11 +54,20 @@ Giảng viên: **Mr. Hà Chí Thanh**
 
 [Review 7](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=107) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=107) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=107). Phần Vocabulary (A–C) đứng trước Grammar (D–F), đúng thứ tự của sách. Mỗi câu đúng được 1 điểm. Tổng điểm sách là 50, tính riêng với 60 câu luyện thêm.
 
-Mỗi Unit có: **bài học** (`lesson.html?u=1`), **slide trình chiếu 16:9** (`slides.html?u=1`) dùng cùng dữ liệu, và **homework 6 phần** (`homework.html?u=1`). Units 22–42 có sẵn khung chương trình (xem `PROGRAMME.md`).
+[Review 8](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=108) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=108) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=108). Phần Grammar (A, D) đứng trước Vocabulary (B, C, E, F). Số câu giữ đúng như sách. Mỗi câu đúng được 1 điểm. Tổng điểm sách là 50, tính riêng với 60 câu luyện thêm.
+
+**Progress Test 1** có hai bản, dùng cùng 60 câu của sách:
+
+- [Bản chấm điểm](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=201) (công tắc **Homework** của hàng T1 trong admin): học viên làm từng bài đọc A–H và **mỗi bài chỉ nộp 1 lần**. Câu bỏ trống tính là sai. Nộp xong bài nào thì đáp án câu sai của bài đó hiện ra. Hết 8 bài có tổng điểm trên 60 và danh sách **Units to review**. Điểm gửi về Google Sheet, trang admin lấy điểm của **lần nộp đầu tiên**.
+- [Bản trên lớp](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=201) và [slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=201): có nút con mắt và lời giải ngắn kèm số Unit cần xem lại, dùng để chữa bài.
+
+Nên mở bản chấm điểm trước và để công tắc Bài học, Slide tắt cho đến khi cả lớp làm xong. Câu trả lời được lưu trên thiết bị của học viên, nên muốn làm lại từ đầu thì mở bài bằng trình duyệt khác hoặc cửa sổ ẩn danh rồi nhập lại tên (bảng kết quả sẽ có thêm một dòng cùng tên). Nút **↺ Clear this test on this device** chỉ hiện trên thiết bị giáo viên, để thầy làm thử rồi xoá. Sách không in thang điểm và file PDF không có đáp án: điểm 1/câu và đáp án là của khoá học này.
+
+Mỗi Unit có: **bài học** (`lesson.html?u=1`), **slide trình chiếu 16:9** (`slides.html?u=1`) dùng cùng dữ liệu, và **homework 6 phần** (`homework.html?u=1`). Units 25–42 có sẵn khung chương trình (xem `PROGRAMME.md`).
 
 ## Cách phân bổ trong mỗi Unit
 
-- **Review** (mẫu: Review 1): chỉ làm bài tập trong sách, theo thứ tự Vocabulary (bài sách → Extra từ vựng nâng cao) rồi Grammar (bài sách → Extra ngữ pháp nâng cao). Homework chỉ có 2 phần: Vocabulary 50 câu, Grammar 50 câu. Review được đánh số 101–114 trong hệ thống (Review 1 = `lesson.html?u=101`), có hàng riêng trong trang admin để đóng/mở.
+- **Review** (mẫu: Review 1): chỉ làm bài tập trong sách, theo thứ tự Vocabulary (bài sách → Extra từ vựng nâng cao) rồi Grammar (bài sách → Extra ngữ pháp nâng cao). Homework chỉ có 2 phần: Vocabulary 50 câu, Grammar 50 câu. Review được đánh số 101–114 trong hệ thống (Review 1 = `lesson.html?u=101`), có hàng riêng trong trang admin để đóng/mở. Progress Test 1 và 2 được đánh số 201 và 202 (hàng T1, T2).
 - **Unit từ vựng** (mẫu: Unit 3, 6): học theo đúng các nhóm của sách (Nouns, Verbs + Phrasal verbs, Phrases, Adjectives/Adverbs, Word formation) bằng flip card; **học xong nhóm nào làm ngay bài tập trong sách của nhóm đó** (trích đúng 100%: A–B, C–D, E, F–G, H–I), rồi mới sang nhóm tiếp theo và sau cùng là 4 kỹ năng.
 - **Unit ngữ pháp** (mẫu: Unit 1, 2, 4, 5): **dạy toàn bộ ngữ pháp trước** theo trang lý thuyết của sách, **làm bài tập ngữ pháp trong sách** (trích đúng 100%), rồi mới sang từng kỹ năng; **từ mới được dạy ở phần pre** của mỗi kỹ năng (pre → while → post).
 - **Nghe**: dùng audio thật (ELLLO) sát chủ đề nhất; **luôn dạy từ mới (flip card) trước khi nghe**, nghe chi tiết (mỗi bài một dạng: điền ghi chú, True/False, trắc nghiệm, “Who…?”) → nói sau khi nghe có cấu trúc gợi ý. Thẻ nghe chỉ có **một nút phát nhỏ ở góc trên**: bấm để phát hoặc dừng, bấm đúp để nghe lại từ đầu. **Câu hỏi chiếm toàn bộ phần bên dưới**, chia 2 cột (điện thoại 1 cột).
@@ -76,9 +90,11 @@ Mỗi Unit có: **bài học** (`lesson.html?u=1`), **slide trình chiếu 16:9*
 1. **⚙️ Cài đặt → GitHub key**: tạo Fine-grained token chỉ cho repo này, quyền *Contents: Read and write*. Key chỉ lưu trên trình duyệt của thầy. Thiết bị có key hợp lệ được đánh dấu “giáo viên” (luôn xem được bài đang khoá).
 2. **🔓 Đóng / mở bài**: bật/tắt riêng Bài học, Slide, Homework cho từng Unit; đặt hạn nộp, điểm đạt riêng, lời nhắn → **Lưu**. Website cập nhật sau 1–2 phút.
 3. **📝 Homework**: xem cấu trúc, xem trước, copy link gửi học viên, chỉnh câu hỏi (JSON có kiểm tra lỗi trước khi lưu).
-4. **📊 Kết quả học viên**: nối Google Sheet bằng `admin/apps-script.gs` (hướng dẫn trong tab Cài đặt). Xem từng học viên × Unit: điểm từng phần, hoàn thành, nộp trễ, đọc bài viết, xuất CSV.
+4. **📊 Kết quả học viên**: nối Google Sheet bằng `admin/apps-script.gs` (hướng dẫn trong tab Cài đặt). Xem từng học viên × Unit: điểm từng phần, hoàn thành, nộp trễ, đọc bài viết, xuất CSV. Với Progress Test, bảng hiện điểm lần nộp đầu tiên; nếu học viên làm lại, điểm lần gần nhất đứng sau mũi tên.
 
 Homework: phần 1–4 tự chấm, mỗi phần cần đạt điểm (mặc định 80%), chưa đạt thì làm lại; đáp án mở khi đạt hoặc sau 3 lần. Phần 5 (viết) gửi bài cho giáo viên qua Google Sheet; phần 6 là voice note.
+
+Máy chấm nhận cả dạng viết tắt và viết đủ. Ở câu sửa lỗi, học viên có thể viết riêng phần sửa, viết cả cụm từ hoặc viết lại cả câu. Ở câu không cần mạo từ, các cách ghi `–`, `-`, `x`, `/`, `no article` đều được tính đúng.
 
 > Khoá bài là khoá phía trình duyệt (website tĩnh), đủ dùng cho lớp học nhưng không phải bảo mật tuyệt đối.
 
@@ -95,7 +111,7 @@ python3 tools/icons.py <fluentui-emoji-checkout>   # tạo lại bộ icon 3D kh
 | `assets/data/units/uNN.js` | Nội dung từng Unit (stages + cards) |
 | `assets/data/homework/hwNN.js` | Homework từng Unit (JSON, sửa được từ admin) |
 | `assets/data/settings.js` | Đóng/mở, hạn nộp, điểm đạt, URL Google Sheet (admin ghi) |
-| `assets/data/course.js` | Bản đồ 42 Unit, 14 Review; danh sách Unit đã soạn (`built`) |
+| `assets/data/course.js` | Bản đồ 42 Unit, 14 Review, 2 Progress Test; danh sách bài đã soạn (`built`) |
 | `assets/js/core.js`, `cards.js` | Câu hỏi, chấm điểm, nút mắt, audio, thẻ dùng chung |
 | `assets/js/lesson.js`, `slides.js`, `homework.js`, `home.js` | Các trang |
 | `admin/index.html`, `admin/apps-script.gs` | Trang quản lý và script Google Sheet |

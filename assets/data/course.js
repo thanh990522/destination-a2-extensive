@@ -26,13 +26,18 @@ window.COURSE = {
   19,
   20,
   21,
+  22,
+  23,
+  24,
   101,
   102,
   103,
   104,
   105,
   106,
-  107
+  107,
+  108,
+  201
  ],
  "principles": [
   [
@@ -60,7 +65,7 @@ window.COURSE = {
    "Writing is always one short paragraph about the topic of the Unit: a topic sentence, details and a closing sentence. Use a model, a plan and a checklist."
   ]
  ],
- "note": "Units 1–21 and Reviews 1–7 are complete. Each Unit includes a lesson, slides and six homework parts. Each Review includes book exercises, extra practice and 100 homework questions. Units 22–42 are planned.",
+ "note": "Units 1–24, Reviews 1–8 and Progress Test 1 are complete. Each Unit includes a lesson, slides and six homework parts. Each Review includes book exercises, extra practice and 100 homework questions. Units 25–42 are planned.",
  "units": [
   [
    1,
@@ -321,7 +326,7 @@ window.COURSE = {
    "Food for a small gathering",
    "Food nouns and the Unit’s quantifiers",
    "A simple shopping list and recipe",
-   "Food quantities",
+   "ELLLO Sound Grammar A1-25 (Do we have any eggs?), Views 209 (What’s in John’s fridge?) (verified)",
    "Plan what to buy",
    "A short paragraph: a meal I like to make for friends",
    94
@@ -333,7 +338,7 @@ window.COURSE = {
    "Enough for everyone",
    "The Unit’s quantity language",
    "Catering options",
-   "Quantities and needs",
+   "ELLLO Sound Grammar A2-24 (Have we got enough?), Views 1415 (After the party) (verified)",
    "Compare needs and agree on supplies",
    "A short paragraph: a party with enough for everyone",
    97
@@ -345,7 +350,7 @@ window.COURSE = {
    "Clothes for the occasion",
    "The Unit’s clothing words and lexical categories",
    "A clothing description",
-   "Clothes and preferences",
+   "ELLLO One Minute English A2-018 (Clothes shops in El Salvador), Views 1091 (Clothes for work) (verified)",
    "Choose an outfit and explain it",
    "A short paragraph: my favourite clothes",
    100
@@ -575,12 +580,22 @@ window.COURSE = {
   "Book Review 5 (pp. 64–65) · 42 questions, 50 marks · extra vocabulary and grammar challenges · 100 homework questions.",
   "Book Review 6 (pp. 76–77) · 42 questions, 50 marks · extra vocabulary and grammar challenges · 100 homework questions.",
   "Book Review 7 (pp. 88–89) · 50 questions, 50 marks · extra vocabulary and grammar challenges · 100 homework questions.",
-  "Plan clothes and supplies for an event.",
+  "Book Review 8 (pp. 104–105) · 50 questions, 50 marks · extra vocabulary and grammar challenges · 100 homework questions.",
   "Compare places and give a recommendation.",
   "Plan a journey and explain the route.",
   "Discuss health choices and possible outcomes.",
   "Compare technology habits and confirm shared preferences.",
   "Describe a past nature experience with clear sequencing.",
   "Discuss a global issue and report an agreed action."
+ ],
+ "tests": [
+  [
+   "Units 1–21",
+   "60 book questions in eight short texts. Each text is checked once."
+  ],
+  [
+   "Units 22–42",
+   "The second progress test in the book."
+  ]
  ]
 };

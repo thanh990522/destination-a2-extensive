@@ -154,8 +154,8 @@ const LS = { get: k => { try { return localStorage.getItem(k) || ''; } catch (e)
 const msg = (el, cls, t) => { $(el).innerHTML = t ? `<div class="msg ${cls}">${t}</div>` : ''; };
 const C = window.COURSE, BUILT = C.built || [];
 const pad = n => String(n).padStart(2, '0');
-const title = n => { if (n > 100) return `Units ${(n - 101) * 3 + 1}–${(n - 101) * 3 + 3}`; const u = C.units[n - 1]; return u ? `${u[3]}` : ''; };
-const uname = n => (n > 100 ? `Review ${n - 100}` : `Unit ${n}`);
+const title = n => { if (n > 200) return C.tests[n - 201][0]; if (n > 100) return `Units ${(n - 101) * 3 + 1}–${(n - 101) * 3 + 3}`; const u = C.units[n - 1]; return u ? `${u[3]}` : ''; };
+const uname = n => (n > 200 ? `Progress Test ${n - 200}` : n > 100 ? `Review ${n - 100}` : `Unit ${n}`);
 const isTeacher = () => LS.get('a2_teacher') === 'true';
 function devInfo() {
   $('#dev').textContent = (isTeacher() ? '✅ Thiết bị giáo viên' : 'Thiết bị chưa đánh dấu giáo viên') + (LS.get('a2_gh') ? ' · 🔑 Đã có GitHub key' : ' · ⚠ Chưa có GitHub key') + (SET && SET.progressUrl ? ' · 📊 Đã nối Google Sheet' : ' · ⚠ Chưa nối Google Sheet');
@@ -204,11 +204,11 @@ async function saveSettings(message) {
 function renderUnits() {
   const head = `<div class="urow head"><span>Unit</span><span>Bài học</span><span>Slide</span><span>Homework</span><span>Hạn nộp</span><span>Điểm đạt</span><span>Lời nhắn cho học viên</span></div>`;
   const list = [];
-  C.units.forEach(u => { list.push(u); if (u[0] % 3 === 0) list.push([100 + u[0] / 3, 'Review', 'Book review + extra · homework 50 + 50', `Review ${u[0] / 3} · Units ${u[0] - 2}–${u[0]}`]); });
+  C.units.forEach(u => { list.push(u); if (u[0] % 3 === 0) list.push([100 + u[0] / 3, 'Review', 'Book review + extra · homework 50 + 50', `Review ${u[0] / 3} · Units ${u[0] - 2}–${u[0]}`]); if (u[0] % 21 === 0) { const t = 200 + u[0] / 21; list.push([t, 'Test', 'Bài test trong sách · cột Homework = bài test chấm điểm, mỗi bài đọc chỉ nộp 1 lần', `${uname(t)} · ${title(t)}`]); } });
   const rows = list.map(u => {
     const n = u[0], built = BUILT.includes(n), c = SET.units[n] || {};
     const sw = k => `<label class="sw" title="${k}"><input type="checkbox" data-n="${n}" data-k="${k}" ${c[k] ? 'checked' : ''} ${built ? '' : 'disabled'}><span></span></label>`;
-    return `<div class="urow ${built ? '' : 'off'}" id="u${n}"><div class="nm"><span class="uid">${n > 100 ? "R" + pad(n - 100) : "U" + pad(n)}</span><b style="display:inline">${esc(u[3])}</b><small style="display:block">${esc(u[2])} · ${built ? '✅ đã soạn' : '⏳ chưa soạn'}</small></div>
+    return `<div class="urow ${built ? '' : 'off'}" id="u${n}"><div class="nm"><span class="uid">${n > 200 ? 'T' + (n - 200) : n > 100 ? 'R' + pad(n - 100) : 'U' + pad(n)}</span><b style="display:inline">${esc(u[3])}</b><small style="display:block">${esc(u[2])} · ${built ? '✅ đã soạn' : '⏳ chưa soạn'}</small></div>
       ${sw('lesson')}${sw('slides')}${sw('homework')}
       <input class="f" type="date" data-n="${n}" data-k="due" value="${esc(c.due || '')}" ${built ? '' : 'disabled'}>
       <input class="f" type="number" min="50" max="100" placeholder="${SET.passMark || 80}" data-n="${n}" data-k="passMark" value="${esc(c.passMark || '')}" ${built ? '' : 'disabled'}>
@@ -328,7 +328,7 @@ function aggregate() {
     const x = s.u[u] = s.u[u] || { views: 0, parts: {}, done: false, late: false, writing: '' };
     if (r.kind === 'lesson') x.views++;
     if (r.kind === 'hw-part') x.parts[r.part] = Math.max(x.parts[r.part] || 0, Number(r.pct) || 0);
-    if (r.kind === 'homework') { x.done = true; x.avg = r.pct; }
+    if (r.kind === 'homework') { x.done = true; (x.all = x.all || []).push(Number(r.pct) || 0); }
     if (r.kind === 'hw-writing') x.writing = r.writing;
     if (r.late === 'late') x.late = true;
   });
@@ -343,12 +343,14 @@ function drawResults() {
   const pass = n => Number((SET.units[n] || {}).passMark || SET.passMark || 80);
   const cell = (x, n) => {
     if (!x) return '<span class="pill none">–</span>';
-    const ps = Object.values(x.parts), best = ps.length ? Math.round(ps.reduce((a, b) => a + b, 0) / ps.length) : null;
-    const tag = x.done ? `<span class="pill ok">✓ ${best != null ? best + '%' : 'xong'}</span>` : best != null ? `<span class="pill ${best >= pass(n) ? 'mid' : 'bad'}">${best}% · ${ps.length} phần</span>` : '<span class="pill mid">đã mở bài</span>';
+    const ps = Object.values(x.parts), test = n > 200 && x.done, best = test ? x.all[0] : ps.length ? Math.round(ps.reduce((a, b) => a + b, 0) / ps.length) : null;
+    /* a Progress Test counts the first try; a later try stands after the arrow */
+    const more = test && x.all.length > 1 ? ` → ${x.all[x.all.length - 1]}%` : '';
+    const tag = x.done ? `<span class="pill ${test && best < pass(n) ? 'bad' : 'ok'}"${more ? ' title="lần đầu → lần gần nhất"' : ''}>✓ ${best != null ? best + '%' : 'xong'}${more}</span>` : best != null ? `<span class="pill ${best >= pass(n) ? 'mid' : 'bad'}">${best}% · ${ps.length} phần</span>` : '<span class="pill mid">đã mở bài</span>';
     return tag + (x.late ? ' <span class="pill bad">trễ</span>' : '') + (x.writing ? ` <button class="btn ghost sm" data-w="${esc(x.writing).replace(/"/g, '&quot;')}">✍️</button>` : '');
   };
   $('#rTbl').hidden = false;
-  $('#rTbl').innerHTML = `<table class="r"><thead><tr><th class="l">Học viên</th><th>Lớp</th>${units.map(u => `<th>Unit ${u}</th>`).join('')}<th>Lần cuối</th></tr></thead><tbody>${list.map(st => `<tr><td class="l"><b>${esc(st.name)}</b></td><td>${esc(st.cls || '')}</td>${units.map(u => `<td>${cell(st.u[u], u)}</td>`).join('')}<td>${esc(new Date(st.last).toLocaleString('vi-VN'))}</td></tr>`).join('') || `<tr><td colspan="${units.length + 3}">Chưa có dữ liệu.</td></tr>`}</tbody></table>`;
+  $('#rTbl').innerHTML = `<table class="r"><thead><tr><th class="l">Học viên</th><th>Lớp</th>${units.map(u => `<th>${uname(u)}</th>`).join('')}<th>Lần cuối</th></tr></thead><tbody>${list.map(st => `<tr><td class="l"><b>${esc(st.name)}</b></td><td>${esc(st.cls || '')}</td>${units.map(u => `<td>${cell(st.u[u], u)}</td>`).join('')}<td>${esc(new Date(st.last).toLocaleString('vi-VN'))}</td></tr>`).join('') || `<tr><td colspan="${units.length + 3}">Chưa có dữ liệu.</td></tr>`}</tbody></table>`;
 }
 $('#rTbl').addEventListener('click', e => { const b = e.target.closest('[data-w]'); if (!b) return; const w = $('#rWriting'); w.hidden = false; w.innerHTML = `<h2>Bài viết của học viên</h2><div class="writing">${esc(b.dataset.w)}</div>`; w.scrollIntoView({ behavior: 'smooth' }); });
 $('#rCsv').onclick = () => {

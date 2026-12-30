@@ -6,10 +6,10 @@ Teacher: **Mr. Hà Chí Thanh**
 
 One book Unit = one integrated learning Unit. The book’s number, order and language scope stay the same. Every Unit adds a familiar situation and all four skills, with speaking throughout. Pacing is flexible: the programme is organised by Unit, not by session.
 
-### Vocabulary Units (model: Units 3, 6, 9, 12, 15, 18 and 21)
+### Vocabulary Units (model: Units 3, 6, 9, 12, 15, 18, 21 and 24)
 Follow the categories that the book Unit actually uses (Unit 3: nouns, verbs and phrasal verbs, phrases, adjectives and adverbs, word formation). Each category is taught with **flip cards** (3–8 items per slide, Vietnamese meaning and example on the back), and is followed at once by **the book’s own exercises for that category, quoted exactly** (Unit 3: A–B after nouns, C–D after verbs, E after phrases, F–G after adjectives and adverbs, H–I after the word-family tables). Then the skills, each with its own pre-stage words.
 
-### Grammar Units (model: Units 1, 2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19 and 20)
+### Grammar Units (model: Units 1, 2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19, 20, 22 and 23)
 Teach the whole grammar of the Unit first from the book’s theory page (sentence formulas in highlighted frames, uses, helpful hints, watch-out notes, a Vietnamese box), then do the **book’s own grammar exercises, quoted exactly** (Unit 1: A–F, pp. 7–8; Unit 2: A–F, pp. 10–11), then move to the skills. New words are taught in the **pre-stage of each skill** (pre → while → post), not in a separate vocabulary block. One card = one slide.
 
 ### Reviews (model: Review 1)
@@ -177,11 +177,21 @@ Book review exercises only, quoted exactly and numbered as in the book (Review 1
 | 21 · 43 slides | Customs and traditions, A–J | A year in Peru and New Year with Santi | An invitation to a lantern party and a family’s New Year custom | Choose a celebration for a visitor, explain a celebration → a paragraph: a celebration I love |
 | Review 7 · 14 slides | A–C, then D–F | — | — | 50 book questions (50 marks), 60 additional questions, 100 homework questions |
 
+**Progress Test 1, Units 22–24 and Review 8**
+
+| Unit | Book | Listening | Reading | Speaking → writing |
+| --- | --- | --- | --- | --- |
+| Progress Test 1 · 10 slides | A–H, pp. 90–93 | — | Eight short gapped texts from the book | 60 book questions (36 grammar, 24 word formation), marked once per text |
+| 22 · 31 slides | Countable and uncountable nouns 1, A–F | Four short conversations about food and what is in John’s fridge | A summer-roll recipe and a dinner where everybody brought rice | Agree on what to buy, make one shopping list for six friends → a paragraph: a meal I like to make for friends |
+| 23 · 30 slides | Countable and uncountable nouns 2, A–F | Four short conversations about supplies and a house after a party | Three party-food offers and a story about too few chairs | Check the food for twenty people, plan a party for fifteen → a paragraph: a party with enough for everyone |
+| 24 · 44 slides | Fashion, A–I | Clothes shops in El Salvador and clothes for work | Clothes that need a new home and an odd shoe trend | Choose an outfit for a friend, explain an outfit → a paragraph: my favourite clothes |
+| Review 8 · 14 slides | A and D, then B, C, E and F | — | — | 50 book questions (50 marks), 60 additional questions, 100 homework questions |
+
 Each new Unit has two classroom recordings, two different homework recordings and two original classroom readings. Each model paragraph is followed by a 70–90 word paragraph task. Homework includes 37 automatically marked answers, an 80–100 word paragraph and a one-minute recording.
 
 ## Paragraph topics
 
-Every writing task is one short paragraph about the topic of the Unit. The numbers are word limits. Units 22–42 will follow the same rule (see the writing column in the full Unit map).
+Every writing task is one short paragraph about the topic of the Unit. The numbers are word limits. Units 25–42 will follow the same rule (see the writing column in the full Unit map).
 
 | Unit | In the lesson | Homework | Type of paragraph |
 | --- | --- | --- | --- |
@@ -206,6 +216,9 @@ Every writing task is one short paragraph about the topic of the Unit. The numbe
 | 19 | How something is made (70–90) | A product from my area (80–100) | Process |
 | 20 | A place in my town that visitors should see (70–90) | The way from my home to school (80–100) | Description, then directions |
 | 21 | A celebration I love (70–90) | A party I will always remember (80–100) | Description, then story |
+| 22 | A meal I like to make for friends (70–90) | The food in our kitchen at home (80–100) | Description with quantities |
+| 23 | A party with enough for everyone (70–90) | What I eat and drink in a normal week (80–100) | Plan, then habits |
+| 24 | My favourite clothes (70–90) | The clothes I wear to school (80–100) | Description, then opinion |
 
 ## Homework
 
@@ -213,7 +226,7 @@ Six parts per Unit: four auto-checked parts (vocabulary, grammar or word formati
 
 ## Full Unit map
 
-The interactive Programme page contains the complete mapping of book focus, language preparation and four-skill outcomes. The table below gives the Unit context and main speaking product. Units 1–21 and Reviews 1–7 are built. Listening topics for Units 22–42 are planning notes.
+The interactive Programme page contains the complete mapping of book focus, language preparation and four-skill outcomes. The table below gives the Unit context and main speaking product. Units 1–24, Reviews 1–8 and Progress Test 1 are built. Listening topics for Units 25–42 are planning notes.
 
 | Unit | Source focus | Context | Reading | Listening topic | Speaking outcome | Writing outcome |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -263,6 +276,11 @@ The interactive Programme page contains the complete mapping of book focus, lang
 ## Reviews and checks
 
 Retain Reviews 1–14 after each group of three source Units. Use the combined language in a communication task, a short reading/listening check and a short written response. Keep Progress Test 1 after Units 1–21 and Progress Test 2 after Units 22–42.
+
+**Progress Test 1** (pp. 90–93) keeps the eight texts and the 60 gaps of the book. Texts A, C, E and G test grammar (nine gaps each). Texts B, D, F and H test word formation (six gaps each). There are two versions with the same questions:
+
+- the **marked test** (the homework switch): the student checks each text once, then the gaps are closed and the right answers open. The last screen shows the score out of 60 and the Units to review, because every question names the Unit it comes from.
+- the **class version** (lesson and slides): answers and explanations for feedback after the test. Keep it closed until the class has finished the marked test.
 
 Teacher review of future Units must check prerequisites. The supplied A2-labelled book also includes structures such as second conditional, past perfect and reported speech. Adjust input length, support and expected output to the actual learners rather than assuming all book content is core A2 communication.
 

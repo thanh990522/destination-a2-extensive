@@ -26,14 +26,15 @@ function checkItem(it, where) {
     assert.equal(new Set(it.o.map(norm)).size, it.o.length, where + ' duplicate options');
     assert.equal(it.o.filter(o => keys(it).some(a => norm(a) === norm(o))).length, 1, where + ' exactly one correct option');
   } else if (choiceOf(it.q)) {
-    assert.equal(choiceOf(it.q).filter(o => keys(it).some(a => norm(a) === norm(o))).length, 1, where + ' answer must be one of the inline choices');
+    if (it.both) assert.ok(it.why, where + ' explains why both choices are correct');
+    assert.equal(choiceOf(it.q).filter(o => keys(it).some(a => norm(a) === norm(o))).length, it.both ? 2 : 1, where + ' answer must be one of the inline choices');
   }
 }
 
-test('the programme keeps the 42 Units, 14 Reviews and lists the built Units', () => {
-  assert.equal(C.units.length, 42); assert.equal(C.reviews.length, 14);
+test('the programme keeps the 42 Units, 14 Reviews, 2 Progress Tests and lists the built Units', () => {
+  assert.equal(C.units.length, 42); assert.equal(C.reviews.length, 14); assert.deepEqual(Array.from(C.tests, t => t[0]), ['Units 1–21', 'Units 22–42']);
   C.units.forEach((u, i) => { assert.equal(u[0], i + 1); assert.equal(u.length, 10); });
-  assert.deepEqual([...C.built], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 101, 102, 103, 104, 105, 106, 107]);
+  assert.deepEqual([...C.built], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 101, 102, 103, 104, 105, 106, 107, 108, 201]);
   assert.match(C.units[0][2], /Present simple/); assert.match(C.units[1][2], /Present continuous/); assert.match(C.units[2][2], /Family and friends/);
 });
 
@@ -109,7 +110,7 @@ for (const n of C.built.filter(n => n < 100)) {
   });
 }
 
-for (const n of C.built.filter(n => n > 100)) {
+for (const n of C.built.filter(n => n > 100 && n < 200)) {
   const U = ctx.window.A2_UNITS[n], H = ctx.window.A2_HOMEWORK[n];
   test(`Review ${n - 100}: book exercises first, then extra, in vocabulary and grammar`, () => {
     assert.equal(U.n, n); assert.equal(U.type, 'Review');
@@ -184,7 +185,7 @@ test('every writing task is one short paragraph about the topic of the Unit', ()
     assert.match(U.goals.at(-1), /paragraph/); assert.match(U.cards.find(c => c.type === 'wrap').cando.at(-1), /paragraph/);
     assert.equal(C.units[n - 1][8], `A short paragraph: ${low}`);
   }
-  assert.equal(topics.size, 42);
+  assert.equal(topics.size, 48);
   C.units.forEach(u => assert.match(u[8], /^A short paragraph: \S/, 'Unit ' + u[0]));
   assert.equal(new Set(C.units.map(u => u[8])).size, 42);
 });
@@ -225,7 +226,7 @@ test('every picture in the lessons and homework has its own 3D icon', () => {
 test('settings and icons are consistent', () => {
   const S = ctx.window.A2_SETTINGS;
   assert.ok(S.passMark >= 50 && S.passMark <= 100);
-  for (const [k, v] of Object.entries(S.units)) { assert.ok((+k >= 1 && +k <= 42) || (+k >= 101 && +k <= 114)); ['lesson', 'slides', 'homework'].forEach(f => assert.equal(typeof v[f], 'boolean')); }
+  for (const [k, v] of Object.entries(S.units)) { assert.ok((+k >= 1 && +k <= 42) || (+k >= 101 && +k <= 114) || +k === 201 || +k === 202); ['lesson', 'slides', 'homework'].forEach(f => assert.equal(typeof v[f], 'boolean')); }
   for (const f of Object.values(ctx.window.A2_ICONS)) assert.ok(existsSync(new URL('../assets/icons/' + f, import.meta.url)), f);
 });
 
@@ -271,7 +272,7 @@ test('Review 3 book score counts current answers, doubles C and excludes extra p
   assert.deepEqual(score(), { earned: 47, total: 50, answered: 43, count: 44 });
 });
 
-test('Units 10–21 follow the printed exercises, with separate listening for class and homework', () => {
+test('Units 10–24 follow the printed exercises, with separate listening for class and homework', () => {
   const expected = [
     [10, 43, 'ABC', 'DEF'],
     [11, 46, 'ABC', 'DEF'],
@@ -284,7 +285,10 @@ test('Units 10–21 follow the printed exercises, with separate listening for cl
     [18, 73, 'ABC', 'DEFG', 'HIJK'],
     [19, 79, 'ABC', 'DEF'],
     [20, 82, 'ABCD', 'EFG'],
-    [21, 85, 'ABC', 'DEFG', 'HIJ']
+    [21, 85, 'ABC', 'DEFG', 'HIJ'],
+    [22, 95, 'ABC', 'DEF'],
+    [23, 98, 'ABC', 'DEF'],
+    [24, 101, 'ABC', 'DEF', 'GHI']
   ];
   const recordings = new Set();
   for (const [n, start, ...pages] of expected) {
@@ -312,7 +316,7 @@ test('Units 10–21 follow the printed exercises, with separate listening for cl
       }
     }
   }
-  assert.equal(recordings.size, 48);
+  assert.equal(recordings.size, 60);
 });
 
 test('Review 4 follows pp. 52–53 with a separate 50-mark book total', () => {
@@ -356,7 +360,8 @@ test('Review 4 follows pp. 52–53 with a separate 50-mark book total', () => {
 for (const [n, pages, rows, double] of [
   [105, 'pp. 64–65', [['A', 64, 1, 6], ['B', 64, 7, 9], ['C', 64, 16, 10], ['D', 65, 26, 9], ['E', 65, 35, 8]], 'E'],
   [106, 'pp. 76–77', [['A', 76, 1, 6], ['B', 76, 7, 8], ['C', 76, 15, 6], ['D', 77, 21, 8], ['E', 77, 29, 8], ['F', 77, 37, 6]], 'D'],
-  [107, 'pp. 88–89', [['A', 88, 1, 6], ['B', 88, 7, 8], ['C', 88, 15, 10], ['D', 89, 25, 8], ['E', 89, 33, 8], ['F', 89, 41, 10]], null]
+  [107, 'pp. 88–89', [['A', 88, 1, 6], ['B', 88, 7, 8], ['C', 88, 15, 10], ['D', 89, 25, 8], ['E', 89, 33, 8], ['F', 89, 41, 10]], null],
+  [108, 'pp. 104–105', [['A', 104, 1, 9], ['B', 104, 10, 9], ['C', 104, 19, 10], ['D', 105, 29, 8], ['E', 105, 37, 8], ['F', 105, 45, 6]], null]
 ]) {
   const count = rows.reduce((sum, row) => sum + row[3], 0);
   test(`Review ${n - 100} follows ${pages}: ${count} questions, 50 marks${double ? `, exercise ${double} counts double` : ', one mark each'}`, () => {
@@ -366,13 +371,14 @@ for (const [n, pages, rows, double] of [
     const { A2 } = ui.window;
     const U = ctx.window.A2_UNITS[n], H = ctx.window.A2_HOMEWORK[n];
     const book = U.cards.filter(c => c.book);
-    assert.deepEqual(Array.from(book, c => [c.book, c.page, c.numStart, c.items.length]), rows);
+    assert.deepEqual(Array.from(book, c => [c.book, c.page, c.numStart, c.items.length]).sort((a, b) => a[2] - b[2]), rows);
     for (const c of book) assert.ok(c.items.every(i => (i.points ?? 1) === (c.book === double ? 2 : 1)), c.id + ' marks');
-    for (const s of ['vocab', 'grammar']) {
+    const stages = Array.from(U.stages, s => s.id).filter(id => ['vocab', 'grammar'].includes(id));
+    for (const s of stages) {
       const extra = U.cards.filter(c => c.stage === s && !c.book);
       assert.deepEqual(Array.from(extra, c => c.items.length), [10, 10, 10]);
     }
-    assert.deepEqual(Array.from(H.parts, p => p.id), ['vocab', 'grammar']);
+    assert.deepEqual(Array.from(H.parts, p => p.id), stages);
     const prompts = [...U.cards, ...H.parts].flatMap(c => (c.items || []).filter(i => i.q).map(i => norm(i.q)));
     assert.equal(new Set(prompts).size, prompts.length, 'no repeated prompts');
     const answers = Object.fromEntries(Object.entries(A2.itemsIndex(U)).map(([id, it]) => [id, keys(it)[0]]));
@@ -387,3 +393,46 @@ for (const [n, pages, rows, double] of [
     assert.deepEqual(JSON.parse(raw), JSON.parse(JSON.stringify(H)), 'editable homework JSON');
   });
 }
+
+test('Progress Test 1 follows pp. 90–93: eight texts, 60 questions, and every answer names its Units', () => {
+  const ui = { window: {}, location: { search: '?u=201' }, URLSearchParams, document: { addEventListener() {} } };
+  vm.createContext(ui);
+  for (const name of ['core', 'cards']) vm.runInContext(read('assets/js/' + name + '.js'), ui);
+  const { A2 } = ui.window, U = ctx.window.A2_UNITS[201], H = ctx.window.A2_HOMEWORK[201], book = U.cards.filter(c => c.book);
+  assert.deepEqual([A2.unitParam(), A2.name(201), A2.tag(201), A2.isTest(201), A2.isReview(201)], [201, 'Progress Test 1', 'PROGRESS TEST 1', true, false]);
+  assert.deepEqual([A2.name(108), A2.tag(108), A2.isTest(108), A2.isReview(108), A2.isReview(24)], ['Review 8', 'REVIEW 08', false, true, false]);
+  assert.deepEqual(Array.from(book, c => [c.book, c.page, c.numStart ?? 1, c.items.length]), [
+    ['A', 90, 1, 9], ['B', 90, 1, 6], ['C', 91, 1, 9], ['D', 91, 1, 6], ['E', 92, 1, 9], ['F', 92, 1, 6], ['G', 93, 1, 9], ['H', 93, 1, 6]
+  ], 'the numbers start again in every text, as in the book');
+  for (const c of book) for (const [i, it] of c.items.entries()) {
+    const where = `${c.id}-${i + 1}`;
+    checkItem(it, where);
+    assert.equal(it.q.split('___').length, 2, where + ': one gap'); assert.match(it.hint, /^\*\*[A-Z ]+\*\*$/, where + ': the word in capitals');
+    assert.ok(it.u.length && it.u.every(u => u >= 1 && u <= 21), where + ': Units 1–21');
+    assert.deepEqual(Array.from(it.why.split(' · ').at(-1).matchAll(/\d+/g), m => +m[0]), [...it.u], where + ': the note names the same Units');
+  }
+  assert.deepEqual(Array.from(H.parts, p => p.title), [...'ABCDEFGH'].map((l, i) => `Text ${l} · ${i % 2 ? 'word formation' : 'grammar'}`));
+  assert.deepEqual(JSON.parse(JSON.stringify(H.parts.map(p => p.items))), JSON.parse(JSON.stringify(book.map(c => c.items))), 'the marked test has the same questions');
+  const answers = Object.fromEntries(Object.entries(A2.itemsIndex(U)).map(([id, it]) => [id, keys(it)[0]]));
+  assert.deepEqual({ ...A2.bookScore(U, answers) }, { earned: 60, total: 60, answered: 60, count: 60 });
+  const wrap = A2.renderCard(U.cards.find(c => c.type === 'wrap'), U, 'lesson');
+  assert.ok(wrap.includes('Test score · A–H') && wrap.includes('Open the marked test'));
+});
+
+test('the marker takes a right correction with the words around it, but never the unchanged sentence', () => {
+  const ui = { window: { A2_UNITS: {}, A2_HOMEWORK: {} }, location: { search: '?u=1' }, URLSearchParams, document: { addEventListener() {} } };
+  vm.createContext(ui); vm.runInContext(read('assets/js/core.js'), ui); const { A2 } = ui.window;
+  const eggs = { t: 'error', q: 'We can’t make pancakes. We haven’t got **some** eggs.', a: ['any'] };
+  for (const v of ['any', 'Any', 'any eggs', 'got any', 'We haven’t got any eggs.', "we have not got any eggs", 'We can’t make pancakes. We haven’t got any eggs.']) assert.ok(A2.isCorrect(eggs, v), v);
+  for (const v of ['', 'some', 'some eggs', 'eggs', 'any pancakes', 'any some eggs', 'We haven’t got some eggs.', 'We haven’t any got eggs.']) assert.ok(!A2.isCorrect(eggs, v), v);
+  const music = { q: 'What sort of ___ music do you like?', a: ['–', '-', 'x'] };
+  for (const v of ['–', '-', '--', 'x', 'X', 'no article', 'zero article', 'none']) assert.ok(A2.isCorrect(music, v), v);
+  for (const v of ['', 'the', 'a', 'no']) assert.ok(!A2.isCorrect(music, v), v);
+  let seen = 0;
+  const sets = [...Object.values(ctx.window.A2_UNITS).flatMap(U => U.cards), ...Object.values(ctx.window.A2_HOMEWORK).flatMap(H => H.parts)];
+  for (const it of sets.flatMap(x => x.items || []).filter(it => it.t === 'error' && /\*\*.+?\*\*/.test(it.q))) {
+    seen++; assert.ok(!A2.isCorrect(it, it.q.replace(/\*\*/g, '')), 'unchanged: ' + it.q);
+    for (const a of keys(it).filter(a => a.split(' ').length < 5 && !/[.!?]$/.test(a))) assert.ok(A2.isCorrect(it, it.q.replace(/\*\*.+?\*\*/, () => a)), a + ' in: ' + it.q); /* longer keys are whole sentences */
+  }
+  assert.ok(seen > 150, seen + ' items');
+});

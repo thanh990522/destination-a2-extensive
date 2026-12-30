@@ -32,6 +32,7 @@ html,body{height:100%;overflow:hidden;background:#0B1F5C}
 .slide .qtext{font-size:23px}.slide .num{width:38px;height:38px;font-size:17px}
 .slide .opt{font-size:20px;padding:8px 16px}.slide .opt.mini{font-size:21px;padding:3px 12px}
 .slide .gap{font-size:22px}.slide .line,.slide .sel{font-size:21px;padding:10px 14px}
+.slide .hint{font-size:18px}.slide.sk-test .hint{font-size:21px}
 .slide .eye{width:46px;height:46px}.slide .eye svg{width:24px;height:24px}
 .slide .ans{font-size:20px}.slide .ans small{font-size:17px}
 .slide .btn.sm{font-size:17px;padding:9px 15px}.slide .score{font-size:18px}
