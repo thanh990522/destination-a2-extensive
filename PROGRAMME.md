@@ -6,14 +6,14 @@ Teacher: **Mr. Hà Chí Thanh**
 
 One book Unit = one integrated learning Unit. The book’s number, order and language scope stay the same. Every Unit adds a familiar situation and all four skills, with speaking throughout. Pacing is flexible: the programme is organised by Unit, not by session.
 
-### Vocabulary Units (model: Units 3, 6, 9, 12, 15 and 18)
+### Vocabulary Units (model: Units 3, 6, 9, 12, 15, 18 and 21)
 Follow the categories that the book Unit actually uses (Unit 3: nouns, verbs and phrasal verbs, phrases, adjectives and adverbs, word formation). Each category is taught with **flip cards** (3–8 items per slide, Vietnamese meaning and example on the back), and is followed at once by **the book’s own exercises for that category, quoted exactly** (Unit 3: A–B after nouns, C–D after verbs, E after phrases, F–G after adjectives and adverbs, H–I after the word-family tables). Then the skills, each with its own pre-stage words.
 
-### Grammar Units (model: Units 1, 2, 4, 5, 7, 8, 10, 11, 13, 14, 16 and 17)
+### Grammar Units (model: Units 1, 2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19, 20 and 22)
 Teach the whole grammar of the Unit first from the book’s theory page (sentence formulas in highlighted frames, uses, helpful hints, watch-out notes, a Vietnamese box), then do the **book’s own grammar exercises, quoted exactly** (Unit 1: A–F, pp. 7–8; Unit 2: A–F, pp. 10–11), then move to the skills. New words are taught in the **pre-stage of each skill** (pre → while → post), not in a separate vocabulary block. One card = one slide.
 
 ### Reviews (model: Review 1)
-Book review exercises only, quoted exactly and numbered as in the book (Review 1: A–F, questions 1–50, pp. 16–17). The vocabulary exercises come first and are followed by **three extra challenge exercises for vocabulary** (word families in a text, tricky-word multiple choice, key-word sentence transformation); then the grammar exercises, followed by **three extra challenge exercises for grammar** (simple or continuous text, error correction, question formation). No skills block. Homework has two auto-checked parts only: **50 vocabulary questions** and **50 grammar questions**, grouped in labelled sections. Reviews keep the book’s order: Review 2 starts with grammar (A–B) and then vocabulary (C–F), so its grammar extra comes first. Review 3 (pp. 40–41) starts with vocabulary (A–C) followed by grammar (D–F). Its 44 questions carry 50 marks because questions 13–18 earn two marks each. The Finish card totals the book answers separately from the six extra exercises. Review 4 (pp. 52–53) starts with grammar (A–B) followed by vocabulary (C–F), with three extra challenges per section. Each of its 50 book answers earns one mark. Reviews 5 (pp. 64–65) and 6 (pp. 76–77) place all vocabulary exercises first, then all grammar exercises. The book prints some vocabulary exercises after the grammar (E in Review 5, E–F in Review 6); they keep their question numbers. Each Review has 42 questions and 50 marks: questions 35–42 in Review 5 and 21–28 in Review 6 earn two marks each. Reviews use the numbers 101–114 inside the site (Review 1 = 101).
+Book review exercises only, quoted exactly and numbered as in the book (Review 1: A–F, questions 1–50, pp. 16–17). The vocabulary exercises come first and are followed by **three extra challenge exercises for vocabulary** (word families in a text, tricky-word multiple choice, key-word sentence transformation); then the grammar exercises, followed by **three extra challenge exercises for grammar** (simple or continuous text, error correction, question formation). No skills block. Homework has two auto-checked parts only: **50 vocabulary questions** and **50 grammar questions**, grouped in labelled sections. Reviews keep the book’s order: Review 2 starts with grammar (A–B) and then vocabulary (C–F), so its grammar extra comes first. Review 3 (pp. 40–41) starts with vocabulary (A–C) followed by grammar (D–F). Its 44 questions carry 50 marks because questions 13–18 earn two marks each. The Finish card totals the book answers separately from the six extra exercises. Review 4 (pp. 52–53) starts with grammar (A–B) followed by vocabulary (C–F), with three extra challenges per section. Each of its 50 book answers earns one mark. Reviews 5 (pp. 64–65) and 6 (pp. 76–77) place all vocabulary exercises first, then all grammar exercises. The book prints some vocabulary exercises after the grammar (E in Review 5, E–F in Review 6); they keep their question numbers. Each Review has 42 questions and 50 marks: questions 35–42 in Review 5 and 21–28 in Review 6 earn two marks each. Review 7 (pp. 88–89) awards one mark per question. Vocabulary covers 1–24 and grammar covers 25–50. Reviews use the numbers 101–114 inside the site (Review 1 = 101).
 
 ### Skills
 - **Listening**: a real recording on the closest topic (checked script and audio). Key words are taught first on flip cards; then one detail task and a speaking follow-up with suggested structures. Task types vary across a Unit (note completion, True/False, multiple choice, “Who…?”). The card shows only one small play button in the top corner. The questions fill the space below it in two columns (one column on a phone).
@@ -170,9 +170,21 @@ Book review exercises only, quoted exactly and numbered as in the book (Review 1
 
 Each new Unit has two classroom recordings, two different homework recordings and two original classroom readings. Each model paragraph is followed by a 70–90 word paragraph task. Homework includes 37 automatically marked answers, an 80–100 word paragraph and a one-minute recording.
 
+**Units 19–22 and Review 7**
+
+| Unit | Book | Listening | Reading | Speaking → writing |
+| --- | --- | --- | --- | --- |
+| 19 · 30 slides | The passive, A–F | Restaurant service and a remodelled subway | Making paper and sewing bags | Explain a familiar process → How something is made |
+| 20 · 31 slides | Articles, A–G | A house and a park | A market map and a mix-up over street names | Describe a route and identify a place → A place in my town that visitors should see |
+| 21 · 44 slides | Customs and traditions, A–J | Holidays in Viet Nam and Peru | A Lantern Night invitation and a family tradition | Explain a familiar celebration → A celebration I love |
+| Review 7 · 14 slides | A–C, then D–F | — | — | 50 book questions, 60 additional questions, 100 homework questions |
+| 22 · 30 slides | Countable and uncountable nouns 1, A–F | Groceries and leftovers | A shopping list, a sandwich recipe and extra soup | Plan what to buy → A meal I like to make for friends |
+
+Unit 19 uses short examples of the present and past passive. Teach the key words first, play the clip for the situation, then replay it for details. In Unit 21 ask learners to describe one family’s experience without assuming every family celebrates in the same way.
+
 ## Paragraph topics
 
-Every writing task is one short paragraph about the topic of the Unit. The numbers are word limits. Units 19–42 will follow the same rule (see the writing column in the full Unit map).
+Every writing task is one short paragraph about the topic of the Unit. The numbers are word limits. Units 23–42 will follow the same rule (see the writing column in the full Unit map).
 
 | Unit | In the lesson | Homework | Type of paragraph |
 | --- | --- | --- | --- |
@@ -194,6 +206,10 @@ Every writing task is one short paragraph about the topic of the Unit. The numbe
 | 16 | My plans for next week (70–90) | A day trip next month (80–100) | Plans |
 | 17 | Rules that help us at school (70–90) | How to stay healthy (80–100) | Opinion, then advice |
 | 18 | A useful thing I bought (70–90) | Shopping online or in a shop? (80–100) | Story, then opinion |
+| 19 | How something is made (70–90) | How an old object can be used again (80–100) | Process |
+| 20 | A place in my town that visitors should see (70–90) | The best meeting point near my school (80–100) | Description and directions |
+| 21 | A celebration I love (70–90) | A family custom I want to keep (80–100) | Personal description |
+| 22 | A meal I like to make for friends (70–90) | A picnic I would plan for my class (80–100) | Recipe and planning |
 
 ## Homework
 
@@ -201,7 +217,7 @@ Six parts per Unit: four auto-checked parts (vocabulary, grammar or word formati
 
 ## Full Unit map
 
-The interactive Programme page contains the complete mapping of book focus, language preparation and four-skill outcomes. The table below gives the Unit context and main speaking product. Units 1–18 and Reviews 1–6 are built. Listening topics for Units 19–42 are planning notes.
+The interactive Programme page contains the complete mapping of book focus, language preparation and four-skill outcomes. The table below gives the Unit context and main speaking product. Units 1–22 and Reviews 1–7 are built. Listening topics for Units 23–42 are planning notes.
 
 | Unit | Source focus | Context | Reading | Listening topic | Speaking outcome | Writing outcome |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -223,10 +239,10 @@ The interactive Programme page contains the complete mapping of book focus, lang
 | 16 | Present simple and present continuous for the future | A plan that works | An event schedule and messages | Arrangements and timetables | Arrange a meeting around a timetable | A short paragraph: my plans for next week |
 | 17 | Modal verbs | Everyday rules and advice | A rules and advice page | Everyday problems and suggestions | Give advice and discuss rules | A short paragraph: rules that help us at school |
 | 18 | Shopping | A useful purchase | Product information and receipts | A shop conversation | Ask for information and make a purchase | A short paragraph: a useful thing I bought |
-| 19 | The passive | How everyday things are made | A short product-process text | A simple process description | Explain a familiar process | A short paragraph: how something is made |
-| 20 | Articles | Finding the right place | A local visitor guide | Places and first/subsequent mentions | Describe a route and identify a place | A short paragraph: a place in my town that visitors should see |
-| 21 | Customs and traditions | A celebration to share | A celebration invitation | A personal account of a tradition | Explain a familiar celebration | A short paragraph: a celebration I love |
-| 22 | Countable and uncountable nouns 1 | Food for a small gathering | A simple shopping list and recipe | Food quantities | Plan what to buy | A short paragraph: a meal I like to make for friends |
+| 19 | The passive | How everyday things are made | Making paper and sewing bags | ELLLO Sound Grammar B2-01 and B2-02 · Restaurant service and a remodelled subway | Explain a familiar process | A short paragraph: how something is made |
+| 20 | Articles | Finding the right place | A market map and a mix-up over street names | ELLLO Sound Grammar A1-24 and A1-21 · A house and a park | Describe a route and identify a place | A short paragraph: a place in my town that visitors should see |
+| 21 | Customs and traditions | A celebration to share | A Lantern Night invitation and a family tradition | ELLLO One Minute English 1475 and A2-043 · Holidays in Viet Nam and Peru | Explain a familiar celebration | A short paragraph: a celebration I love |
+| 22 | Countable and uncountable nouns 1 | Food for a small gathering | A shopping list, a sandwich recipe and extra soup | ELLLO Sound Grammar A2-23 and A2-22 · Groceries and leftovers | Plan what to buy | A short paragraph: a meal I like to make for friends |
 | 23 | Countable and uncountable nouns 2 | Enough for everyone | Catering options | Quantities and needs | Compare needs and agree on supplies | A short paragraph: a party with enough for everyone |
 | 24 | Fashion | Clothes for the occasion | A clothing description | Clothes and preferences | Choose an outfit and explain it | A short paragraph: my favourite clothes |
 | 25 | Comparatives | Which option suits us? | Two place or product descriptions | Comparing everyday options | Compare two choices and agree | A short paragraph: which of two places is better for a day out |

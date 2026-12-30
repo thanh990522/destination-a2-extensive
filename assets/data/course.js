@@ -23,12 +23,17 @@ window.COURSE = {
   16,
   17,
   18,
+  19,
+  20,
+  21,
+  22,
   101,
   102,
   103,
   104,
   105,
-  106
+  106,
+  107
  ],
  "principles": [
   [
@@ -56,7 +61,7 @@ window.COURSE = {
    "Writing is always one short paragraph about the topic of the Unit: a topic sentence, details and a closing sentence. Use a model, a plan and a checklist."
   ]
  ],
- "note": "Units 1–18 and Reviews 1–6 are complete. Each Unit includes a lesson, slides and six homework parts. Each Review includes book exercises, extra practice and 100 homework questions. Units 19–42 are planned.",
+ "note": "Units 1–22 and Reviews 1–7 are complete. Each Unit includes a lesson, slides and six homework parts. Each Review includes book exercises, extra practice and 100 homework questions. Units 23–42 are planned.",
  "units": [
   [
    1,
@@ -280,8 +285,8 @@ window.COURSE = {
    "The passive",
    "How everyday things are made",
    "Production and process verbs",
-   "A short product-process text",
-   "A simple process description",
+   "Making paper and sewing bags",
+   "ELLLO Sound Grammar B2-01 and B2-02 · Restaurant service and a remodelled subway",
    "Explain a familiar process",
    "A short paragraph: how something is made",
    78
@@ -292,8 +297,8 @@ window.COURSE = {
    "Articles",
    "Finding the right place",
    "a / an / the and zero-article contexts",
-   "A local visitor guide",
-   "Places and first/subsequent mentions",
+   "A market map and a mix-up over street names",
+   "ELLLO Sound Grammar A1-24 and A1-21 · A house and a park",
    "Describe a route and identify a place",
    "A short paragraph: a place in my town that visitors should see",
    81
@@ -304,8 +309,8 @@ window.COURSE = {
    "Customs and traditions",
    "A celebration to share",
    "The Unit’s customs vocabulary and lexical categories",
-   "A celebration invitation",
-   "A personal account of a tradition",
+   "A Lantern Night invitation and a family tradition",
+   "ELLLO One Minute English 1475 and A2-043 · Holidays in Viet Nam and Peru",
    "Explain a familiar celebration",
    "A short paragraph: a celebration I love",
    84
@@ -316,8 +321,8 @@ window.COURSE = {
    "Countable and uncountable nouns 1",
    "Food for a small gathering",
    "Food nouns and the Unit’s quantifiers",
-   "A simple shopping list and recipe",
-   "Food quantities",
+   "A shopping list, a sandwich recipe and extra soup",
+   "ELLLO Sound Grammar A2-23 and A2-22 · Groceries and leftovers",
    "Plan what to buy",
    "A short paragraph: a meal I like to make for friends",
    94
@@ -570,7 +575,7 @@ window.COURSE = {
   "Book Review 4 (pp. 52–53) · 50 marks · extra grammar and vocabulary challenges · 100 homework questions.",
   "Book Review 5 (pp. 64–65) · 42 questions, 50 marks · extra vocabulary and grammar challenges · 100 homework questions.",
   "Book Review 6 (pp. 76–77) · 42 questions, 50 marks · extra vocabulary and grammar challenges · 100 homework questions.",
-  "Explain a tradition and how something is made.",
+  "Book Review 7 (pp. 88–89) · 50 questions, 50 marks · extra vocabulary and grammar challenges · 100 homework questions.",
   "Plan clothes and supplies for an event.",
   "Compare places and give a recommendation.",
   "Plan a journey and explain the route.",

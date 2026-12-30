@@ -65,7 +65,9 @@
     const split = inner.querySelector(':scope > .split.read');
     if (split) {
       /* reading: the text and the questions fit (and scroll) separately, so the passage stays large */
-      inner.style.zoom = 1; split.style.height = body.clientHeight - 4 + 'px';
+      const style = getComputedStyle(body);
+      inner.style.zoom = 1;
+      split.style.height = body.clientHeight - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom) + 'px';
       const fitCol = (col, max, min) => { let z = max; col.style.zoom = z; while (col.scrollHeight > col.clientHeight + 1 && z > min) { z -= 0.02; col.style.zoom = z; } col.scrollTop = 0; };
       fitCol(split.querySelector('.side'), inner.closest('.sk-writing') ? 1.6 : 1.1, 0.8); /* a model paragraph is short: show it larger */
       fitCol(split.querySelector('.main'), 1, 0.72);
