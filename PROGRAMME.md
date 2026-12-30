@@ -168,21 +168,23 @@ Book review exercises only, quoted exactly and numbered as in the book (Review 1
 | 18 · 44 slides | Shopping, A–K | Buying things for the kitchen and ordering at a café | A product page with a receipt and a second-hand bike story | Choose a gift, buy something and solve a problem → a paragraph: a useful thing I bought |
 | Review 6 · 14 slides | A, B, E and F, then C–D | — | — | 42 book questions (50 marks), 60 additional questions, 100 homework questions |
 
-**Units 19–21 and Review 7**
+**Units 19–22 and Review 7**
 
 | Unit | Book | Listening | Reading | Speaking → writing |
 | --- | --- | --- | --- | --- |
-| 19 · 30 slides | The passive, A–F | Four short conversations and places that changed | From cocoa beans to chocolate and bags made from old banners | Choose a T-shirt factory, guess the product → a paragraph: how something is made |
-| 20 · 32 slides | Articles, A–G | Finding places in a town and a new house | A visitor guide to Hội An and a story about two pink houses | Choose a café for a visitor, draw a map from directions → a paragraph: a place in my town that visitors should see |
-| 21 · 43 slides | Customs and traditions, A–J | A year in Peru and New Year with Santi | An invitation to a lantern party and a family’s New Year custom | Choose a celebration for a visitor, explain a celebration → a paragraph: a celebration I love |
-| Review 7 · 14 slides | A–C, then D–F | — | — | 50 book questions (50 marks), 60 additional questions, 100 homework questions |
+| 19 · 30 slides | The passive, A–F | Restaurant service and a remodelled subway | Making paper and sewing bags | Explain a familiar process → How something is made |
+| 20 · 31 slides | Articles, A–G | A house and a park | A market map and a mix-up over street names | Describe a route and identify a place → A place in my town that visitors should see |
+| 21 · 44 slides | Customs and traditions, A–J | Holidays in Viet Nam and Peru | A Lantern Night invitation and a family tradition | Explain a familiar celebration → A celebration I love |
+| Review 7 · 14 slides | A–C, then D–F | — | — | 50 book questions, 60 additional questions, 100 homework questions |
+| 22 · 30 slides | Countable and uncountable nouns 1, A–F | Groceries and leftovers | A shopping list, a sandwich recipe and extra soup | Plan what to buy → A meal I like to make for friends |
 
-**Progress Test 1, Units 22–24 and Review 8**
+Unit 19 uses short examples of the present and past passive. Teach the key words first, play the clip for the situation, then replay it for details. In Unit 21 ask learners to describe one family’s experience without assuming every family celebrates in the same way.
+
+**Progress Test 1, Units 23–24 and Review 8**
 
 | Unit | Book | Listening | Reading | Speaking → writing |
 | --- | --- | --- | --- | --- |
 | Progress Test 1 · 10 slides | A–H, pp. 90–93 | — | Eight short gapped texts from the book | 60 book questions (36 grammar, 24 word formation), marked once per text |
-| 22 · 31 slides | Countable and uncountable nouns 1, A–F | Four short conversations about food and what is in John’s fridge | A summer-roll recipe and a dinner where everybody brought rice | Agree on what to buy, make one shopping list for six friends → a paragraph: a meal I like to make for friends |
 | 23 · 30 slides | Countable and uncountable nouns 2, A–F | Four short conversations about supplies and a house after a party | Three party-food offers and a story about too few chairs | Check the food for twenty people, plan a party for fifteen → a paragraph: a party with enough for everyone |
 | 24 · 44 slides | Fashion, A–I | Clothes shops in El Salvador and clothes for work | Clothes that need a new home and an odd shoe trend | Choose an outfit for a friend, explain an outfit → a paragraph: my favourite clothes |
 | Review 8 · 14 slides | A and D, then B, C, E and F | — | — | 50 book questions (50 marks), 60 additional questions, 100 homework questions |
@@ -213,10 +215,10 @@ Every writing task is one short paragraph about the topic of the Unit. The numbe
 | 16 | My plans for next week (70–90) | A day trip next month (80–100) | Plans |
 | 17 | Rules that help us at school (70–90) | How to stay healthy (80–100) | Opinion, then advice |
 | 18 | A useful thing I bought (70–90) | Shopping online or in a shop? (80–100) | Story, then opinion |
-| 19 | How something is made (70–90) | A product from my area (80–100) | Process |
-| 20 | A place in my town that visitors should see (70–90) | The way from my home to school (80–100) | Description, then directions |
-| 21 | A celebration I love (70–90) | A party I will always remember (80–100) | Description, then story |
-| 22 | A meal I like to make for friends (70–90) | The food in our kitchen at home (80–100) | Description with quantities |
+| 19 | How something is made (70–90) | How an old object can be used again (80–100) | Process |
+| 20 | A place in my town that visitors should see (70–90) | The best meeting point near my school (80–100) | Description and directions |
+| 21 | A celebration I love (70–90) | A family custom I want to keep (80–100) | Personal description |
+| 22 | A meal I like to make for friends (70–90) | A picnic I would plan for my class (80–100) | Recipe and planning |
 | 23 | A party with enough for everyone (70–90) | What I eat and drink in a normal week (80–100) | Plan, then habits |
 | 24 | My favourite clothes (70–90) | The clothes I wear to school (80–100) | Description, then opinion |
 
@@ -248,10 +250,10 @@ The interactive Programme page contains the complete mapping of book focus, lang
 | 16 | Present simple and present continuous for the future | A plan that works | An event schedule and messages | Arrangements and timetables | Arrange a meeting around a timetable | A short paragraph: my plans for next week |
 | 17 | Modal verbs | Everyday rules and advice | A rules and advice page | Everyday problems and suggestions | Give advice and discuss rules | A short paragraph: rules that help us at school |
 | 18 | Shopping | A useful purchase | Product information and receipts | A shop conversation | Ask for information and make a purchase | A short paragraph: a useful thing I bought |
-| 19 | The passive | How everyday things are made | A short product-process text | A simple process description | Explain a familiar process | A short paragraph: how something is made |
-| 20 | Articles | Finding the right place | A local visitor guide | Places and first/subsequent mentions | Describe a route and identify a place | A short paragraph: a place in my town that visitors should see |
-| 21 | Customs and traditions | A celebration to share | A celebration invitation | A personal account of a tradition | Explain a familiar celebration | A short paragraph: a celebration I love |
-| 22 | Countable and uncountable nouns 1 | Food for a small gathering | A simple shopping list and recipe | Food quantities | Plan what to buy | A short paragraph: a meal I like to make for friends |
+| 19 | The passive | How everyday things are made | Making paper and sewing bags | ELLLO Sound Grammar B2-01 and B2-02 · Restaurant service and a remodelled subway | Explain a familiar process | A short paragraph: how something is made |
+| 20 | Articles | Finding the right place | A market map and a mix-up over street names | ELLLO Sound Grammar A1-24 and A1-21 · A house and a park | Describe a route and identify a place | A short paragraph: a place in my town that visitors should see |
+| 21 | Customs and traditions | A celebration to share | A Lantern Night invitation and a family tradition | ELLLO One Minute English 1475 and A2-043 · Holidays in Viet Nam and Peru | Explain a familiar celebration | A short paragraph: a celebration I love |
+| 22 | Countable and uncountable nouns 1 | Food for a small gathering | A shopping list, a sandwich recipe and extra soup | ELLLO Sound Grammar A2-23 and A2-22 · Groceries and leftovers | Plan what to buy | A short paragraph: a meal I like to make for friends |
 | 23 | Countable and uncountable nouns 2 | Enough for everyone | Catering options | Quantities and needs | Compare needs and agree on supplies | A short paragraph: a party with enough for everyone |
 | 24 | Fashion | Clothes for the occasion | A clothing description | Clothes and preferences | Choose an outfit and explain it | A short paragraph: my favourite clothes |
 | 25 | Comparatives | Which option suits us? | Two place or product descriptions | Comparing everyday options | Compare two choices and agree | A short paragraph: which of two places is better for a day out |

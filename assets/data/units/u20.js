@@ -6,28 +6,28 @@ window.A2_UNITS[20] = {
  "focus": "Articles",
  "book": "Destination A2 · Unit 20 · pages 81–83",
  "goals": [
-  "Choose a, an, the or no article.",
-  "Use the right article with places, jobs, nationalities and languages.",
-  "Explain where a place is and how to get there.",
+  "Choose a, an, the or no article by sound and meaning.",
+  "Follow clues to identify the right building.",
+  "Give directions and check the meeting point.",
   "Write a short paragraph about a place in my town that visitors should see."
  ],
  "audio": {
   "a1": {
-   "src": "https://elllo.org/Audio/SoundGrammar/A1-Audio/A1-16-Prepositions.mp3",
-   "page": "https://elllo.org/book/A1/A1-16-Prepositions.html",
-   "length": "1:39",
-   "title": "Where is it?",
-   "level": "A1",
-   "provider": "ELLLO Sound Grammar A1-16 · Conversations 1–4",
-   "speakers": "A man and a woman"
-  },
-  "a2": {
    "src": "https://elllo.org/Audio/SoundGrammar/A1-Audio4x/A1-24-3-Articles-House.mp3",
    "page": "https://elllo.org/book/A1/A1-24-Articles.html",
    "length": "0:45",
-   "title": "My new house",
+   "title": "A new house",
    "level": "A1",
    "provider": "ELLLO Sound Grammar A1-24 · Conversation 3",
+   "speakers": "A man and a woman"
+  },
+  "a2": {
+   "src": "https://elllo.org/Audio/SoundGrammar/A1-Audio4x/A1-21-2-There-is-There-are.mp3",
+   "page": "https://elllo.org/book/A1/A1-21-There-is-There-are.html",
+   "length": "0:29",
+   "title": "A walk in town",
+   "level": "A1",
+   "provider": "ELLLO Sound Grammar A1-21 · Conversation 2",
    "speakers": "A man and a woman"
   }
  },
@@ -37,56 +37,56 @@ window.A2_UNITS[20] = {
    "skill": "start",
    "icon": "👋",
    "name": "Welcome",
-   "caption": "What is near you?"
+   "caption": "Where shall we meet?"
   },
   {
    "id": "grammar",
    "skill": "grammar",
    "icon": "🧩",
    "name": "Grammar",
-   "caption": "Articles · Learn the rules, then try the book exercises."
+   "caption": "Articles · examples and book practice."
   },
   {
    "id": "l1",
    "skill": "listening",
    "icon": "🎧",
    "name": "Listening 1",
-   "caption": "Where is it?"
+   "caption": "Listen for the rooms and the view."
   },
   {
    "id": "l2",
    "skill": "listening",
    "icon": "🎧",
    "name": "Listening 2",
-   "caption": "My new house"
+   "caption": "Listen for the recommended park and the parking area."
   },
   {
    "id": "read",
    "skill": "reading",
    "icon": "📖",
    "name": "Reading",
-   "caption": "A visitor guide and a story about an address · Read for meaning, then find evidence."
+   "caption": "Two gates at Riverside Market and a second story."
   },
   {
    "id": "speak",
    "skill": "speaking",
-   "icon": "🗣️",
+   "icon": "🎤",
    "name": "Speaking",
-   "caption": "Choose a meeting place and give directions."
+   "caption": "Find the right café"
   },
   {
    "id": "write",
    "skill": "writing",
    "icon": "✍️",
    "name": "Writing",
-   "caption": "A short paragraph: a place in my town that visitors should see."
+   "caption": "A place in my town that visitors should see"
   },
   {
    "id": "review",
    "skill": "review",
    "icon": "🏁",
-   "name": "Review",
-   "caption": "Check what you can do."
+   "name": "Finish",
+   "caption": "Quick check and self-assessment."
   }
  ],
  "cards": [
@@ -100,78 +100,67 @@ window.A2_UNITS[20] = {
    "id": "warm",
    "stage": "start",
    "type": "talk",
-   "title": "What is near you?",
+   "title": "Where shall we meet?",
    "tag": "Warm-up · speaking",
-   "lead": "Ask a partner. Give a full answer and ask one more question.",
+   "lead": "Ask a partner. Give a reason or an example, then ask a follow-up question.",
    "items": [
     {
-     "q": "What is near your home?",
-     "frame": "There’s a ___ near my home.",
-     "model": "There’s a small market near my home."
+     "q": "Where do you meet your friends?",
+     "frame": "We usually meet at ___.",
+     "model": "We usually meet at the park gate."
     },
     {
-     "q": "Where is the nearest bookshop?",
-     "frame": "The nearest bookshop is ___.",
-     "model": "The nearest bookshop is next to the cinema."
+     "q": "What can you see from there?",
+     "frame": "There’s a ___ and an ___.",
+     "model": "There’s a bakery and an old cinema."
     },
     {
-     "q": "How do you get to school?",
-     "frame": "I go ___. It takes ___.",
-     "model": "I go on foot. It takes ten minutes."
+     "q": "Which place is easy to miss?",
+     "frame": "The ___ is behind ___.",
+     "model": "The bakery is behind a tree."
     },
     {
-     "q": "What should a visitor see in your town?",
-     "frame": "A visitor should see the ___ because ___.",
-     "model": "A visitor should see the old bridge because it’s beautiful at night."
+     "q": "How do you check an address?",
+     "frame": "Do you mean the ___ near ___?",
+     "model": "Do you mean the park near our school?"
     }
    ],
    "art": [
+    "🏙️",
     "🗺️",
-    "📍",
-    "🚶"
+    "🏫"
    ]
   },
   {
    "id": "g1",
    "stage": "grammar",
    "type": "grammar",
-   "title": "Indefinite articles: ==a / an==",
+   "title": "Listen to the sound · ==a or an==",
+   "tag": "Articles",
    "blocks": [
     {
-     "formulas": [
+     "uses": [
       [
-       "a",
-       "before a word beginning with a **consonant sound**",
-       "We’re having **a** party."
+       "One of many",
+       "We’re having **a party**. He wrote **an article**.",
+       "Dùng với một danh từ đếm được số ít khi chưa xác định đối tượng."
       ],
       [
-       "an",
-       "before a word beginning with a **vowel sound**",
-       "He wrote **an** article about the event in the newspaper."
+       "Consonant sound",
+       "**a** euro · **a** uniform · **a** university",
+       "Cả ba từ bắt đầu bằng âm /j/ như trong yes."
       ],
       [
-       "Use",
-       "with **countable nouns in the singular**, meaning one or any",
-       "Let’s buy her **a** birthday present. It was **an** interesting day."
+       "Vowel sound",
+       "**an** hour · **an** interesting event · **an** incredibly good show",
+       "Hour có h câm. Chọn mạo từ theo âm đầu của từ đứng ngay sau nó."
       ]
      ]
     },
     {
      "watch": {
-      "text": "The form depends on the word immediately after the article. This may be a noun, an adjective or an adverb.",
-      "ex": [
-       "✅ It was **an interesting** celebration.",
-       "✅ It was **an incredibly** good event."
-      ]
+      "text": "Đọc cả cụm. **A good idea** và **an excellent idea** có cùng danh từ nhưng khác âm đầu."
      }
-    },
-    {
-     "hint": {
-      "text": "The choice of **a** or **an** depends on the sound, not the letter, at the start of the word: **an** hour, **a** euro, **a** uniform."
-     }
-    },
-    {
-     "vi": "Chữ **h** trong **hour, honest, honour** không đọc nên dùng **an**. **Euro, uniform, university** bắt đầu bằng âm /j/ nên dùng **a**."
     }
    ]
   },
@@ -179,29 +168,32 @@ window.A2_UNITS[20] = {
    "id": "g2",
    "stage": "grammar",
    "type": "grammar",
-   "title": "Definite article: ==the==",
+   "title": "Which one? · ==the==",
+   "tag": "Articles",
    "blocks": [
     {
      "uses": [
       [
-       "With singular countable nouns and uncountable nouns to mean a specific thing",
-       "**The** village has an interesting history.",
-       "Vật cụ thể, người nghe biết là cái nào."
+       "Mention it again",
+       "I saw **a shop**. **The shop** sold kites.",
+       "Lần sau, người nghe đã biết cửa hàng nào."
       ],
       [
-       "With plural countable nouns to mean specific things",
-       "**The** boys were having a race.",
-       "Nhóm người hoặc vật cụ thể."
+       "A specific thing or group",
+       "**The boys by the gate** are drinking **the water we brought**.",
+       "Dùng the cho đối tượng đã xác định, kể cả danh từ số nhiều và không đếm được."
       ],
       [
-       "With nouns for things that are unique",
-       "**the** Earth, **the** Moon, **the** Sun, **the** sky",
-       "Những thứ chỉ có một."
+       "Unique or first",
+       "**The sun** is in **the sky**. Take **the first** turning.",
+       "Dùng với vật duy nhất trong ngữ cảnh và số thứ tự."
       ]
      ]
     },
     {
-     "vi": "Nhắc đến lần đầu dùng **a / an**. Nhắc lại thì dùng **the** vì người nghe đã biết: I saw **a** café. **The** café had a red door."
+     "watch": {
+      "text": "Nếu người nghe biết chính xác nơi nào, có thể dùng **the** ngay lần đầu. Meet me at **the entrance to our school**."
+     }
     }
    ]
   },
@@ -209,44 +201,39 @@ window.A2_UNITS[20] = {
    "id": "g3",
    "stage": "grammar",
    "type": "grammar",
-   "title": "No article · ==zero article==",
+   "title": "Place names · ==the or Ø==",
+   "tag": "Articles",
    "blocks": [
     {
      "form": {
       "cols": [
-       "The article is not used",
-       "Examples"
+       "Category",
+       "Ø · no article",
+       "The"
       ],
       "rows": [
        [
-        "with countable nouns in the plural",
-        "**People** travel for miles to watch the event. You can buy **tickets** at the entrance."
+        "People and places",
+        "Lan, Rome, Asia, King Street, Trafalgar Square",
+        "the Netherlands, the United States, the United Kingdom"
        ],
        [
-        "with people’s names",
-        "**Shakespeare, Ann Black, Fred Jones**"
+        "Land",
+        "Mount Everest, Sicily",
+        "the Alps, the Canary Islands, the Sahara"
        ],
        [
-        "with the names of villages, towns and cities",
-        "**London, Moscow, Toronto**"
-       ],
-       [
-        "with street and square names",
-        "**Newton Street, Trafalgar Square**"
-       ],
-       [
-        "with continents",
-        "**Africa, Asia, Europe**"
-       ],
-       [
-        "with lakes",
-        "**Lake Ontario**"
+        "Water",
+        "Lake Baikal",
+        "the Nile, the Caspian Sea, the Pacific"
        ]
       ]
      }
     },
     {
-     "vi": "Nói chung chung về cả loại thì không dùng mạo từ: **I like dogs.** Nói về những con cụ thể thì dùng **the**: **The dogs next door are noisy.**"
+     "watch": {
+      "text": "Thường bỏ mạo từ với tên quốc gia, thành phố, làng, châu lục, đảo đơn lẻ và đỉnh núi. Tên nước có **States, Kingdom, Republic** hoặc **Emirates** thường có the."
+     }
     }
    ]
   },
@@ -254,105 +241,37 @@ window.A2_UNITS[20] = {
    "id": "g4",
    "stage": "grammar",
    "type": "grammar",
-   "title": "Special uses: ==places==",
+   "title": "People, work and ==languages==",
+   "tag": "Articles",
    "blocks": [
     {
-     "form": {
-      "cols": [
-       "Article",
-       "Uses",
-       "Examples"
+     "uses": [
+      [
+       "Jobs and workplaces",
+       "Tina is **a teacher**. I work in **an office**.",
+       "Nghề nghiệp và nơi làm việc chưa xác định dùng a/an."
       ],
-      "rows": [
-       [
-        "–",
-        "most country names",
-        "**Vietnam, Canada**"
-       ],
-       [
-        "–",
-        "individual mountains and mountain peaks; individual islands",
-        "**Mount Everest, Cyprus**"
-       ],
-       [
-        "**the**",
-        "country names containing words such as republic, union, kingdom, states, emirates",
-        "**the** United States, **the** Netherlands"
-       ],
-       [
-        "**the**",
-        "groups of islands",
-        "**the** Canary Islands"
-       ],
-       [
-        "**the**",
-        "rivers, seas, oceans and deserts",
-        "**the** Nile, **the** Caspian Sea, **the** Pacific, **the** Sahara Desert"
-       ]
+      [
+       "Organisations",
+       "He joined **the army**. She works for **the police**.",
+       "Một số tổ chức thường đi với the."
+      ],
+      [
+       "Nationality and language",
+       "She is **Japanese**. She speaks **Japanese**.",
+       "Không thêm mạo từ trước tính từ chỉ quốc tịch hoặc tên ngôn ngữ."
+      ],
+      [
+       "A whole group",
+       "**The Irish** celebrate St Patrick’s Day.",
+       "Một số tính từ chỉ quốc tịch kết hợp với the để chỉ cả cộng đồng."
       ]
-     }
+     ]
     },
     {
-     "vi": "Hồ và núi riêng lẻ không có **the** (**Lake Ontario, Mount Everest**), nhưng sông, biển, đại dương và sa mạc thì có."
-    }
-   ]
-  },
-  {
-   "id": "g5",
-   "stage": "grammar",
-   "type": "grammar",
-   "title": "Special uses: ==jobs, nationalities, languages==",
-   "blocks": [
-    {
-     "form": {
-      "cols": [
-       "Topic",
-       "Article",
-       "Uses",
-       "Examples"
-      ],
-      "rows": [
-       [
-        "Type of activity",
-        "**a / an**",
-        "with jobs",
-        "Tina is **a** teacher."
-       ],
-       [
-        "",
-        "**a / an**",
-        "with workplaces",
-        "I work in **a** huge factory."
-       ],
-       [
-        "",
-        "**the**",
-        "with organisations and institutions",
-        "Joe is in **the** army. Liz joined **the** police."
-       ],
-       [
-        "Nationality",
-        "–",
-        "to say someone belongs to a particular nationality",
-        "She is **Japanese**."
-       ],
-       [
-        "",
-        "**the**",
-        "to refer to all people of one nationality",
-        "**The** Japanese have many interesting customs."
-       ],
-       [
-        "Language",
-        "–",
-        "with language names",
-        "Can you speak **Japanese**?"
-       ]
-      ]
+     "watch": {
+      "text": "Danh từ số nhiều hoặc không đếm được mang nghĩa chung thường không cần mạo từ. **Visitors** need **information**."
      }
-    },
-    {
-     "vi": "Tiếng Việt nói “Cô ấy là giáo viên”. Tiếng Anh phải thêm mạo từ: **She is a teacher**."
     }
    ]
   },
@@ -363,8 +282,8 @@ window.A2_UNITS[20] = {
    "title": "Exercise ==A==",
    "book": "A",
    "page": 82,
-   "lead": "Write a, an or the.",
    "tag": "Grammar · book",
+   "lead": "Write a, an or the.",
    "cols": true,
    "items": [
     {
@@ -408,8 +327,8 @@ window.A2_UNITS[20] = {
    "title": "Exercise ==B==",
    "book": "B",
    "page": 82,
-   "lead": "Circle the correct answer.",
    "tag": "Grammar · book",
+   "lead": "Choose the correct answer. A dash means no article.",
    "cols": true,
    "items": [
     {
@@ -445,73 +364,61 @@ window.A2_UNITS[20] = {
    "title": "Exercise ==C==",
    "book": "C",
    "page": 82,
-   "lead": "Each sentence has an error. Underline it and write the correct form.",
    "tag": "Grammar · book",
+   "lead": "Correct the bold phrase. You can also write the complete corrected sentence.",
    "cols": true,
-   "note": "Type the correct words or the whole sentence.",
    "items": [
     {
-     "t": "write",
-     "q": "Do you wear an uniform at your school?",
+     "q": "Do you wear **an uniform** at your school?",
+     "t": "error",
      "a": [
-      "Do you wear a uniform at your school?",
       "a uniform",
-      "a"
+      "Do you wear a uniform at your school?"
      ],
      "show": "Do you wear **a uniform** at your school?"
     },
     {
-     "t": "write",
-     "q": "It’s the really interesting book.",
+     "q": "It’s **the really interesting book**.",
+     "t": "error",
      "a": [
-      "It’s a really interesting book.",
       "a really interesting book",
-      "a really",
-      "a"
+      "It’s a really interesting book."
      ],
-     "show": "It’s **a really interesting** book."
+     "show": "It’s **a really interesting book**."
     },
     {
-     "t": "write",
-     "q": "Is that an aeroplane up in a sky?",
+     "q": "Is that an aeroplane up in **a sky**?",
+     "t": "error",
      "a": [
-      "Is that an aeroplane up in the sky?",
       "the sky",
-      "in the sky",
-      "up in the sky",
-      "the"
+      "Is that an aeroplane up in the sky?"
      ],
      "show": "Is that an aeroplane up in **the sky**?"
     },
     {
-     "t": "write",
-     "q": "I’d love to go to USA on holiday one day.",
+     "q": "I’d love to go to **USA** on holiday one day.",
+     "t": "error",
      "a": [
-      "I’d love to go to the USA on holiday one day.",
-      "I would love to go to the USA on holiday one day.",
       "the USA",
-      "to the USA",
-      "go to the USA"
+      "I’d love to go to the USA on holiday one day."
      ],
      "show": "I’d love to go to **the USA** on holiday one day."
     },
     {
-     "t": "write",
-     "q": "Is Jacob’s dad the doctor or an engineer?",
+     "q": "Is Jacob’s dad **the doctor** or an engineer?",
+     "t": "error",
      "a": [
-      "Is Jacob’s dad a doctor or an engineer?",
       "a doctor",
-      "a"
+      "Is Jacob’s dad a doctor or an engineer?"
      ],
      "show": "Is Jacob’s dad **a doctor** or an engineer?"
     },
     {
-     "t": "write",
-     "q": "How well can she speak the Chinese?",
+     "q": "How well can she speak **the Chinese**?",
+     "t": "error",
      "a": [
-      "How well can she speak Chinese?",
       "Chinese",
-      "speak Chinese"
+      "How well can she speak Chinese?"
      ],
      "show": "How well can she speak **Chinese**?"
     }
@@ -524,9 +431,9 @@ window.A2_UNITS[20] = {
    "title": "Exercise ==D==",
    "book": "D",
    "page": 82,
-   "lead": "Fill in the gaps with articles where necessary. If there is no article, write a dash (–).",
    "tag": "Grammar · book",
-   "text": "[1] culture of India goes back about 5,000 years. Indeed, it is sometimes called ‘[2] first culture in the world’. Language, art and religion all play [3] important part in India’s [4] extremely rich history, but for [5] modern visitors, it is [6] food that makes India [7] special. [8] rice is [9] basic part of [10] Indian diet, and it is served with [11] variety of [12] hot and spicy dishes. Many Indians are [13] vegetarians, but [14] lamb and chicken are commonly eaten by others. Meals are often eaten using only [15] fingers, or just [16] bread. [17] visit to India is not complete without trying as many [18] fabulous dishes as possible.",
+   "lead": "Write a, an or the. Type a dash (-) for no article.",
+   "text": "[1] culture of India goes back about 5,000 years. Indeed, it is sometimes called ‘[2] first culture in the world’. Language, art and religion all play [3] important part in India’s [4] extremely rich history, but for [5] modern visitors, it is [6] food that makes India [7] special.\n\n[8] rice is [9] basic part of [10] Indian diet, and it is served with [11] variety of [12] hot and spicy dishes. Many Indians are [13] vegetarians, but [14] lamb and chicken are commonly eaten by others. Meals are often eaten using only [15] fingers, or just [16] bread. [17] visit to India is not complete without trying as many [18] fabulous dishes as possible.",
    "items": [
     {
      "a": "The"
@@ -539,58 +446,43 @@ window.A2_UNITS[20] = {
     },
     {
      "a": [
-      "–",
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø"
+      "Ø"
      ]
     },
     {
      "a": [
-      "–",
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø"
+      "Ø"
      ]
     },
     {
      "a": [
       "the",
-      "–",
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø"
+      "Ø"
      ]
     },
     {
      "a": [
-      "–",
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø"
+      "Ø"
      ]
     },
     {
      "a": [
-      "–",
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø"
+      "Ø"
      ]
     },
     {
@@ -604,58 +496,42 @@ window.A2_UNITS[20] = {
     },
     {
      "a": [
-      "–",
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø"
+      "Ø"
      ]
     },
     {
      "a": [
-      "–",
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø"
+      "Ø"
      ]
     },
     {
      "a": [
-      "–",
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø"
+      "Ø"
      ]
     },
     {
      "a": [
-      "–",
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø",
-      "the"
+      "Ø"
      ]
     },
     {
      "a": [
-      "–",
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø"
+      "Ø"
      ]
     },
     {
@@ -663,13 +539,10 @@ window.A2_UNITS[20] = {
     },
     {
      "a": [
-      "–",
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø"
+      "Ø"
      ]
     }
    ]
@@ -681,102 +554,83 @@ window.A2_UNITS[20] = {
    "title": "Exercise ==E==",
    "book": "E",
    "page": 83,
-   "lead": "Correct the error in each sentence.",
    "tag": "Grammar · book",
+   "lead": "Correct the bold phrase. You can also write the complete corrected sentence.",
    "cols": true,
-   "note": "Type the correct words or the whole sentence.",
    "items": [
     {
-     "t": "write",
-     "q": "The Robin Hood was an English hero. He stole from the rich and gave to the poor.",
+     "q": "**The Robin Hood** was an English hero. He stole from the rich and gave to the poor.",
+     "t": "error",
      "a": [
-      "Robin Hood was an English hero. He stole from the rich and gave to the poor.",
-      "Robin Hood was an English hero",
-      "Robin Hood was",
-      "Robin Hood"
+      "Robin Hood",
+      "Robin Hood was an English hero. He stole from the rich and gave to the poor."
      ],
      "show": "**Robin Hood** was an English hero. He stole from the rich and gave to the poor."
     },
     {
-     "t": "write",
-     "q": "What a beautiful day! There isn’t a single cloud in sky.",
+     "q": "What a beautiful day! There isn’t a single cloud in **sky**.",
+     "t": "error",
      "a": [
-      "What a beautiful day! There isn’t a single cloud in the sky.",
-      "There isn’t a single cloud in the sky.",
-      "in the sky",
-      "the sky"
+      "the sky",
+      "What a beautiful day! There isn’t a single cloud in the sky."
      ],
      "show": "What a beautiful day! There isn’t a single cloud in **the sky**."
     },
     {
-     "t": "write",
-     "q": "I live in the house with the blue door on the Motton Road.",
+     "q": "I live in the house with the blue door on **the Motton Road**.",
+     "t": "error",
      "a": [
-      "I live in the house with the blue door on Motton Road.",
-      "on Motton Road",
-      "Motton Road"
+      "Motton Road",
+      "I live in the house with the blue door on Motton Road."
      ],
      "show": "I live in the house with the blue door on **Motton Road**."
     },
     {
-     "t": "write",
-     "q": "The documentary on TV last night about the customs of the Tahiti was very interesting.",
+     "q": "The documentary on TV last night about the customs of **the Tahiti** was very interesting.",
+     "t": "error",
      "a": [
-      "The documentary on TV last night about the customs of Tahiti was very interesting.",
-      "the customs of Tahiti",
-      "of Tahiti",
-      "Tahiti"
+      "Tahiti",
+      "The documentary on TV last night about the customs of Tahiti was very interesting."
      ],
      "show": "The documentary on TV last night about the customs of **Tahiti** was very interesting."
     },
     {
-     "t": "write",
-     "q": "In the traditional dance, the men dance in a middle of the room.",
+     "q": "In the traditional dance, the men dance in **a middle** of the room.",
+     "t": "error",
      "a": [
-      "In the traditional dance, the men dance in the middle of the room.",
-      "in the middle of the room",
-      "in the middle",
-      "the middle"
+      "the middle",
+      "In the traditional dance, the men dance in the middle of the room."
      ],
      "show": "In the traditional dance, the men dance in **the middle** of the room."
     },
     {
-     "t": "write",
-     "q": "Irish are very hospitable and welcoming.",
+     "q": "**Irish** are very hospitable and welcoming.",
+     "t": "error",
      "a": [
-      "The Irish are very hospitable and welcoming.",
-      "The Irish are",
       "The Irish",
-      "Irish people are very hospitable and welcoming.",
-      "Irish people"
+      "Irish people",
+      "The Irish are very hospitable and welcoming.",
+      "Irish people are very hospitable and welcoming."
      ],
      "show": "**The Irish** are very hospitable and welcoming."
     },
     {
-     "t": "write",
-     "q": "The Bedouin are a tribe of people. They mainly live in desert regions, such as Sahara in North Africa.",
+     "q": "The Bedouin are a tribe of people. They mainly live in desert regions, such as **Sahara** in North Africa.",
+     "t": "error",
      "a": [
-      "The Bedouin are a tribe of people. They mainly live in desert regions, such as the Sahara in North Africa.",
-      "They mainly live in desert regions, such as the Sahara in North Africa.",
-      "such as the Sahara in North Africa",
-      "such as the Sahara",
-      "the Sahara in North Africa",
       "the Sahara",
-      "the Sahara Desert"
+      "The Bedouin are a tribe of people. They mainly live in desert regions, such as the Sahara in North Africa."
      ],
      "show": "The Bedouin are a tribe of people. They mainly live in desert regions, such as **the Sahara** in North Africa."
     },
     {
-     "t": "write",
-     "q": "The local theatre usually presents famous plays by great writers, such as *Hamlet* by the Shakespeare.",
+     "q": "The local theatre usually presents famous plays by great writers, such as Hamlet by **the Shakespeare**.",
+     "t": "error",
      "a": [
-      "The local theatre usually presents famous plays by great writers, such as Hamlet by Shakespeare.",
-      "such as Hamlet by Shakespeare",
-      "Hamlet by Shakespeare",
-      "by Shakespeare",
-      "Shakespeare"
+      "Shakespeare",
+      "The local theatre usually presents famous plays by great writers, such as Hamlet by Shakespeare."
      ],
-     "show": "The local theatre usually presents famous plays by great writers, such as *Hamlet* by **Shakespeare**."
+     "show": "The local theatre usually presents famous plays by great writers, such as Hamlet by **Shakespeare**."
     }
    ]
   },
@@ -787,22 +641,19 @@ window.A2_UNITS[20] = {
    "title": "Exercise ==F==",
    "book": "F",
    "page": 83,
-   "lead": "Fill in the blanks with articles where appropriate. If there is no article, write a dash (–).",
    "tag": "Grammar · book",
-   "text": "**1** [1a] river which runs through [1b] Rome is [1c] Tiber.\n\n**2** When [2a] teacher asked [2b] children what job they wanted to do, Clark said he wanted to be [2c] doctor.\n\n**3** In some places in [3a] Europe, [3b] young people have to spend up to three years in [3c] army.\n\n**4** [4a] lot of people work in [4b] factories, but I want to work in [4c] office, like my parents.\n\n**5** I was in [5a] taxi and I was so busy talking on [5b] phone that I got out of [5c] taxi without paying. It was [5d] honest mistake!\n\n**6** [6a] Lake Baikal is [6b] freshwater lake in [6c] south of [6d] Russian region of Siberia.\n\n**7** Larry is [7a] German, but he lives in [7b] Netherlands and he speaks [7c] Dutch very well.\n\n**8** [8a] Neil Armstrong was [8b] astronaut, and became [8c] first man to walk on [8d] moon.",
+   "lead": "Write a, an or the. Type a dash (-) for no article.",
+   "text": "[1a] river which runs through [1b] Rome is [1c] Tiber.\n\nWhen [2a] teacher asked [2b] children what job they wanted to do, Clark said he wanted to be [2c] doctor.\n\nIn some places in [3a] Europe, [3b] young people have to spend up to three years in [3c] army.\n\n[4a] lot of people work in [4b] factories, but I want to work in [4c] office, like my parents.\n\nI was in [5a] taxi and I was so busy talking on [5b] phone that I got out of [5c] taxi without paying. It was [5d] honest mistake!\n\n[6a] Lake Baikal is [6b] freshwater lake in [6c] south of [6d] Russian region of Siberia.\n\nLarry is [7a] German, but he lives in [7b] Netherlands and he speaks [7c] Dutch very well.\n\n[8a] Neil Armstrong was [8b] astronaut, and became [8c] first man to walk on [8d] moon.",
    "items": [
     {
      "a": "The"
     },
     {
      "a": [
-      "–",
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø"
+      "Ø"
      ]
     },
     {
@@ -822,24 +673,18 @@ window.A2_UNITS[20] = {
     },
     {
      "a": [
-      "–",
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø"
+      "Ø"
      ]
     },
     {
      "a": [
-      "–",
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø"
+      "Ø"
      ]
     },
     {
@@ -850,13 +695,10 @@ window.A2_UNITS[20] = {
     },
     {
      "a": [
-      "–",
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø"
+      "Ø"
      ]
     },
     {
@@ -876,13 +718,10 @@ window.A2_UNITS[20] = {
     },
     {
      "a": [
-      "–",
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø"
+      "Ø"
      ]
     },
     {
@@ -896,14 +735,10 @@ window.A2_UNITS[20] = {
     },
     {
      "a": [
-      "–",
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø",
-      "a"
+      "Ø"
      ]
     },
     {
@@ -911,24 +746,18 @@ window.A2_UNITS[20] = {
     },
     {
      "a": [
-      "–",
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø"
+      "Ø"
      ]
     },
     {
      "a": [
-      "–",
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø"
+      "Ø"
      ]
     },
     {
@@ -949,19 +778,16 @@ window.A2_UNITS[20] = {
    "title": "Exercise ==G==",
    "book": "G",
    "page": 83,
-   "lead": "Fill in the blanks with articles where appropriate. If there is no article, write a dash (–).",
    "tag": "Grammar · book",
-   "text": "Traditional music is often called folk music or even [1] world music. It is described in different ways, as music of [2] lower classes, or music by [3] unknown composers, or music which usually does not have [4] written form. Folk music is passed on orally, in [5] other words, it is not written down. [6] songs of [7] particular type of folk music are learnt and played by members of [8] community and [9] next generation of musicians learns them by listening and watching. In this way, [10] songs are kept alive. [11] original song may go through many changes over [12] years. Perhaps [13] best description of traditional music is: ‘folk music is what [14] people sing.’",
+   "lead": "Write a, an or the. Type a dash (-) for no article.",
+   "text": "Traditional music is often called folk music or even [1] world music. It is described in different ways, as music of [2] lower classes, or music by [3] unknown composers, or music which usually does not have [4] written form.\n\nFolk music is passed on orally, in [5] other words, it is not written down. [6] songs of [7] particular type of folk music are learnt and played by members of [8] community and [9] next generation of musicians learns by listening and watching. In this way, [10] songs are kept alive. [11] original song may go through many changes over [12] years. Perhaps [13] best description of traditional music is ‘folk music is what [14] people sing.’",
    "items": [
     {
      "a": [
-      "–",
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø"
+      "Ø"
      ]
     },
     {
@@ -969,13 +795,10 @@ window.A2_UNITS[20] = {
     },
     {
      "a": [
-      "–",
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø"
+      "Ø"
      ]
     },
     {
@@ -983,55 +806,22 @@ window.A2_UNITS[20] = {
     },
     {
      "a": [
-      "–",
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø"
+      "Ø"
      ]
     },
     {
-     "a": [
-      "The",
-      "–",
-      "-",
-      "—",
-      "x",
-      "/",
-      "0",
-      "ø"
-     ]
+     "a": "The"
     },
     {
      "a": "a"
-    },
-    {
-     "a": [
-      "a",
-      "the"
-     ]
-    },
-    {
-     "a": "the"
     },
     {
      "a": [
       "the",
-      "–",
-      "-",
-      "—",
-      "x",
-      "/",
-      "0",
-      "ø"
-     ]
-    },
-    {
-     "a": [
-      "An",
-      "The"
+      "a"
      ]
     },
     {
@@ -1042,14 +832,22 @@ window.A2_UNITS[20] = {
     },
     {
      "a": [
-      "–",
+      "The",
+      "An"
+     ]
+    },
+    {
+     "a": "the"
+    },
+    {
+     "a": "the"
+    },
+    {
+     "a": [
       "-",
+      "–",
       "—",
-      "x",
-      "/",
-      "0",
-      "ø",
-      "the"
+      "Ø"
      ]
     }
    ]
@@ -1058,156 +856,8 @@ window.A2_UNITS[20] = {
    "id": "l1-w",
    "stage": "l1",
    "type": "words",
-   "title": "Before you listen · ==Where is it?==",
+   "title": "Before you listen",
    "tag": "Listening 1 · key words",
-   "words": [
-    [
-     "🏙️",
-     "downtown",
-     "/ˌdaʊnˈtaʊn/",
-     "adverb",
-     "ở trung tâm thành phố (tiếng Anh Mỹ)",
-     "My mum works **downtown**."
-    ],
-    [
-     "🛣️",
-     "across from",
-     "/əˈkrɒs frəm/",
-     "preposition",
-     "đối diện (tiếng Anh Mỹ)",
-     "The bank is **across from** the park."
-    ],
-    [
-     "📍",
-     "location",
-     "/ləʊˈkeɪʃn/",
-     "noun",
-     "vị trí",
-     "This is a perfect **location** for a café."
-    ],
-    [
-     "🚶",
-     "nearby",
-     "/ˌnɪəˈbaɪ/",
-     "adverb",
-     "gần đây",
-     "Is there a bus stop **nearby**?"
-    ],
-    [
-     "🎯",
-     "nearest",
-     "/ˈnɪərɪst/",
-     "adjective",
-     "gần nhất",
-     "Where is the **nearest** hospital?"
-    ],
-    [
-     "↔️",
-     "between",
-     "/bɪˈtwiːn/",
-     "preposition",
-     "ở giữa (hai vật)",
-     "Our house is **between** two tall trees."
-    ]
-   ]
-  },
-  {
-   "id": "l1-det",
-   "stage": "l1",
-   "type": "listen",
-   "title": "Where is it?",
-   "tag": "Listening 1 · while listening",
-   "audio": "a1",
-   "task": "You will hear four short conversations. Choose the correct answers and complete the gaps with one word or number.",
-   "items": [
-    {
-     "q": "**Conversation 1:** The hotel is downtown, near the ___.",
-     "a": "park"
-    },
-    {
-     "q": "**Conversation 1:** What is across from the hotel?",
-     "o": [
-      "The museum",
-      "The mall",
-      "The beach"
-     ],
-     "a": "The museum"
-    },
-    {
-     "q": "**Conversation 2:** Which part of town does the woman live in?",
-     "o": [
-      "The east side",
-      "The west side",
-      "The centre"
-     ],
-     "a": "The east side"
-    },
-    {
-     "q": "**Conversation 2:** The woman lives on the beach.",
-     "a": "True",
-     "o": [
-      "True",
-      "False"
-     ],
-     "fixed": true
-    },
-    {
-     "q": "**Conversation 3:** The mall is next to the train ___.",
-     "a": "station"
-    },
-    {
-     "q": "**Conversation 3:** Where is the nearest gym?",
-     "o": [
-      "On the second floor of the mall",
-      "Across from the train station",
-      "Next to the cafe"
-     ],
-     "a": "On the second floor of the mall"
-    },
-    {
-     "q": "**Conversation 4:** The language school is between the ___ and the post office.",
-     "a": "bank"
-    },
-    {
-     "q": "**Conversation 4:** The school is only ___ minutes away.",
-     "a": [
-      "five",
-      "5"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "l1-say",
-   "stage": "l1",
-   "type": "talk",
-   "title": "Your turn · Where is it?",
-   "tag": "Listening 1 · post-listening",
-   "lead": "Ask a partner. Give a full answer and ask one more question.",
-   "items": [
-    {
-     "q": "Where exactly is your school?",
-     "frame": "It’s ___ the ___.",
-     "model": "It’s on Lê Lợi Street, opposite the post office."
-    },
-    {
-     "q": "What is between your home and your school?",
-     "frame": "There’s a ___ between my home and my school.",
-     "model": "There’s a park between my home and my school."
-    },
-    {
-     "q": "Is your home in a good location?",
-     "frame": "Yes / No, because ___.",
-     "model": "Yes, because there’s a bus stop nearby."
-    }
-   ]
-  },
-  {
-   "id": "l2-w",
-   "stage": "l2",
-   "type": "words",
-   "title": "Before you listen · ==My new house==",
-   "tag": "Listening 2 · key words",
    "words": [
     [
      "🍳",
@@ -1215,7 +865,7 @@ window.A2_UNITS[20] = {
      "/stəʊv/",
      "noun",
      "bếp nấu",
-     "The soup is on the **stove**."
+     "The **stove** is beside the sink."
     ],
     [
      "🛁",
@@ -1223,31 +873,155 @@ window.A2_UNITS[20] = {
      "/ˈbɑːθtʌb/",
      "noun",
      "bồn tắm",
-     "My little sister plays in the **bathtub**."
+     "We have a shower but no **bathtub**."
     ],
     [
      "🌳",
      "yard",
      "/jɑːd/",
      "noun",
-     "sân, vườn quanh nhà (tiếng Anh Mỹ)",
-     "The dog is asleep in the **yard**."
+     "sân",
+     "There is a tree in the **yard**."
     ],
     [
-     "🪟",
+     "🏙️",
      "view",
      "/vjuː/",
      "noun",
-     "cảnh nhìn từ một nơi",
-     "There’s a great **view** from the roof."
+     "quang cảnh",
+     "The room has a river **view**."
+    ]
+   ]
+  },
+  {
+   "id": "l1-det",
+   "stage": "l1",
+   "type": "listen",
+   "title": "A new house",
+   "tag": "Listening 1 · listen for detail",
+   "audio": "a1",
+   "task": "Listen for the rooms and the view. Listen again and choose the best answer.",
+   "items": [
+    {
+     "q": "What has the woman got?",
+     "o": [
+      "A new house",
+      "A new shop",
+      "A hotel room"
+     ],
+     "a": "A new house"
+    },
+    {
+     "q": "Which room does she first describe as big?",
+     "o": [
+      "The bedroom",
+      "The bathroom",
+      "The dining room"
+     ],
+     "a": "The bedroom"
+    },
+    {
+     "q": "What is large in the kitchen?",
+     "o": [
+      "The stove",
+      "The fridge",
+      "The sink"
+     ],
+     "a": "The stove"
+    },
+    {
+     "q": "What does the bathroom have?",
+     "o": [
+      "A shower only",
+      "A bath only",
+      "Both a shower and a bath"
+     ],
+     "a": "A shower only"
+    },
+    {
+     "q": "What does the woman like in the small yard?",
+     "o": [
+      "A tree",
+      "A pool",
+      "A table"
+     ],
+     "a": "A tree"
+    },
+    {
+     "q": "What is next door?",
+     "o": [
+      "A tall building",
+      "A school garden",
+      "A car park"
+     ],
+     "a": "A tall building"
+    }
+   ],
+   "cols": true
+  },
+  {
+   "id": "l1-say",
+   "stage": "l1",
+   "type": "talk",
+   "title": "Describe one room twice",
+   "tag": "Listening 1 · speaking",
+   "lead": "Ask a partner. Give a reason or an example, then ask a follow-up question.",
+   "items": [
+    {
+     "q": "What can I see in your favourite room?",
+     "frame": "There’s a ___ near ___.",
+     "model": "There’s a desk near the window."
+    },
+    {
+     "q": "Which object do you use most?",
+     "frame": "I use the ___ to ___.",
+     "model": "I use the desk to draw pictures."
+    },
+    {
+     "q": "What’s outside?",
+     "frame": "There’s an ___ outside.",
+     "model": "There’s an orange tree outside."
+    }
+   ]
+  },
+  {
+   "id": "l2-w",
+   "stage": "l2",
+   "type": "words",
+   "title": "Before you listen",
+   "tag": "Listening 2 · key words",
+   "words": [
+    [
+     "🏬",
+     "mall",
+     "/mɔːl/",
+     "noun",
+     "trung tâm mua sắm",
+     "We met at the **mall**."
     ],
     [
-     "🏠",
-     "next door",
-     "/ˌnekst ˈdɔː/",
-     "adverb",
-     "ngay bên cạnh",
-     "Who lives **next door**?"
+     "🎬",
+     "cinema",
+     "/ˈsɪnəmə/",
+     "noun",
+     "rạp phim",
+     "There’s a **cinema** in town."
+    ],
+    [
+     "⭐",
+     "recommend",
+     "/ˌrekəˈmend/",
+     "verb",
+     "giới thiệu, gợi ý",
+     "Can you **recommend** a park?"
+    ],
+    [
+     "🅿️",
+     "parking lot",
+     "/ˈpɑːkɪŋ lɒt/",
+     "noun",
+     "bãi đỗ xe",
+     "The **parking lot** is across the street."
     ]
    ]
   },
@@ -1255,89 +1029,99 @@ window.A2_UNITS[20] = {
    "id": "l2-det",
    "stage": "l2",
    "type": "listen",
-   "title": "My new house",
-   "tag": "Listening 2 · while listening",
+   "title": "A walk in town",
+   "tag": "Listening 2 · listen for detail",
    "audio": "a2",
-   "task": "What is the new house like? Choose the correct answers and complete the gaps with one word.",
+   "task": "Decide if each statement is true or false. Listen again to correct the false details.",
    "items": [
     {
-     "q": "The new house has a kitchen, a big ___ and a nice bathroom.",
-     "a": "bedroom"
-    },
-    {
-     "q": "Which room does the man ask about first?",
-     "o": [
-      "The kitchen",
-      "The bathroom",
-      "The bedroom"
-     ],
-     "a": "The kitchen"
-    },
-    {
-     "q": "There’s a big ___ in the kitchen.",
-     "a": "stove"
-    },
-    {
-     "q": "What is there in the bathroom?",
-     "o": [
-      "A shower",
-      "A bathtub",
-      "A big mirror"
-     ],
-     "a": "A shower"
-    },
-    {
-     "q": "What is the yard like?",
-     "o": [
-      "Small, with a nice tree",
-      "Big, with a nice tree",
-      "Small, with no trees"
-     ],
-     "a": "Small, with a nice tree"
-    },
-    {
-     "q": "The woman likes the view from her house.",
-     "a": "False",
+     "q": "The man wants ideas for things to do in town.",
      "o": [
       "True",
       "False"
      ],
-     "fixed": true,
-     "why": "She says **the view is terrible**."
+     "a": "True",
+     "fixed": true
     },
     {
-     "q": "What is next door?",
+     "q": "The woman mentions a mall and a cinema.",
      "o": [
-      "A tall building",
-      "A busy road",
-      "A small park"
+      "True",
+      "False"
      ],
-     "a": "A tall building"
+     "a": "True",
+     "fixed": true
+    },
+    {
+     "q": "There is only one park in town.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "fixed": true
+    },
+    {
+     "q": "The man likes being close to nature.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "fixed": true
+    },
+    {
+     "q": "The woman recommends a park called West Park.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "fixed": true
+    },
+    {
+     "q": "There is a large garden in the park she recommends.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "fixed": true
+    },
+    {
+     "q": "The car park is on the same side of the street as the park.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "fixed": true
     }
-   ]
+   ],
+   "cols": true
   },
   {
    "id": "l2-say",
    "stage": "l2",
    "type": "talk",
-   "title": "Your turn · My new house",
-   "tag": "Listening 2 · post-listening",
-   "lead": "Ask a partner. Give a full answer and ask one more question.",
+   "title": "Give a local tip",
+   "tag": "Listening 2 · speaking",
+   "lead": "Ask a partner. Give a reason or an example, then ask a follow-up question.",
    "items": [
     {
-     "q": "What is there in your kitchen?",
-     "frame": "There’s a ___. The ___ is ___.",
-     "model": "There’s a round table. The table is next to the window."
+     "q": "What place would you recommend?",
+     "frame": "I’d recommend ___ because ___.",
+     "model": "I’d recommend River Park because it’s cool."
     },
     {
-     "q": "What can you see from your window?",
-     "frame": "I can see ___.",
-     "model": "I can see a mango tree and the house next door."
+     "q": "What is there to do?",
+     "frame": "There’s a ___ where ___.",
+     "model": "There’s a lake where you can rent a boat."
     },
     {
-     "q": "Describe the perfect house for you.",
-     "frame": "It has a ___ and an ___.",
-     "model": "It has a big garden and an enormous kitchen."
+     "q": "Where can we leave our bikes?",
+     "frame": "Leave them by the ___.",
+     "model": "Leave them by the main gate."
     }
    ]
   },
@@ -1345,48 +1129,48 @@ window.A2_UNITS[20] = {
    "id": "r-w1",
    "stage": "read",
    "type": "words",
-   "title": "Before you read · ==A day in Hội An==",
+   "title": "Before reading · Two gates at Riverside Market",
    "tag": "Reading 1 · key words",
    "words": [
     [
-     "🪵",
-     "wooden",
-     "/ˈwʊdn/",
-     "adjective",
-     "bằng gỗ",
-     "We sat on a **wooden** bench."
-    ],
-    [
-     "🛖",
-     "roof",
-     "/ruːf/",
+     "🚪",
+     "entrance",
+     "/ˈentrəns/",
      "noun",
-     "mái nhà",
-     "There’s a bird on the **roof**."
+     "lối vào",
+     "Use the side **entrance**."
     ],
     [
-     "🌿",
-     "herb",
-     "/hɜːb/",
+     "🕰️",
+     "clock tower",
+     "/ˈklɒk taʊə/",
      "noun",
-     "rau thơm",
-     "Fresh **herbs** taste great in soup."
+     "tháp đồng hồ",
+     "Meet by the **clock tower**."
     ],
     [
-     "🚲",
-     "rent",
-     "/rent/",
-     "verb",
-     "thuê",
-     "You can **rent** a boat by the hour."
-    ],
-    [
-     "🏮",
-     "lantern",
-     "/ˈlæntən/",
+     "🛒",
+     "stall",
+     "/stɔːl/",
      "noun",
-     "đèn lồng",
-     "The children made paper **lanterns**."
+     "quầy hàng",
+     "The **stall** sells fruit."
+    ],
+    [
+     "🌉",
+     "bridge",
+     "/brɪdʒ/",
+     "noun",
+     "cây cầu",
+     "Cross the **bridge** on foot."
+    ],
+    [
+     "➡️",
+     "opposite",
+     "/ˈɒpəzɪt/",
+     "preposition",
+     "đối diện",
+     "The bank is **opposite** the hotel."
     ]
    ]
   },
@@ -1394,98 +1178,96 @@ window.A2_UNITS[20] = {
    "id": "r-t1",
    "stage": "read",
    "type": "read",
-   "title": "A day in Hội An",
+   "title": "Two gates at Riverside Market",
    "tag": "Reading 1 · A2",
-   "lead": "Read the visitor guide. Choose the correct answer and show your partner the words that helped you.",
-   "textTitle": "A day in Hội An",
-   "textIcon": "🏮",
-   "numbered": false,
+   "textIcon": "📖",
+   "textTitle": "Two gates at Riverside Market",
+   "lead": "Choose an answer. Find the evidence.",
    "text": [
-    "**Morning**  Start at the Japanese Bridge. It’s an old wooden bridge with a roof, and Japanese traders began to build it more than 400 years ago. Have you seen it before? Look at a 20,000-dong note! Next, walk along Trần Phú Street. The street is full of old yellow houses.",
-    "**Lunch**  The central market is next to the river. Have a bowl of cao lầu there. It’s a famous local dish with thick noodles, pork and fresh herbs. An iced tea is a good idea, because it’s often very hot at midday.",
-    "**Afternoon**  Rent a bike and ride to An Bàng Beach. It’s about four kilometres from the old town. You can swim, or you can sit under an umbrella. On a clear day, you can see the Chàm Islands.",
-    "**Evening**  Come back to the old town after sunset. On the 14th day of every lunar month, the electric lights are turned off, and the streets are full of lanterns. Buy a small paper lantern, make a wish and put it on the river."
+    "Planning a visit to Riverside Market? The stalls open at eight on Saturday morning. The market has two entrances, and each one leads to a different part of the market. For fresh fruit, use the north gate on King Street. Look for a clock tower opposite a small bank. The gate is under the tower.",
+    "For clothes, take the south gate by the river. If you arrive by bus, get off at Rose Park and walk across the wooden bridge. The first stall on your right sells hats.",
+    "There is a café between the two sections. Ask for a free map there. The café closes at three, an hour before the stalls close."
    ],
    "items": [
     {
-     "q": "What is the Japanese Bridge like?",
+     "q": "When can you first shop on Saturday?",
      "o": [
-      "It is made of wood",
-      "It is very new",
-      "It has no roof"
+      "At eight",
+      "At seven",
+      "At nine"
      ],
-     "a": "It is made of wood",
-     "ev": "It’s an old wooden bridge with a roof"
+     "a": "At eight",
+     "ev": "Planning a visit to Riverside Market? The stalls open at eight on Saturday morning."
     },
     {
-     "q": "Where can you find a picture of the bridge?",
+     "q": "Which gate is best for fruit?",
      "o": [
-      "On a banknote",
-      "On a lantern",
-      "In the market"
+      "The north gate",
+      "The south gate",
+      "The station gate"
      ],
-     "a": "On a banknote",
-     "ev": "Look at a 20,000-dong note!"
+     "a": "The north gate",
+     "ev": "For fresh fruit, use the north gate on King Street."
     },
     {
-     "q": "What can you see on Trần Phú Street?",
+     "q": "What is directly above that gate?",
      "o": [
-      "Old yellow houses",
-      "Tall new hotels",
-      "Rice fields"
+      "A clock tower",
+      "A bank",
+      "A bridge"
      ],
-     "a": "Old yellow houses",
-     "ev": "The street is full of old yellow houses."
+     "a": "A clock tower",
+     "ev": "Look for a clock tower opposite a small bank. The gate is under the tower."
     },
     {
-     "q": "Where is the market?",
+     "q": "What is near the clothes entrance?",
      "o": [
-      "Near the river",
-      "Next to the bridge",
-      "At the beach"
+      "The river",
+      "The bank",
+      "The cinema"
      ],
-     "a": "Near the river",
-     "ev": "The central market is next to the river."
+     "a": "The river",
+     "ev": "For clothes, take the south gate by the river."
     },
     {
-     "q": "What is cao lầu?",
+     "q": "What should bus passengers cross?",
      "o": [
-      "A noodle dish",
-      "A cold drink",
-      "A rice cake"
+      "A wooden bridge",
+      "A busy road",
+      "A garden"
      ],
-     "a": "A noodle dish",
-     "ev": "It’s a famous local dish with thick noodles, pork and fresh herbs."
+     "a": "A wooden bridge",
+     "ev": "If you arrive by bus, get off at Rose Park and walk across the wooden bridge."
     },
     {
-     "q": "How should visitors go to the beach?",
+     "q": "What can you buy on the right?",
      "o": [
-      "By bike",
-      "On foot",
-      "By boat"
+      "Hats",
+      "Fruit",
+      "Tickets"
      ],
-     "a": "By bike",
-     "ev": "Rent a bike and ride to An Bàng Beach."
+     "a": "Hats",
+     "ev": "The first stall on your right sells hats."
     },
     {
-     "q": "When can you see the islands?",
+     "q": "Where can visitors get a map?",
      "o": [
-      "When the weather is clear",
-      "Only in the morning",
-      "After sunset"
+      "At the café",
+      "On the bus",
+      "At the bank"
      ],
-     "a": "When the weather is clear",
-     "ev": "On a clear day, you can see the Chàm Islands."
+     "a": "At the café",
+     "ev": "There is a café between the two sections. Ask for a free map there."
     },
     {
-     "q": "What isn’t used on one evening every lunar month?",
+     "q": "When do the stalls close?",
      "o": [
-      "Electric lights",
-      "Lanterns",
-      "Boats"
+      "At four",
+      "At two",
+      "At three"
      ],
-     "a": "Electric lights",
-     "ev": "the electric lights are turned off, and the streets are full of lanterns"
+     "a": "At four",
+     "ev": "The café closes at three, an hour before the stalls close."
     }
    ]
   },
@@ -1493,48 +1275,48 @@ window.A2_UNITS[20] = {
    "id": "r-w2",
    "stage": "read",
    "type": "words",
-   "title": "Before you read · ==The wrong pink house==",
+   "title": "Before reading · The wrong blue door",
    "tag": "Reading 2 · key words",
    "words": [
     [
-     "🚪",
-     "knock",
-     "/nɒk/",
-     "verb",
-     "gõ cửa",
-     "Please **knock** before you come in."
-    ],
-    [
-     "🏘️",
-     "opposite",
-     "/ˈɒpəzɪt/",
-     "preposition",
-     "đối diện",
-     "There’s a bakery **opposite** my house."
-    ],
-    [
-     "🖌️",
-     "paintbrush",
-     "/ˈpeɪntbrʌʃ/",
+     "📍",
+     "landmark",
+     "/ˈlændmɑːk/",
      "noun",
-     "cọ vẽ",
-     "Wash the **paintbrush** when you finish."
+     "địa điểm dễ nhận ra",
+     "The tower is a useful **landmark**."
     ],
     [
-     "🎨",
-     "artist",
-     "/ˈɑːtɪst/",
+     "↪️",
+     "turning",
+     "/ˈtɜːnɪŋ/",
      "noun",
-     "hoạ sĩ",
-     "The **artist** painted a huge blue fish."
+     "chỗ rẽ",
+     "Take the second **turning**."
     ],
     [
-     "✉️",
-     "envelope",
-     "/ˈenvələʊp/",
+     "🖼️",
+     "gallery",
+     "/ˈɡæləri/",
      "noun",
-     "phong bì",
-     "Write the address on the **envelope**."
+     "phòng trưng bày",
+     "There’s a **gallery** upstairs."
+    ],
+    [
+     "🏪",
+     "bakery",
+     "/ˈbeɪkəri/",
+     "noun",
+     "tiệm bánh",
+     "The **bakery** smells wonderful."
+    ],
+    [
+     "📌",
+     "notice",
+     "/ˈnəʊtɪs/",
+     "noun",
+     "thông báo",
+     "Read the **notice** on the door."
     ]
    ]
   },
@@ -1542,104 +1324,96 @@ window.A2_UNITS[20] = {
    "id": "r-t2",
    "stage": "read",
    "type": "read",
-   "title": "The wrong pink house",
+   "title": "The wrong blue door",
    "tag": "Reading 2 · A2+",
-   "lead": "Read the story. Choose True if the text agrees, False if it says the opposite or Not given if it doesn’t say.",
-   "textTitle": "The wrong pink house",
-   "textIcon": "🏠",
-   "numbered": false,
+   "textIcon": "📖",
+   "textTitle": "The wrong blue door",
+   "lead": "True or false? Correct the false statements in pairs.",
    "text": [
-    "Last Saturday, I was invited to lunch at Ngân’s new house. Her message was short and easy: “Get off the bus at the post office. Walk along Lê Lợi Street until you see a primary school. We live in the pink house opposite the school.” I put my phone in my bag and caught the number 8 bus.",
-    "I found the post office, the street and a primary school. There was a pink house opposite it, too, so I knocked on the door. An old man with a paintbrush in his hand opened it. “I’m here for lunch!” I said. He looked surprised, but he smiled. “That’s nice,” he said, “but who are you?”",
-    "The man was an artist, and his name was Mr Tâm. “You’re the third person this month,” he told me. “There are two primary schools on this street, and there’s a pink house opposite each one. Your friend lives in the other house.” He drew a map for me on an old envelope. At the bottom, he drew a cat, because a fat orange cat always sits outside Ngân’s house.",
-    "I was twenty minutes late, but the soup was still hot. Ngân was sorry. “I wrote ‘the pink house’,” she said, “because I thought there was only one!” Now she sends everybody a photo of her house, and the cat is in it."
+    "My cousin sent me a photo of a blue door and asked me to meet her there for an art class. I got off the train twenty minutes early, so I decided to walk. On Hill Road I saw a blue door beside a bakery and waited.",
+    "After ten minutes, I noticed a sign on the door. It said ‘Staff only’. I phoned my cousin. She explained that the gallery was on Hill Street, not Hill Road. She told me to go back to the station and take the second turning on the left.",
+    "This time I found a blue door with an orange bicycle painted on it. As I walked in, the teacher was still putting out the paint. The class began two minutes later."
    ],
    "items": [
     {
-     "q": "The writer went to Ngân’s street by bus.",
+     "q": "The writer was going to learn art.",
+     "o": [
+      "True",
+      "False"
+     ],
      "a": "True",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
      "fixed": true,
-     "ev": "I put my phone in my bag and caught the number 8 bus."
+     "ev": "My cousin sent me a photo of a blue door and asked me to meet her there for an art class."
     },
     {
-     "q": "The writer knew Lê Lợi Street very well.",
-     "a": "Not given",
+     "q": "The writer was already late at the station.",
      "o": [
       "True",
-      "False",
-      "Not given"
+      "False"
      ],
-     "fixed": true
-    },
-    {
-     "q": "The old man was angry when he opened the door.",
      "a": "False",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
      "fixed": true,
-     "ev": "He looked surprised, but he smiled."
+     "ev": "I got off the train twenty minutes early, so I decided to walk."
     },
     {
-     "q": "Other people have gone to Mr Tâm’s house by mistake.",
+     "q": "The writer first stopped near a shop selling bread.",
+     "o": [
+      "True",
+      "False"
+     ],
      "a": "True",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
      "fixed": true,
-     "ev": "“You’re the third person this month,” he told me."
+     "ev": "On Hill Road I saw a blue door beside a bakery and waited."
     },
     {
-     "q": "There is only one pink house on the street.",
+     "q": "The sign welcomed visitors inside.",
+     "o": [
+      "True",
+      "False"
+     ],
      "a": "False",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
      "fixed": true,
-     "ev": "There are two primary schools on this street, and there’s a pink house opposite each one."
+     "ev": "After ten minutes, I noticed a sign on the door. It said ‘Staff only’."
     },
     {
-     "q": "Mr Tâm sells his paintings.",
-     "a": "Not given",
+     "q": "The gallery was on Hill Road.",
      "o": [
       "True",
-      "False",
-      "Not given"
+      "False"
      ],
-     "fixed": true
+     "a": "False",
+     "fixed": true,
+     "ev": "I phoned my cousin. She explained that the gallery was on Hill Street, not Hill Road."
     },
     {
-     "q": "An animal can help visitors to find Ngân’s house.",
+     "q": "The cousin gave directions from the station.",
+     "o": [
+      "True",
+      "False"
+     ],
      "a": "True",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
      "fixed": true,
-     "ev": "a fat orange cat always sits outside Ngân’s house"
+     "ev": "She told me to go back to the station and take the second turning on the left."
     },
     {
-     "q": "The writer was too late to have lunch.",
-     "a": "False",
+     "q": "The second door had a picture of a bicycle.",
      "o": [
       "True",
-      "False",
-      "Not given"
+      "False"
      ],
+     "a": "True",
      "fixed": true,
-     "ev": "I was twenty minutes late, but the soup was still hot."
+     "ev": "This time I found a blue door with an orange bicycle painted on it."
+    },
+    {
+     "q": "The class started before the writer arrived.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "fixed": true,
+     "ev": "As I walked in, the teacher was still putting out the paint. The class began two minutes later."
     }
    ]
   },
@@ -1647,56 +1421,48 @@ window.A2_UNITS[20] = {
    "id": "sp-w",
    "stage": "speak",
    "type": "words",
-   "title": "Useful expressions",
+   "title": "Useful phrases",
    "tag": "Speaking · language bank",
    "words": [
     [
-     "🔎",
-     "near here",
-     "/nɪə ˈhɪə/",
+     "📍",
+     "next to",
+     "/ˈnekst tə/",
      "phrase",
-     "gần đây",
-     "Excuse me, is there a bank **near here**?"
-    ],
-    [
-     "🗺️",
-     "How do I get to",
-     "/haʊ də ˌaɪ ˈɡet tə/",
-     "phrase",
-     "Đi đến … bằng đường nào?",
-     "**How do I get to** the station?"
-    ],
-    [
-     "⬆️",
-     "Go straight ahead",
-     "/ɡəʊ ˌstreɪt əˈhed/",
-     "phrase",
-     "Đi thẳng",
-     "**Go straight ahead** until you see a park."
+     "bên cạnh",
+     "It’s **next to** a bank."
     ],
     [
      "↩️",
-     "Turn left at",
-     "/ˌtɜːn ˈleft ət/",
+     "turn left",
+     "/tɜːn ˈleft/",
      "phrase",
-     "Rẽ trái ở",
-     "**Turn left at** the bank."
+     "rẽ trái",
+     "Please **turn left** at the lights."
     ],
     [
-     "👀",
-     "You can’t miss it",
-     "/jə ˌkɑːnt ˈmɪs ɪt/",
+     "⬆️",
+     "go straight on",
+     "/ɡəʊ streɪt ˈɒn/",
      "phrase",
-     "Dễ thấy lắm",
-     "It’s a huge red building. **You can’t miss it**!"
+     "đi thẳng",
+     "You can **go straight on** from here."
     ],
     [
-     "⏱️",
-     "It takes about",
-     "/ɪt ˈteɪks əˌbaʊt/",
+     "🛣️",
+     "across from",
+     "/əˈkrɒs frɒm/",
      "phrase",
-     "Mất khoảng",
-     "**It takes about** ten minutes on foot."
+     "đối diện",
+     "It’s **across from** the park."
+    ],
+    [
+     "📌",
+     "on the corner",
+     "/ɒn ðə ˈkɔːnə/",
+     "phrase",
+     "ở góc đường",
+     "There’s a shop **on the corner**."
     ]
    ]
   },
@@ -1705,141 +1471,136 @@ window.A2_UNITS[20] = {
    "stage": "speak",
    "type": "pairs",
    "title": "Find the reply",
-   "lead": "Match the lines. Then cover the replies and practise with a partner.",
+   "lead": "Match each question to its reply. Cover the replies and practise in pairs.",
+   "right": [
+    "About ten minutes.",
+    "Yes, there’s a bike rack.",
+    "Bright green.",
+    "At the station exit.",
+    "At a quarter past five.",
+    "Turn right.",
+    "No, it’s opposite the bank."
+   ],
    "items": [
     {
-     "t": "match",
-     "q": "Excuse me, is there a chemist’s near here?",
-     "a": "Yes, there’s one next to the bank."
+     "q": "Where do I start?",
+     "a": "At the station exit.",
+     "t": "match"
     },
     {
-     "t": "match",
-     "q": "How do I get to the station?",
-     "a": "Go straight ahead and turn left at the lights."
+     "q": "Which way at the lights?",
+     "a": "Turn right.",
+     "t": "match"
     },
     {
-     "t": "match",
-     "q": "How long does it take on foot?",
-     "a": "About ten minutes."
+     "q": "How far is it on foot?",
+     "a": "About ten minutes.",
+     "t": "match"
     },
     {
-     "t": "match",
-     "q": "Is your house the yellow one?",
-     "a": "No, it’s the one with the blue door."
+     "q": "What colour is the door?",
+     "a": "Bright green.",
+     "t": "match"
     },
     {
-     "t": "match",
-     "q": "What does your aunt do?",
-     "a": "She’s an engineer. She builds bridges."
+     "q": "Is it next to the bank?",
+     "a": "No, it’s opposite the bank.",
+     "t": "match"
     },
     {
-     "t": "match",
-     "q": "Which river is this?",
-     "a": "It’s the Mekong."
+     "q": "Can I cycle there?",
+     "a": "Yes, there’s a bike rack.",
+     "t": "match"
     },
     {
-     "t": "match",
-     "q": "Can your grandfather speak French?",
-     "a": "Yes, and he can read it, too."
+     "q": "What time shall we meet?",
+     "a": "At a quarter past five.",
+     "t": "match"
     }
-   ],
-   "right": [
-    "She’s an engineer. She builds bridges.",
-    "About ten minutes.",
-    "Yes, and he can read it, too.",
-    "Yes, there’s one next to the bank.",
-    "It’s the Mekong.",
-    "Go straight ahead and turn left at the lights.",
-    "No, it’s the one with the blue door."
    ]
   },
   {
    "id": "sp-gap",
    "stage": "speak",
    "type": "gap",
-   "title": "Where shall we meet Mr Clark?",
-   "lead": "Keep your information private. Take turns to ask and answer. Agree on a result, then switch roles.",
+   "title": "Find the right café",
+   "lead": "Keep the other role hidden. Find the correct door. Agree on a route and a time to leave the café.",
    "roles": [
     {
      "name": "Student A",
-     "who": "You know the town",
+     "who": "Visitor",
      "info": [
-      "The Moon Café is opposite the station. It is closed on Mondays.",
-      "The River Café is between the bank and the park. It is open every day and has a quiet garden.",
-      "To get to the River Café, turn left outside the station and go straight ahead for five minutes."
+      "You are at the bus stop by the museum.",
+      "You see a café with a red door on Park Road.",
+      "You must be back at the bus stop by six."
      ],
      "ask": [
-      "What does Mr Clark do?",
-      "When and how is he coming?",
-      "What kind of place does he need?"
+      "Which café is right?",
+      "How do I get there from the museum?",
+      "Can I walk back in time?"
      ]
     },
     {
      "name": "Student B",
-     "who": "You know Mr Clark",
+     "who": "Local friend",
      "info": [
-      "Mr Clark is an engineer from Canada. He is arriving by train on Monday at ten.",
-      "He has an online meeting at eleven, so he needs a quiet place.",
-      "He has a heavy bag. He can walk for ten minutes, but not more."
+      "Meet at five at the café with a blue door on Lake Street.",
+      "From the museum, pass the bank and turn left at the lights.",
+      "It is a ten-minute walk each way. You need 30 minutes for tea."
      ],
      "ask": [
-      "Is there a café near the station?",
-      "Is it open on Monday?",
-      "How does he get there?"
+      "Which stop are you at?",
+      "What colour is the door you see?",
+      "When do you need to return?"
      ]
     }
    ],
    "useful": [
-    "near here",
-    "How do I get to",
-    "Go straight ahead",
-    "Turn left at",
-    "You can’t miss it",
-    "It takes about"
+    "Is there a … near here?",
+    "Do you mean the …?",
+    "Walk past the …",
+    "How long does it take?",
+    "So we should leave by …"
    ],
    "model": [
-    "**A:** What does Mr Clark do?",
-    "**B:** He’s an engineer from Canada. He’s arriving by train on Monday. Is there a café near the station?",
-    "**A:** Yes, there are two. The Moon Café is opposite the station, but it’s closed on Mondays.",
-    "**B:** What about the other café? He needs a quiet place for an online meeting.",
-    "**A:** The River Café has a quiet garden, and it’s open every day.",
-    "**B:** Great! How does he get there? He has a heavy bag.",
-    "**A:** He should turn left outside the station and go straight ahead. It takes about five minutes.",
-    "**B:** Perfect. Let’s meet him at the River Café."
+    "**A**  I’m at the museum. Is it the café with a red door?",
+    "**B**  No, the door is blue. Walk past the bank and turn left at the lights.",
+    "**A**  How far is it?",
+    "**B**  Ten minutes on foot. What time is your bus?",
+    "**A**  I need to be back by six.",
+    "**B**  Let’s meet at five and leave at half past five."
    ]
   },
   {
    "id": "sp-task",
    "stage": "speak",
    "type": "speak",
-   "title": "Can you draw the map?",
+   "title": "Ask a local",
    "icon": "🎯",
-   "task": "You are giving directions from your school to a place you know. Your partner draws a map. Does the map show the right place?",
+   "task": "Help a visitor choose a place and find it. The visitor repeats the route and checks a detail.",
    "steps": [
-    "Choose a place. Say what kind of place it is: “It’s a …” or “It’s an …”.",
-    "Give four directions. Use *a* for a new place and *the* when your partner knows it.",
-    "Your partner draws the map and names the place. Check it, then swap roles."
+    "Choose two similar places near school.",
+    "Introduce one with a or an. Give three directions.",
+    "The visitor repeats one detail incorrectly. Correct it using the.",
+    "Swap roles and choose another starting point."
    ],
    "useful": [
-    "near here",
-    "How do I get to",
-    "Go straight ahead",
-    "Turn left at",
-    "You can’t miss it",
-    "It takes about"
+    "Is there a … near here?",
+    "Do you mean the …?",
+    "Walk past the …",
+    "How long does it take?",
+    "So we should leave by …"
    ],
    "timer": 150,
    "record": true,
    "rubric": true,
    "model": [
-    "**A:** Is there a good bookshop near here?",
-    "**B:** Yes. Start at the school gate and go straight ahead.",
-    "**A:** OK. How far do I go?",
-    "**B:** Until you see a big tree. Turn left at the tree.",
-    "**A:** Is there a café on the corner?",
-    "**B:** Yes, there is. The bookshop is opposite the café. It has a red door, so you can’t miss it!",
-    "**A:** How long does it take?",
-    "**B:** It takes about five minutes."
+    "**A**  Is there a quiet place to read nearby?",
+    "**B**  There’s a library on Oak Street and a book café on Green Street.",
+    "**A**  How do I get to the library?",
+    "**B**  Go straight on, cross the bridge and turn right at the bakery.",
+    "**A**  So I turn left at the bakery?",
+    "**B**  Turn right. The library is the building with a clock."
    ]
   },
   {
@@ -1847,180 +1608,130 @@ window.A2_UNITS[20] = {
    "stage": "write",
    "type": "read",
    "title": "Read like a writer",
-   "lead": "Read the model paragraph. Find the topic sentence, the details and the closing sentence.",
+   "tag": "Writing · model paragraph",
+   "textIcon": "📝",
    "textTitle": "A place in my town that visitors should see",
-   "textIcon": "🗼",
-   "numbered": false,
+   "lead": "Read the model. Find the opening idea, supporting details and closing thought.",
    "text": [
-    "The best place to visit in my town is the old lighthouse. It stands at the end of a quiet road, about ten minutes from the bus station. You can climb the stairs for free. At the top, there’s an amazing view of the sea and the islands. There is also a small café next to the lighthouse. The café sells an excellent coconut ice cream! Go there in the evening, because the sky is beautiful when the sun goes down."
+    "There is a small garden in my town that every visitor should see. From the station, cross the road and turn left at the bakery. The garden is behind a blue gate. Inside, there is an old tree with a wooden seat under it. You can sit there and watch the birds while you eat your lunch. I love this quiet place because it feels far away from the busy streets outside."
    ],
    "items": [
     {
      "q": "Which place does the writer recommend?",
      "o": [
-      "An old lighthouse",
-      "A bus station",
-      "A quiet road"
+      "A garden",
+      "A station",
+      "A café"
      ],
-     "a": "An old lighthouse",
-     "ev": "The best place to visit in my town is the old lighthouse."
+     "a": "A garden",
+     "ev": "There is a small garden in my town that every visitor should see."
     },
     {
-     "q": "How much does it cost to go to the top?",
+     "q": "Where should visitors turn left?",
      "o": [
-      "Nothing",
-      "Ten thousand dong",
-      "The price of an ice cream"
+      "At the bakery",
+      "At the gate",
+      "At a bridge"
      ],
-     "a": "Nothing",
-     "ev": "You can climb the stairs for free."
+     "a": "At the bakery",
+     "ev": "From the station, cross the road and turn left at the bakery."
     },
     {
-     "q": "Why is it “a small café” first and then “the café”?",
+     "q": "Which object is under the tree?",
      "o": [
-      "We already know which café it is",
-      "There are many cafés there",
-      "It is a famous café"
+      "A seat",
+      "A sign",
+      "A gate"
      ],
-     "a": "We already know which café it is",
-     "ev": "There is also a small café next to the lighthouse. The café sells an excellent coconut ice cream!"
+     "a": "A seat",
+     "ev": "The garden is behind a blue gate. Inside, there is an old tree with a wooden seat under it."
     },
     {
-     "q": "What does the writer give in the closing sentence?",
+     "q": "What makes the place special?",
      "o": [
-      "Advice and a reason",
-      "A new place to visit",
-      "The way to the lighthouse"
+      "It feels peaceful.",
+      "It sells cheap food.",
+      "It is always busy."
      ],
-     "a": "Advice and a reason",
-     "ev": "Go there in the evening, because the sky is beautiful when the sun goes down."
+     "a": "It feels peaceful.",
+     "ev": "I love this quiet place because it feels far away from the busy streets outside."
     }
-   ]
+   ],
+   "numbered": false
   },
   {
    "id": "w-task",
    "stage": "write",
    "type": "write",
-   "title": "Write about a place in your town",
-   "task": "Write **one short paragraph** (**70–90 words**) about **a place in your town that visitors should see**. Say where it is and why it is special.",
+   "title": "A place in my town that visitors should see",
+   "task": "Write **one short paragraph** (**70–90 words**) about **a place in my town that visitors should see**. Choose one place. Help a visitor find it and enjoy it.",
    "plan": [
-    "**Topic sentence:** name the place. *The best place to visit in my town is …*",
-    "**Location:** say where it is. Use near, opposite, next to or between.",
-    "**Details:** say what visitors can see and do there. *There is a … The … is …*",
-    "**Closing sentence:** give some advice. *Go there in the …, because …*"
+    "**Topic sentence:** Introduce a place in your town.",
+    "Give directions from a clear starting point.",
+    "Describe a landmark and one thing to do.",
+    "**Closing sentence:** Say why the place is worth visiting."
    ],
    "checklist": [
-    "My first sentence names the place.",
-    "I said where the place is.",
-    "I used a or an for a new thing and the for a thing the reader knows.",
-    "I used no article with names of streets and towns.",
+    "My first sentence introduces the topic.",
+    "I used a or an for a first mention and the for a later one.",
+    "I checked the names of streets and places.",
     "I wrote one paragraph with 70–90 words."
    ],
    "min": 70,
    "max": 90,
+   "draft": true,
    "model": [
     "A place in my town that visitors should see",
-    "The best place to visit in my town is the old lighthouse. It stands at the end of a quiet road, about ten minutes from the bus station. You can climb the stairs for free. At the top, there’s an amazing view of the sea and the islands. There is also a small café next to the lighthouse. The café sells an excellent coconut ice cream! Go there in the evening, because the sky is beautiful when the sun goes down."
-   ],
-   "draft": true
+    "There is a small garden in my town that every visitor should see. From the station, cross the road and turn left at the bakery. The garden is behind a blue gate. Inside, there is an old tree with a wooden seat under it. You can sit there and watch the birds while you eat your lunch. I love this quiet place because it feels far away from the busy streets outside."
+   ]
   },
   {
    "id": "u-check",
    "stage": "review",
    "type": "practice",
    "title": "Quick check",
-   "lead": "Choose the best answer. Explain two answers to a partner.",
+   "lead": "Choose the best answer. A dash means no article. Explain two choices.",
    "cols": true,
    "items": [
     {
-     "q": "There’s ___ umbrella by the door. Is it yours?",
-     "o": [
-      "an",
-      "a",
-      "the"
-     ],
+     "q": "There is {a|an} art shop near here.",
      "a": "an"
     },
     {
-     "q": "My sister is ___ dentist.",
-     "o": [
-      "a",
-      "the",
-      "–"
-     ],
-     "a": "a"
-    },
-    {
-     "q": "We watched a film last night. ___ film was about a boy and his horse.",
-     "o": [
-      "The",
-      "A",
-      "–"
-     ],
+     "q": "I saw a fountain. {A|The} fountain was dry.",
      "a": "The"
     },
     {
-     "q": "They speak ___ French at home.",
-     "o": [
-      "–",
-      "the",
-      "a"
-     ],
-     "a": "–"
-    },
-    {
-     "q": "Our boat went slowly along ___ Mekong.",
-     "o": [
-      "the",
-      "–",
-      "a"
-     ],
-     "a": "the"
-    },
-    {
-     "q": "Khoa’s brother studies at ___ university in Canada.",
-     "o": [
-      "a",
-      "an",
-      "–"
-     ],
+     "q": "It’s {a|an} one-way street.",
      "a": "a"
     },
     {
-     "q": "___ Lake Toba is in Indonesia.",
-     "o": [
-      "–",
-      "The",
-      "A"
-     ],
+     "q": "We need {an|a} hour to walk there.",
+     "a": "an"
+    },
+    {
+     "q": "Is your sister {a|an} tour guide?",
+     "a": "a"
+    },
+    {
+     "q": "We are in {the|–} Paris today.",
      "a": "–"
     },
     {
-     "q": "We’d like to visit ___ Philippines next summer.",
-     "o": [
-      "the",
-      "–",
-      "a"
-     ],
+     "q": "Can you see {a|the} sun?",
      "a": "the"
     },
     {
-     "q": "___ Chinese invented paper.",
-     "o": [
-      "The",
-      "A",
-      "An"
-     ],
-     "a": "The"
+     "q": "Walk along {the|–} Lake Road.",
+     "a": "–"
     },
     {
-     "q": "You can buy ___ tickets at the front desk.",
-     "o": [
-      "–",
-      "a",
-      "an"
-     ],
-     "a": "–"
+     "q": "Take {the|a} second turning on your left.",
+     "a": "the"
+    },
+    {
+     "q": "We watched boats on {the|–} Thames.",
+     "a": "the"
     }
    ]
   },
@@ -2028,14 +1739,14 @@ window.A2_UNITS[20] = {
    "id": "u-wrap",
    "stage": "review",
    "type": "wrap",
-   "title": "Ready to move on?",
+   "title": "What can you do now?",
    "cando": [
-    "choose a, an, the or no article.",
-    "use the right article with places, jobs, nationalities and languages.",
-    "explain where a place is and how to get there.",
+    "choose a, an, the or no article by sound and meaning.",
+    "follow clues to identify the right building.",
+    "give directions and check the meeting point.",
     "write a short paragraph about a place in my town that visitors should see."
    ],
-   "extra": "Think of a place your friend doesn’t know. Send a voice message with the way from the bus stop to that place."
+   "extra": "Give directions to a place in two sentences. Ask your partner to repeat them. Then complete the six homework parts."
   }
  ]
 };

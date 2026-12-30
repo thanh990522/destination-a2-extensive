@@ -6,29 +6,29 @@ window.A2_UNITS[22] = {
  "focus": "Countable and uncountable nouns 1",
  "book": "Destination A2 · Unit 22 · pages 94–96",
  "goals": [
-  "Use countable and uncountable nouns with the correct verb.",
-  "Use some and any to talk about food.",
-  "Plan what to buy and cook for friends.",
+  "Sort food and everyday nouns by meaning and number.",
+  "Check what is in the kitchen using some and any.",
+  "Agree on a meal and a shopping list for friends.",
   "Write a short paragraph about a meal I like to make for friends."
  ],
  "audio": {
   "a1": {
-   "src": "https://elllo.org/Audio/SoundGrammar/A1-Audio/A1-25-Any-Some.mp3",
-   "page": "https://elllo.org/book/A1/A1-25-Any-Some.html",
-   "length": "1:17",
-   "title": "Do we have any eggs?",
-   "level": "A1",
-   "provider": "ELLLO Sound Grammar A1-25 · Conversations 1–4",
+   "src": "https://elllo.org/Audio/SoundGrammar/A2-Audio4x/A2-23-2-Much-Many-Food.mp3",
+   "page": "https://elllo.org/book/A2/A2-23-Much-Many.html",
+   "length": "0:26",
+   "title": "Before the supermarket trip",
+   "level": "A2",
+   "provider": "ELLLO Sound Grammar A2-23 · Conversation 2",
    "speakers": "A man and a woman"
   },
   "a2": {
-   "src": "https://elllo.org/Audio/A0201/209-John-Fridge.mp3",
-   "page": "https://elllo.org/english/0201/209-John-Fridge.htm",
-   "length": "2:37",
-   "title": "What’s in John’s fridge?",
+   "src": "https://elllo.org/Audio/SoundGrammar/A2-Audio4x/A2-22-2-Determiner-Nouns-Food.mp3",
+   "page": "https://elllo.org/book/A2/A2-22-Determiner-Nouns.html",
+   "length": "0:47",
+   "title": "A snack or a meal?",
    "level": "A2",
-   "provider": "ELLLO Views #209",
-   "speakers": "Todd and John"
+   "provider": "ELLLO Sound Grammar A2-22 · Conversation 2",
+   "speakers": "A man and a woman"
   }
  },
  "stages": [
@@ -37,56 +37,56 @@ window.A2_UNITS[22] = {
    "skill": "start",
    "icon": "👋",
    "name": "Welcome",
-   "caption": "What’s in your kitchen?"
+   "caption": "What can we make together?"
   },
   {
    "id": "grammar",
    "skill": "grammar",
    "icon": "🧩",
    "name": "Grammar",
-   "caption": "Countable and uncountable nouns · Learn the rules, then try the book exercises."
+   "caption": "Countable and uncountable nouns 1 · examples and book practice."
   },
   {
    "id": "l1",
    "skill": "listening",
    "icon": "🎧",
    "name": "Listening 1",
-   "caption": "Do we have any eggs?"
+   "caption": "Listen for what they need and what they have already."
   },
   {
    "id": "l2",
    "skill": "listening",
    "icon": "🎧",
    "name": "Listening 2",
-   "caption": "What’s in John’s fridge?"
+   "caption": "Listen for the different offers and the final choice."
   },
   {
    "id": "read",
    "skill": "reading",
    "icon": "📖",
    "name": "Reading",
-   "caption": "A recipe and a story about a lunch · Read for meaning, then find evidence."
+   "caption": "A picnic for four and a second story."
   },
   {
    "id": "speak",
    "skill": "speaking",
-   "icon": "🗣️",
+   "icon": "🎤",
    "name": "Speaking",
-   "caption": "Check the kitchen and plan what to buy."
+   "caption": "Pack a picnic for four"
   },
   {
    "id": "write",
    "skill": "writing",
    "icon": "✍️",
    "name": "Writing",
-   "caption": "A short paragraph: a meal I like to make for friends."
+   "caption": "A meal I like to make for friends"
   },
   {
    "id": "review",
    "skill": "review",
    "icon": "🏁",
-   "name": "Review",
-   "caption": "Check what you can do."
+   "name": "Finish",
+   "caption": "Quick check and self-assessment."
   }
  ],
  "cards": [
@@ -100,34 +100,34 @@ window.A2_UNITS[22] = {
    "id": "warm",
    "stage": "start",
    "type": "talk",
-   "title": "What’s in your kitchen?",
+   "title": "What can we make together?",
    "tag": "Warm-up · speaking",
-   "lead": "Ask a partner. Give a full answer and ask one more question.",
+   "lead": "Ask a partner. Give a reason or an example, then ask a follow-up question.",
    "items": [
     {
-     "q": "What is there in your fridge today?",
-     "frame": "There’s some ___ and there are some ___.",
-     "model": "There’s some milk and there are some eggs."
+     "q": "What do you eat with friends?",
+     "frame": "We often share ___.",
+     "model": "We often share a pizza."
     },
     {
-     "q": "What can you cook?",
-     "frame": "I can cook ___.",
-     "model": "I can cook fried rice and vegetable soup."
+     "q": "What’s in your kitchen now?",
+     "frame": "There’s some ___ and there are ___.",
+     "model": "There’s some milk and there are two eggs."
     },
     {
-     "q": "Is there any food you never eat?",
-     "frame": "Yes, I never eat ___. / No, I eat everything.",
-     "model": "Yes, I never eat mushrooms."
+     "q": "What do you need to buy?",
+     "frame": "We haven’t got any ___.",
+     "model": "We haven’t got any bread."
     },
     {
-     "q": "Who do you like to cook with?",
-     "frame": "I like to cook with ___ because ___.",
-     "model": "I like to cook with my grandmother because she tells funny stories."
+     "q": "What can you bring to a picnic?",
+     "frame": "I can bring ___ for ___.",
+     "model": "I can bring six oranges for the group."
     }
    ],
    "art": [
-    "🥕",
-    "🍳",
+    "🍞",
+    "🍎",
     "🧺"
    ]
   },
@@ -135,40 +135,44 @@ window.A2_UNITS[22] = {
    "id": "g1",
    "stage": "grammar",
    "type": "grammar",
-   "title": "==Countable== nouns",
+   "title": "Can you count it? · ==one or more==",
+   "tag": "Countable and uncountable nouns 1",
    "blocks": [
     {
      "form": {
       "cols": [
-       "",
-       "Form",
-       "Examples"
+       "Noun",
+       "Singular",
+       "Plural"
       ],
       "rows": [
        [
-        "**Singular**",
-        "**a / an / the** + noun + singular verb",
-        "I would love to go to **a fashion show**. **The fashion show** I went to was fantastic!"
+        "Clothes",
+        "**A shirt is** on the bed.",
+        "**Two shirts are** on the bed."
        ],
        [
-        "**Plural**",
-        "noun + **-s** + plural verb",
-        "**Fashion shows** are exciting. **The fashion shows** in Paris are the best in the world."
+        "Before a vowel sound",
+        "I need **an anorak**.",
+        "We need **some anoraks**."
+       ],
+       [
+        "In general",
+        "**A fashion show** can be fun.",
+        "**Fashion shows** are exciting."
+       ],
+       [
+        "Specific",
+        "**The dress is** beautiful.",
+        "**The dresses are** beautiful."
        ]
       ]
      }
     },
     {
      "watch": {
-      "text": "A countable noun always agrees with the correct form of the verb.",
-      "ex": [
-       "✅ The **dress is** beautiful.",
-       "✅ The **dresses are** beautiful."
-      ]
+      "text": "Danh từ đếm được số ít thường cần từ đứng trước như **a, an, the, my**. Với kính, quần, kéo dùng số nhiều. **My glasses are** new. **This pair of jeans is** new."
      }
-    },
-    {
-     "vi": "Danh từ đếm được có số ít và số nhiều: **a shirt – shirts, an anorak – two anoraks**. Danh từ số ít không đứng một mình: nói **I need a shirt**, không nói *I need shirt*."
     }
    ]
   },
@@ -176,45 +180,32 @@ window.A2_UNITS[22] = {
    "id": "g2",
    "stage": "grammar",
    "type": "grammar",
-   "title": "==Uncountable== nouns",
+   "title": "Uncountable nouns · ==a singular verb==",
+   "tag": "Countable and uncountable nouns 1",
    "blocks": [
     {
-     "form": {
-      "cols": [
-       "Topic",
-       "Nouns"
+     "uses": [
+      [
+       "Food and drink",
+       "bread, butter, cheese, food, fruit, milk, rice, sugar, water",
+       "The rice **is** ready. Đếm đơn vị bằng a bowl of rice, two slices of bread."
       ],
-      "rows": [
-       [
-        "Food and drink",
-        "**bread, butter, cheese, food, fruit, milk, rice, sugar, water**"
-       ],
-       [
-        "Things at home",
-        "**electricity, furniture, money, perfume, shampoo**"
-       ],
-       [
-        "Appearance",
-        "**hair, jewellery, make-up**"
-       ],
-       [
-        "Ideas and free time",
-        "**art, information, love, music, news, scenery, travel, work**"
-       ]
+      [
+       "Things and materials",
+       "electricity, furniture, hair, jewellery, make-up, perfume, shampoo",
+       "The furniture **looks** new. Dùng a piece of furniture."
+      ],
+      [
+       "Ideas and activities",
+       "art, information, love, money, music, news, scenery, travel, work",
+       "The news **was** good. Đuôi s của news không chỉ số nhiều."
       ]
-     }
+     ]
     },
     {
      "watch": {
-      "text": "Nouns for substances and abstract ideas are uncountable. They always take a verb in the singular.",
-      "ex": [
-       "✅ Make-up **changes** the way you look.",
-       "✅ Her news **was** really good!"
-      ]
+      "text": "Khi dùng theo các nghĩa trên, không thêm **a/an** hay đuôi số nhiều. **Some information** hoặc **a piece of information**."
      }
-    },
-    {
-     "vi": "Danh từ không đếm được không thêm **-s** và không đi với **a / an**. Chú ý: **news** có chữ s nhưng là số ít; **hair** (tóc) và **fruit** (trái cây) thường không đếm được."
     }
    ]
   },
@@ -222,55 +213,43 @@ window.A2_UNITS[22] = {
    "id": "g3",
    "stage": "grammar",
    "type": "grammar",
-   "title": "Nouns with ==two meanings==",
+   "title": "One word, ==two meanings==",
+   "tag": "Countable and uncountable nouns 1",
    "blocks": [
-    {
-     "text": "Some nouns can be either countable or uncountable. The meaning is often different."
-    },
     {
      "form": {
       "cols": [
-       "Noun",
-       "Uncountable",
-       "Countable"
+       "Word",
+       "Countable",
+       "Uncountable"
       ],
       "rows": [
        [
-        "**cake**",
-        "I’d like some **cake**. (một ít bánh)",
-        "Mum made two **cakes**. (hai cái bánh)"
+        "cake / chocolate",
+        "two cakes, three chocolates",
+        "some cake, a little chocolate"
        ],
        [
-        "**chocolate**",
-        "Dark **chocolate** isn’t very sweet. (sô-cô-la)",
-        "We ate six **chocolates**. (viên sô-cô-la)"
+        "light / noise",
+        "two lights, strange noises",
+        "enough light, too much noise"
        ],
        [
-        "**light**",
-        "This plant needs **light**. (ánh sáng)",
-        "The **lights** are on. (đèn)"
+        "paper",
+        "two papers to read",
+        "a sheet of paper"
        ],
        [
-        "**noise**",
-        "Please don’t make any **noise**. (tiếng ồn)",
-        "I heard a **noise** in the kitchen. (một tiếng động)"
-       ],
-       [
-        "**paper**",
-        "We need some **paper**. (giấy)",
-        "Dad reads two **papers** a day. (tờ báo)"
-       ],
-       [
-        "**room**",
-        "Is there **room** for my bike? (chỗ trống)",
-        "The flat has three **rooms**. (phòng)"
-       ],
-       [
-        "**time**",
-        "I haven’t got **time**. (thời gian)",
-        "I’ve seen it four **times**. (lần)"
+        "room / time",
+        "three rooms, four times",
+        "enough room, some time"
        ]
       ]
+     }
+    },
+    {
+     "watch": {
+      "text": "Chọn theo nghĩa. **Room** có thể là căn phòng hoặc chỗ trống. **Time** có thể là số lần hoặc thời gian."
      }
     }
    ]
@@ -279,86 +258,37 @@ window.A2_UNITS[22] = {
    "id": "g4",
    "stage": "grammar",
    "type": "grammar",
-   "title": "==Some== and ==any==",
+   "title": "Check the kitchen · ==some and any==",
+   "tag": "Countable and uncountable nouns 1",
    "blocks": [
     {
-     "form": {
-      "cols": [
-       "",
-       "Plural countable nouns",
-       "Uncountable nouns"
+     "uses": [
+      [
+       "Positive",
+       "There are **some eggs**. There is **some milk**.",
+       "Some đi với danh từ đếm được số nhiều hoặc không đếm được trong câu khẳng định."
       ],
-      "rows": [
-       [
-        "Affirmative: **some**",
-        "There **are some** T-shirts in the drawer.",
-        "There **is some** jewellery in the box."
-       ],
-       [
-        "Negative: **any**",
-        "There **aren’t any** T-shirts in the drawer.",
-        "There **isn’t any** jewellery in the box."
-       ],
-       [
-        "Question: **any**",
-        "**Are** there **any** T-shirts in the drawer?",
-        "**Is** there **any** jewellery in the box?"
-       ]
-      ]
-     }
-    },
-    {
-     "vi": "**Some** dùng trong câu khẳng định, **any** dùng trong câu phủ định và câu hỏi. Riêng câu mời hoặc câu xin lịch sự vẫn dùng **some**: Would you like **some** tea? Can I have **some** water, please?"
-    }
-   ]
-  },
-  {
-   "id": "g5",
-   "stage": "grammar",
-   "type": "grammar",
-   "title": "Nouns that are ==always plural==",
-   "blocks": [
-    {
-     "form": {
-      "cols": [
-       "Noun",
-       "Examples"
+      [
+       "Negative",
+       "There aren’t **any apples**. There isn’t **any bread**.",
+       "Dùng any sau động từ phủ định."
       ],
-      "rows": [
-       [
-        "**glasses**",
-        "These **glasses are** mine."
-       ],
-       [
-        "**trousers**",
-        "Whose **trousers are** these?"
-       ],
-       [
-        "**scissors**",
-        "Those **scissors are** sharp."
-       ],
-       [
-        "**jeans**",
-        "Your **jeans have** got holes in."
-       ],
-       [
-        "**shorts**",
-        "Those **shorts are** lovely!"
-       ]
+      [
+       "Neutral question",
+       "Are there **any bowls**? Is there **any cheese**?",
+       "Chọn are hay is theo danh từ đứng sau."
+      ],
+      [
+       "Offer or request",
+       "Would you like **some tea**? Can I have **some water**?",
+       "Lời mời hoặc lời đề nghị thường dùng some."
       ]
-     }
+     ]
     },
     {
      "watch": {
-      "text": "Some nouns have only a plural form. They always take a plural verb.",
-      "ex": [
-       "✅ My jeans **are** in the wash.",
-       "❌ My jeans **is** in the wash."
-      ]
+      "text": "**Scissors, shorts, trousers, jeans** và **glasses** (kính mắt) đi với động từ số nhiều. **Are** there any scissors?"
      }
-    },
-    {
-     "vi": "Một chiếc quần hay một cái kéo vẫn là số nhiều. Muốn đếm thì dùng **a pair of**: **a pair of scissors, two pairs of jeans**."
     }
    ]
   },
@@ -369,8 +299,8 @@ window.A2_UNITS[22] = {
    "title": "Exercise ==A==",
    "book": "A",
    "page": 95,
-   "lead": "Circle the correct answer.",
    "tag": "Grammar · book",
+   "lead": "Choose the correct answer.",
    "cols": true,
    "items": [
     {
@@ -414,57 +344,60 @@ window.A2_UNITS[22] = {
    "title": "Exercise ==B==",
    "book": "B",
    "page": 95,
-   "lead": "Fill in the gaps by putting the highlighted nouns in the appropriate form.",
    "tag": "Grammar · book",
+   "lead": "Use the singular or plural form. Compare the two meanings in each pair.",
    "cols": true,
    "items": [
     {
-     "q": "**1a** ___ comes from South America originally.",
+     "q": "1a · ___ comes from South America originally.",
      "a": "Chocolate",
      "hint": "**chocolate**"
     },
     {
-     "q": "**1b** Are there any ___ left in the box or did you eat them all?",
+     "q": "1b · Are there any ___ left in the box or did you eat them all?",
      "a": "chocolates",
      "hint": "**chocolate**"
     },
     {
-     "q": "**2a** He woke up because he heard some strange ___ outside his house.",
-     "a": "noises",
+     "q": "2a · He woke up because he heard some strange ___ outside his house.",
+     "a": [
+      "noises",
+      "noise"
+     ],
      "hint": "**noise**"
     },
     {
-     "q": "**2b** Our teacher shouted at us because we were making a lot of ___.",
+     "q": "2b · Our teacher shouted at us because we were making a lot of ___.",
      "a": "noise",
      "hint": "**noise**"
     },
     {
-     "q": "**3a** Don’t forget to turn off all the ___ before you go to bed.",
+     "q": "3a · Don’t forget to turn off all the ___ before you go to bed.",
      "a": "lights",
      "hint": "**light**"
     },
     {
-     "q": "**3b** I can’t read my book – there isn’t enough ___ in here.",
+     "q": "3b · I can’t read my book – there isn’t enough ___ in here.",
      "a": "light",
      "hint": "**light**"
     },
     {
-     "q": "**4a** There’s lots of ___ in the house for the new furniture.",
+     "q": "4a · There’s lots of ___ in the house for the new furniture.",
      "a": "room",
      "hint": "**room**"
     },
     {
-     "q": "**4b** You should clean all the ___ before the guests arrive.",
+     "q": "4b · You should clean all the ___ before the guests arrive.",
      "a": "rooms",
      "hint": "**room**"
     },
     {
-     "q": "**5a** I don’t have enough ___ to get changed for the party.",
+     "q": "5a · I don’t have enough ___ to get changed for the party.",
      "a": "time",
      "hint": "**time**"
     },
     {
-     "q": "**5b** How many ___ have I told you that dress doesn’t suit you?",
+     "q": "5b · How many ___ have I told you that dress doesn’t suit you?",
      "a": "times",
      "hint": "**time**"
     }
@@ -477,10 +410,9 @@ window.A2_UNITS[22] = {
    "title": "Exercise ==C==",
    "book": "C",
    "page": 95,
-   "lead": "Choose the correct answer.",
    "tag": "Grammar · book",
+   "lead": "Choose the correct answer.",
    "cols": true,
-   "abc": true,
    "items": [
     {
      "q": "There are ___ striped shirts which Dad likes in the sales.",
@@ -554,7 +486,8 @@ window.A2_UNITS[22] = {
      ],
      "a": "are"
     }
-   ]
+   ],
+   "abc": true
   },
   {
    "id": "exD",
@@ -563,57 +496,53 @@ window.A2_UNITS[22] = {
    "title": "Exercise ==D==",
    "book": "D",
    "page": 96,
-   "lead": "Fill in the gaps by putting the verb **to be** in the appropriate form. Then type the correct word: **any** or **some**.",
    "tag": "Grammar · book",
-   "text": "**1** There [1a] [1b] clean socks for me to wear today.\n\n**2** [2a] there [2b] rice in the kitchen cupboard?\n\n**3** There [3a] [3b] fashion shows that I want to see this spring.\n\n**4** There [4a] [4b] fashionable jewellery in the sales now.\n\n**5** [5a] there [5b] party dresses you like this season?\n\n**6** There [6a] [6b] cheese in this recipe.",
+   "lead": "In each line, put the correct present form of be in gap a and some or any in gap b. Make 1 and 6 negative. Use neutral questions.",
+   "text": "There [1a] [1b] clean socks for me to wear today.\n\n[2a] there [2b] rice in the kitchen cupboard?\n\nThere [3a] [3b] fashion shows that I want to see this spring.\n\nThere [4a] [4b] fashionable jewellery in the sales now.\n\n[5a] there [5b] party dresses you like this season?\n\nThere [6a] [6b] cheese in this recipe.",
    "items": [
     {
-     "a": "aren’t",
-     "hint": "not be"
+     "a": [
+      "aren’t",
+      "are not"
+     ],
+     "hint": "not"
     },
     {
-     "a": "any",
-     "hint": "any / some"
+     "a": "any"
     },
     {
-     "a": "Is",
-     "hint": "be"
+     "a": "Is"
     },
     {
-     "a": "any",
-     "hint": "some / any"
+     "a": "any"
     },
     {
-     "a": "are",
-     "hint": "be"
+     "a": "are"
     },
     {
-     "a": "some",
-     "hint": "some / any"
+     "a": "some"
     },
     {
-     "a": "is",
-     "hint": "be"
+     "a": "is"
     },
     {
-     "a": "some",
-     "hint": "any / some"
+     "a": "some"
     },
     {
-     "a": "Are",
-     "hint": "be"
+     "a": "Are"
     },
     {
-     "a": "any",
-     "hint": "any / some"
+     "a": "any"
     },
     {
-     "a": "isn’t",
-     "hint": "not be"
+     "a": [
+      "isn’t",
+      "is not"
+     ],
+     "hint": "not"
     },
     {
-     "a": "any",
-     "hint": "some / any"
+     "a": "any"
     }
    ]
   },
@@ -624,8 +553,8 @@ window.A2_UNITS[22] = {
    "title": "Exercise ==E==",
    "book": "E",
    "page": 96,
-   "lead": "Open the brackets, putting nouns in the appropriate form.",
    "tag": "Grammar · book",
+   "lead": "Use the correct form of each noun.",
    "textTitle": "Summer style",
    "text": "What are this summer’s holiday [1]? Follow my fashion [2] to get all the latest [3] – straight from this year’s London and Paris fashion [4].\n\nLight [5] will be very fashionable this summer. Look out for cotton [6] in green and blue and dress up your look with pretty beach [7] – a fun [8] or beach bag can make all the difference. Don’t wear too much [9] at the beach as this year’s trend is for a natural look. Your [10] should be simple and made from natural materials like wood and cotton.",
    "items": [
@@ -667,8 +596,7 @@ window.A2_UNITS[22] = {
     {
      "a": [
       "make-up",
-      "makeup",
-      "make up"
+      "makeup"
      ],
      "hint": "make-up"
     },
@@ -688,36 +616,21 @@ window.A2_UNITS[22] = {
    "title": "Exercise ==F==",
    "book": "F",
    "page": 96,
-   "lead": "Rewrite sentences using uncountable nouns. Use the data in the box.",
    "tag": "Grammar · book",
+   "lead": "Rewrite each sentence using an uncountable noun. Follow the model and keep as much of the original sentence as possible. Example — We haven’t prepared anything to eat for the party. → We haven’t prepared any food for the party.",
    "cols": true,
-   "bank": [
-    "electricity",
-    "food",
-    "fruit",
-    "information",
-    "money",
-    "music",
-    "scenery"
-   ],
-   "example": "We haven’t prepared anything to eat for the party. → *We haven’t prepared any food for the party.*",
    "items": [
     {
      "t": "write",
      "q": "She has nothing to spend tonight.",
      "a": [
-      "She hasn’t got any money to spend tonight.",
-      "She hasn’t got any money tonight.",
-      "She doesn’t have any money to spend tonight.",
-      "She doesn’t have any money tonight.",
       "She has no money to spend tonight.",
       "She has no money tonight.",
-      "She has got no money to spend tonight.",
-      "She has got no money tonight.",
-      "She’s got no money to spend tonight.",
-      "She’s got no money tonight.",
+      "She hasn’t got any money to spend tonight.",
+      "She doesn’t have any money to spend tonight.",
       "She hasn’t any money to spend tonight.",
-      "She hasn’t any money tonight."
+      "She doesn’t have any money tonight.",
+      "She has no money to spend this evening."
      ]
     },
     {
@@ -726,12 +639,8 @@ window.A2_UNITS[22] = {
      "a": [
       "Do you have any information about this subject?",
       "Have you got any information about this subject?",
-      "Have you got any information on this subject?",
-      "Do you have any information on this subject?",
-      "Do you have information about this subject?",
-      "Do you have information on this subject?",
-      "Have you got information about this subject?",
-      "Have you got information on this subject?"
+      "Do you know any information about this subject?",
+      "Do you have any information on this subject?"
      ]
     },
     {
@@ -740,14 +649,9 @@ window.A2_UNITS[22] = {
      "a": [
       "There isn’t any electricity in the house.",
       "There is no electricity in the house.",
-      "There’s no electricity in the house.",
-      "We haven’t got any electricity in the house.",
-      "We don’t have any electricity in the house.",
-      "We have no electricity in the house.",
-      "The house hasn’t got any electricity.",
-      "The house doesn’t have any electricity.",
-      "The house has no electricity.",
-      "The electricity isn’t working in the house."
+      "The electricity isn’t working in the house.",
+      "The electricity is off in the house.",
+      "The electricity in the house isn’t working."
      ]
     },
     {
@@ -755,9 +659,9 @@ window.A2_UNITS[22] = {
      "q": "I would like to listen to a song.",
      "a": [
       "I would like to listen to some music.",
+      "I’d like to listen to music.",
       "I would like to listen to music.",
-      "I’d like to listen to some music.",
-      "I’d like to listen to music."
+      "I’d like to listen to some music."
      ]
     },
     {
@@ -766,13 +670,7 @@ window.A2_UNITS[22] = {
      "a": [
       "Would you like to eat some fruit?",
       "Would you like some fruit?",
-      "Would you like any fruit?",
-      "Would you like fruit?",
-      "Would you like to eat any fruit?",
-      "Would you like to eat fruit?",
-      "Would you like to have some fruit?",
-      "Would you like to have any fruit?",
-      "Would you like to have fruit?"
+      "Would you like to eat fruit?"
      ]
     },
     {
@@ -780,76 +678,66 @@ window.A2_UNITS[22] = {
      "q": "The countryside is very pretty here.",
      "a": [
       "The scenery is very pretty here.",
-      "The scenery here is very pretty.",
-      "The scenery is pretty here.",
-      "There is very pretty scenery here.",
-      "There is some very pretty scenery here."
+      "The scenery here is very pretty."
      ]
     }
+   ],
+   "bank": [
+    "electricity",
+    "food",
+    "fruit",
+    "information",
+    "money",
+    "music",
+    "scenery"
    ]
   },
   {
    "id": "l1-w",
    "stage": "l1",
    "type": "words",
-   "title": "Before you listen · ==Do we have any eggs?==",
+   "title": "Before you listen",
    "tag": "Listening 1 · key words",
    "words": [
     [
-     "📄",
-     "sheet",
-     "/ʃiːt/",
+     "🧈",
+     "butter",
+     "/ˈbʌtə/",
      "noun",
-     "tờ (giấy)",
-     "Can I have a **sheet** of paper?"
+     "bơ",
+     "Put some **butter** on the bread."
     ],
     [
-     "👌",
-     "That’s plenty",
-     "/ˌðæts ˈplenti/",
+     "🧃",
+     "juice",
+     "/dʒuːs/",
+     "noun",
+     "nước ép",
+     "We need more **juice**."
+    ],
+    [
+     "🥚",
+     "a lot of",
+     "/ə ˈlɒt əv/",
      "phrase",
-     "Thế là quá đủ",
-     "Two biscuits? **That’s plenty**, thanks!"
-    ],
-    [
-     "🍳",
-     "omelette",
-     "/ˈɒmlət/",
-     "noun",
-     "trứng tráng",
-     "I’d like a cheese **omelette**, please."
-    ],
-    [
-     "🍞",
-     "toast",
-     "/təʊst/",
-     "noun",
-     "bánh mì nướng",
-     "We have **toast** and jam for breakfast."
+     "nhiều",
+     "There are **a lot of** eggs here."
     ],
     [
      "🥛",
-     "cream",
-     "/kriːm/",
-     "noun",
-     "kem sữa",
-     "Do you want **cream** in your coffee?"
+     "a little",
+     "/ə ˈlɪtl/",
+     "phrase",
+     "một ít",
+     "We have **a little** milk."
     ],
     [
-     "🥔",
-     "potato chips",
-     "/pəˈteɪtəʊ tʃɪps/",
-     "noun",
-     "khoai tây chiên lát mỏng (tiếng Anh Mỹ; Anh: crisps)",
-     "The **potato chips** are in a blue bag."
-    ],
-    [
-     "🥨",
-     "pretzel",
-     "/ˈpretsl/",
-     "noun",
-     "bánh quy xoắn",
-     "I bought a warm **pretzel** at the station."
+     "🍎",
+     "a few",
+     "/ə ˈfjuː/",
+     "phrase",
+     "một vài",
+     "I brought **a few** apples."
     ]
    ]
   },
@@ -857,100 +745,90 @@ window.A2_UNITS[22] = {
    "id": "l1-det",
    "stage": "l1",
    "type": "listen",
-   "title": "Do we have any eggs?",
-   "tag": "Listening 1 · while listening",
+   "title": "Before the supermarket trip",
+   "tag": "Listening 1 · listen for detail",
    "audio": "a1",
-   "task": "You will hear four short conversations. Choose the correct answers and complete the gaps with one word or number.",
+   "task": "Listen for what they need and what they have already. Listen again and choose the best answer.",
    "items": [
     {
-     "q": "**Conversation 1:** The woman has about ___ sheets of paper.",
-     "a": [
-      "ten",
-      "10"
-     ]
-    },
-    {
-     "q": "**Conversation 1:** How many sheets does the man need?",
+     "q": "Where is the man going?",
      "o": [
-      "Five",
-      "Ten",
-      "Fifteen"
+      "To the supermarket",
+      "To the bank",
+      "To a restaurant"
      ],
-     "a": "Five"
+     "a": "To the supermarket"
     },
     {
-     "q": "**Conversation 2:** What does the man want to make?",
+     "q": "Which two drinks are on the first list?",
      "o": [
-      "An omelette",
-      "A sandwich",
-      "A cake"
+      "Milk and juice",
+      "Tea and milk",
+      "Coffee and juice"
      ],
-     "a": "An omelette"
+     "a": "Milk and juice"
     },
     {
-     "q": "**Conversation 2:** There is some cheese in the kitchen.",
-     "a": "False",
+     "q": "What other item is on that first list?",
      "o": [
-      "True",
-      "False"
+      "Bread",
+      "Rice",
+      "Cake"
      ],
-     "fixed": true,
-     "why": "The woman says **we don’t have any cheese**."
+     "a": "Bread"
     },
     {
-     "q": "**Conversation 2:** In the end, the man has some ___.",
-     "a": "toast"
-    },
-    {
-     "q": "**Conversation 3:** What does the woman have in her coffee?",
+     "q": "What do they have a lot of?",
      "o": [
-      "Some milk",
-      "Some cream",
-      "Some sugar"
+      "Eggs",
+      "Oranges",
+      "Apples"
      ],
-     "a": "Some milk"
+     "a": "Eggs"
     },
     {
-     "q": "**Conversation 4:** The woman bought some things to make ___.",
-     "a": [
-      "sandwiches",
-      "sandwich",
-      "a sandwich"
-     ]
-    },
-    {
-     "q": "**Conversation 4:** What can they eat because there aren’t any potato chips?",
+     "q": "Why should he buy butter?",
      "o": [
-      "Some pretzels",
-      "Some nuts",
-      "Some fruit"
+      "They have only a little.",
+      "They have none at all.",
+      "He is buying it for a neighbour."
      ],
-     "a": "Some pretzels"
+     "a": "They have only a little."
+    },
+    {
+     "q": "What does she say about apples?",
+     "o": [
+      "They have a few but need more.",
+      "There are none.",
+      "They have too many."
+     ],
+     "a": "They have a few but need more."
     }
-   ]
+   ],
+   "cols": true
   },
   {
    "id": "l1-say",
    "stage": "l1",
    "type": "talk",
-   "title": "Your turn · Do we have any eggs?",
-   "tag": "Listening 1 · post-listening",
-   "lead": "Ask a partner. Give a full answer and ask one more question.",
+   "title": "Check your shopping list",
+   "tag": "Listening 1 · speaking",
+   "lead": "Ask a partner. Give a reason or an example, then ask a follow-up question.",
    "items": [
     {
-     "q": "Do you have any paper in your bag?",
-     "frame": "Yes, I have some. / No, I don’t have any.",
-     "model": "Yes, I have some. Do you need a sheet?"
+     "q": "What do we need for breakfast?",
+     "frame": "We need some ___ and ___.",
+     "model": "We need some bread and juice."
     },
     {
-     "q": "What do you usually put in a sandwich?",
-     "frame": "I usually put some ___ and some ___ in it.",
-     "model": "I usually put some egg, some cucumber and some chilli sauce in it."
+     "q": "What’s already in the fridge?",
+     "frame": "There are a few ___.",
+     "model": "There are a few eggs."
     },
     {
-     "q": "What do you like in your tea or coffee?",
-     "frame": "I like some ___, but I don’t want any ___.",
-     "model": "I like some milk, but I don’t want any sugar."
+     "q": "What can we leave off the list?",
+     "frame": "We don’t need any ___ because ___.",
+     "model": "We don’t need any milk because we have two bottles."
     }
    ]
   },
@@ -958,64 +836,48 @@ window.A2_UNITS[22] = {
    "id": "l2-w",
    "stage": "l2",
    "type": "words",
-   "title": "Before you listen · ==What’s in John’s fridge?==",
+   "title": "Before you listen",
    "tag": "Listening 2 · key words",
    "words": [
     [
-     "🧊",
-     "refrigerator (= fridge)",
-     "/rɪˈfrɪdʒəreɪtə/",
+     "🍌",
+     "fruit",
+     "/fruːt/",
      "noun",
-     "tủ lạnh",
-     "There’s some juice in the **refrigerator**."
+     "trái cây",
+     "Let’s buy some **fruit**."
     ],
     [
-     "🥛",
-     "a carton of",
-     "/ə ˈkɑːtn əv/",
-     "phrase",
-     "một hộp (bằng giấy)",
-     "Dad bought **a carton of** milk."
+     "🥜",
+     "peanut",
+     "/ˈpiːnʌt/",
+     "noun",
+     "hạt đậu phộng",
+     "I found one **peanut** in the bowl."
     ],
     [
-     "🥗",
-     "healthy diet",
-     "/ˌhelθi ˈdaɪət/",
+     "🥪",
+     "snack",
+     "/snæk/",
      "noun",
-     "chế độ ăn lành mạnh",
-     "Fish is part of a **healthy diet**."
-    ],
-    [
-     "🍩",
-     "doughnut",
-     "/ˈdəʊnʌt/",
-     "noun",
-     "bánh vòng (Mỹ: donut)",
-     "This **doughnut** has chocolate on top."
-    ],
-    [
-     "🍬",
-     "candy",
-     "/ˈkændi/",
-     "noun",
-     "kẹo (tiếng Anh Mỹ; Anh: sweets)",
-     "My little cousins love **candy**."
+     "món ăn nhẹ",
+     "I have a **snack** after class."
     ],
     [
      "🍽️",
-     "eat out",
-     "/iːt ˈaʊt/",
-     "phrasal verb",
-     "ăn ngoài, ăn nhà hàng",
-     "We **eat out** on Fridays."
+     "meal",
+     "/miːl/",
+     "noun",
+     "bữa ăn",
+     "Dinner is our main **meal**."
     ],
     [
-     "🔄",
-     "take turns",
-     "/teɪk ˈtɜːnz/",
-     "phrase",
-     "thay phiên nhau",
-     "We **take turns** to wash the dishes."
+     "🍕",
+     "leftovers",
+     "/ˈleftəʊvəz/",
+     "plural noun",
+     "đồ ăn còn lại",
+     "We used the **leftovers** for lunch."
     ]
    ]
   },
@@ -1023,98 +885,99 @@ window.A2_UNITS[22] = {
    "id": "l2-det",
    "stage": "l2",
    "type": "listen",
-   "title": "What’s in John’s fridge?",
-   "tag": "Listening 2 · while listening",
+   "title": "A snack or a meal?",
+   "tag": "Listening 2 · listen for detail",
    "audio": "a2",
-   "task": "Todd is asking John about food at home. Choose the correct answers and complete the gaps with one word.",
+   "task": "Decide which details are true. Listen again and correct any false statements with a partner.",
    "items": [
     {
-     "q": "What is John’s refrigerator like?",
-     "o": [
-      "Very small",
-      "Very old",
-      "Very big"
-     ],
-     "a": "Very small"
-    },
-    {
-     "q": "There is a carton of ___ in it.",
-     "a": "milk"
-    },
-    {
-     "q": "What kind of jam is there?",
-     "o": [
-      "Strawberry",
-      "Orange",
-      "Apple"
-     ],
-     "a": "Strawberry"
-    },
-    {
-     "q": "What does John eat a lot of on some days?",
-     "o": [
-      "Doughnuts and candy",
-      "Rice and tofu",
-      "Eggs and cheese"
-     ],
-     "a": "Doughnuts and candy"
-    },
-    {
-     "q": "Who gave John the doughnuts?",
-     "o": [
-      "A student",
-      "John’s wife",
-      "Todd"
-     ],
-     "a": "A student"
-    },
-    {
-     "q": "When does John like to eat in a restaurant?",
-     "o": [
-      "After a long day at work",
-      "On a birthday",
-      "At the weekend"
-     ],
-     "a": "After a long day at work"
-    },
-    {
-     "q": "John and his wife usually cook together now.",
-     "a": "False",
+     "q": "The man asks about food because he is hungry.",
      "o": [
       "True",
       "False"
      ],
-     "fixed": true,
-     "why": "John says **we usually take turns**. There is only room for one person in the kitchen."
+     "a": "True",
+     "fixed": true
     },
     {
-     "q": "John’s wife makes better fried ___ than John.",
-     "a": "chicken"
+     "q": "The woman offers him soup first.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "fixed": true
+    },
+    {
+     "q": "They have two bananas and an apple.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "fixed": true
+    },
+    {
+     "q": "The next snack idea is chips and peanuts.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "fixed": true
+    },
+    {
+     "q": "The man only wants a small snack.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "fixed": true
+    },
+    {
+     "q": "Pizza and salad sound good to the man.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "fixed": true
+    },
+    {
+     "q": "The woman accepts the offer to eat with him.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "fixed": true
     }
-   ]
+   ],
+   "cols": true
   },
   {
    "id": "l2-say",
    "stage": "l2",
    "type": "talk",
-   "title": "Your turn · What’s in John’s fridge?",
-   "tag": "Listening 2 · post-listening",
-   "lead": "Ask a partner. Give a full answer and ask one more question.",
+   "title": "Find a meal for two",
+   "tag": "Listening 2 · speaking",
+   "lead": "Ask a partner. Give a reason or an example, then ask a follow-up question.",
    "items": [
     {
-     "q": "What is always in your fridge?",
-     "frame": "There is always some ___. There are always some ___.",
-     "model": "There is always some cold water. There are always some eggs."
+     "q": "What can you offer first?",
+     "frame": "Would you like some ___?",
+     "model": "Would you like some fruit?"
     },
     {
-     "q": "Who cooks in your family?",
-     "frame": "___ usually cooks. / We take turns.",
-     "model": "We take turns. My dad cooks at weekends."
+     "q": "How can you politely ask for more?",
+     "frame": "Thanks, but could I have ___?",
+     "model": "Thanks, but could I have a sandwich too?"
     },
     {
-     "q": "When do you eat out?",
-     "frame": "We eat out when ___.",
-     "model": "We eat out when somebody has a birthday."
+     "q": "How could you use yesterday’s food?",
+     "frame": "We could use ___ to make ___.",
+     "model": "We could use the rice to make fried rice."
     }
    ]
   },
@@ -1122,40 +985,40 @@ window.A2_UNITS[22] = {
    "id": "r-w1",
    "stage": "read",
    "type": "words",
-   "title": "Before you read · ==Summer rolls for six==",
+   "title": "Before reading · A picnic for four",
    "tag": "Reading 1 · key words",
    "words": [
     [
-     "🌯",
-     "roll",
-     "/rəʊl/",
+     "🛒",
+     "shopping list",
+     "/ˈʃɒpɪŋ lɪst/",
      "noun",
-     "cuốn (món ăn)",
-     "I’d like two summer **rolls**, please."
+     "danh sách mua sắm",
+     "Add apples to the **shopping list**."
     ],
     [
-     "📃",
-     "rice paper",
-     "/ˈraɪs ˌpeɪpə/",
+     "🥫",
+     "tin",
+     "/tɪn/",
      "noun",
-     "bánh tráng",
-     "You can buy **rice paper** at any market."
+     "hộp kim loại",
+     "Open one **tin** of beans."
     ],
     [
-     "🦐",
-     "prawn",
-     "/prɔːn/",
+     "🍞",
+     "slice",
+     "/slaɪs/",
      "noun",
-     "tôm",
-     "These **prawns** are very fresh."
+     "lát, miếng mỏng",
+     "I’d like a **slice** of bread."
     ],
     [
-     "🥜",
-     "peanut butter",
-     "/ˌpiːnʌt ˈbʌtə/",
+     "🥒",
+     "cucumber",
+     "/ˈkjuːkʌmbə/",
      "noun",
-     "bơ đậu phộng",
-     "I love **peanut butter** on toast."
+     "dưa chuột",
+     "Wash the **cucumber** first."
     ],
     [
      "🥣",
@@ -1163,7 +1026,7 @@ window.A2_UNITS[22] = {
      "/mɪks/",
      "verb",
      "trộn",
-     "**Mix** the eggs with some milk."
+     "We **mix** the beans with corn."
     ]
    ]
   },
@@ -1171,98 +1034,95 @@ window.A2_UNITS[22] = {
    "id": "r-t1",
    "stage": "read",
    "type": "read",
-   "title": "Summer rolls for six",
+   "title": "A picnic for four",
    "tag": "Reading 1 · A2",
-   "lead": "Read the shopping list and the recipe. Choose the correct answer and show your partner the words that helped you.",
-   "textTitle": "Summer rolls for six",
-   "textIcon": "🌯",
-   "numbered": false,
+   "textIcon": "📖",
+   "textTitle": "A picnic for four",
+   "lead": "Choose an answer. Find the evidence.",
    "text": [
-    "**The plan**  Six of us are having lunch at my house on Saturday. I’m making summer rolls because they’re easy, and the weather is too hot for soup. We need two rolls each, so that’s twelve rolls.",
-    "**Shopping list**  One packet of rice paper, twenty-four cooked prawns, some thin rice noodles, two carrots, a cucumber, a lettuce and some fresh herbs. There’s some peanut butter in the cupboard, so please don’t buy any.",
-    "**The rolls**  Cook the noodles and put them in cold water. Cut the vegetables into long, thin pieces. Put a piece of rice paper in warm water for two seconds. Then add some lettuce, noodles, vegetables, herbs and two prawns. Don’t use too much food, or the paper will break! Fold the sides, and roll it up.",
-    "**The sauces**  Mix some peanut butter with some warm water, sugar and lime juice. Quân can’t eat nuts, so we also need some fish sauce with lime and chilli. Put the two sauces in different bowls, and give each bowl its own spoon."
+    "Four of us are having lunch in the park on Sunday. We want to make one large sandwich each. We already have eight slices of bread, a tin of beans and some salt. Please buy two tomatoes, a cucumber and a lemon on your way here. There’s no need to buy drinks because everyone is bringing water.",
+    "First, wash the vegetables and cut them into small pieces. Then open the tin and put the beans in a bowl. Press them with a fork. Mix in the vegetables, a little salt and some lemon juice. Finally, put the mixture between pairs of bread slices and pack each sandwich in a separate box."
    ],
    "items": [
     {
-     "q": "Why is the writer making summer rolls?",
+     "q": "How many sandwiches are they planning to make?",
      "o": [
-      "They are easy to make",
-      "They are cheap to make",
-      "They are hot"
+      "Four",
+      "Two",
+      "Eight"
      ],
-     "a": "They are easy to make",
-     "ev": "I’m making summer rolls because they’re easy"
+     "a": "Four",
+     "ev": "Four of us are having lunch in the park on Sunday. We want to make one large sandwich each."
     },
     {
-     "q": "How many rolls will each person have?",
+     "q": "What is already in the kitchen?",
+     "o": [
+      "Beans",
+      "Lemons",
+      "Tomatoes"
+     ],
+     "a": "Beans",
+     "ev": "We already have eight slices of bread, a tin of beans and some salt."
+    },
+    {
+     "q": "How many tomatoes are on the shopping list?",
      "o": [
       "Two",
-      "Six",
-      "Twelve"
+      "Four",
+      "One"
      ],
      "a": "Two",
-     "ev": "We need two rolls each, so that’s twelve rolls."
+     "ev": "Please buy two tomatoes, a cucumber and a lemon on your way here."
     },
     {
-     "q": "What has the writer already got at home?",
+     "q": "Why is water missing from the list?",
      "o": [
-      "Some peanut butter",
-      "Some prawns",
-      "Some herbs"
+      "Everyone will bring some.",
+      "The park provides it.",
+      "They prefer juice."
      ],
-     "a": "Some peanut butter",
-     "ev": "There’s some peanut butter in the cupboard, so please don’t buy any."
+     "a": "Everyone will bring some.",
+     "ev": "There’s no need to buy drinks because everyone is bringing water."
     },
     {
-     "q": "What do you do with the noodles after you cook them?",
+     "q": "What happens before cutting?",
      "o": [
-      "Put them in cold water",
-      "Cut them into pieces",
-      "Mix them with sugar"
+      "Washing",
+      "Mixing",
+      "Packing"
      ],
-     "a": "Put them in cold water",
-     "ev": "Cook the noodles and put them in cold water."
+     "a": "Washing",
+     "ev": "First, wash the vegetables and cut them into small pieces."
     },
     {
-     "q": "What does the rice paper need first?",
+     "q": "What do they use to press the beans?",
      "o": [
-      "Warm water",
-      "Lime juice",
-      "Peanut butter"
+      "A fork",
+      "A knife",
+      "A cup"
      ],
-     "a": "Warm water",
-     "ev": "Put a piece of rice paper in warm water for two seconds."
+     "a": "A fork",
+     "ev": "Then open the tin and put the beans in a bowl. Press them with a fork."
     },
     {
-     "q": "When does the paper break?",
+     "q": "What gives the filling a fresh, sour taste?",
      "o": [
-      "When there is too much food",
-      "When the water is cold",
-      "When it is too long"
+      "Lemon juice",
+      "Bread",
+      "Salt"
      ],
-     "a": "When there is too much food",
-     "ev": "Don’t use too much food, or the paper will break!"
+     "a": "Lemon juice",
+     "ev": "Mix in the vegetables, a little salt and some lemon juice."
     },
     {
-     "q": "Why are there two sauces?",
+     "q": "How will they carry the sandwiches?",
      "o": [
-      "One friend can’t eat nuts",
-      "One friend doesn’t like limes",
-      "There are a lot of rolls"
+      "In four boxes",
+      "In the mixing bowl",
+      "In paper bags"
      ],
-     "a": "One friend can’t eat nuts",
-     "ev": "Quân can’t eat nuts, so we also need some fish sauce with lime and chilli."
-    },
-    {
-     "q": "What does each bowl need?",
-     "o": [
-      "A spoon",
-      "Some nuts",
-      "A piece of lime"
-     ],
-     "a": "A spoon",
-     "ev": "give each bowl its own spoon"
+     "a": "In four boxes",
+     "ev": "Finally, put the mixture between pairs of bread slices and pack each sandwich in a separate box."
     }
    ]
   },
@@ -1270,7 +1130,7 @@ window.A2_UNITS[22] = {
    "id": "r-w2",
    "stage": "read",
    "type": "words",
-   "title": "Before you read · ==Everybody brought rice==",
+   "title": "Before reading · The soup that kept growing",
    "tag": "Reading 2 · key words",
    "words": [
     [
@@ -1278,40 +1138,40 @@ window.A2_UNITS[22] = {
      "pot",
      "/pɒt/",
      "noun",
-     "cái nồi",
-     "There’s some soup in the big **pot**."
+     "nồi",
+     "We need a bigger **pot**."
     ],
     [
-     "🤦",
-     "mistake",
-     "/mɪˈsteɪk/",
+     "🥄",
+     "spoonful",
+     "/ˈspuːnfʊl/",
      "noun",
-     "lỗi, sai lầm",
-     "I made a **mistake** in my homework."
+     "một thìa đầy",
+     "Add a **spoonful** of rice."
     ],
     [
-     "🧅",
-     "onion",
-     "/ˈʌnjən/",
-     "noun",
-     "hành tây",
-     "**Onions** always make me cry!"
+     "🥕",
+     "chop",
+     "/tʃɒp/",
+     "verb",
+     "thái nhỏ",
+     "Please **chop** the carrots."
     ],
     [
-     "🍛",
-     "fried rice",
-     "/ˌfraɪd ˈraɪs/",
-     "noun",
-     "cơm chiên",
-     "I’d like some **fried rice** with egg."
+     "🥣",
+     "thick",
+     "/θɪk/",
+     "adjective",
+     "đặc, sánh",
+     "This soup is very **thick**."
     ],
     [
-     "🍙",
-     "rice ball",
-     "/ˈraɪs bɔːl/",
-     "noun",
-     "cơm nắm",
-     "He took two **rice balls** to school."
+     "🧊",
+     "freeze",
+     "/friːz/",
+     "verb",
+     "đông lạnh",
+     "We can **freeze** the extra soup."
     ]
    ]
   },
@@ -1319,104 +1179,96 @@ window.A2_UNITS[22] = {
    "id": "r-t2",
    "stage": "read",
    "type": "read",
-   "title": "Everybody brought rice",
+   "title": "The soup that kept growing",
    "tag": "Reading 2 · A2+",
-   "lead": "Read the story. Choose True if the text agrees, False if it says the opposite or Not given if it doesn’t say.",
-   "textTitle": "Everybody brought rice",
-   "textIcon": "🍚",
-   "numbered": false,
+   "textIcon": "📖",
+   "textTitle": "The soup that kept growing",
+   "lead": "True or false? Correct the false statements in pairs.",
    "text": [
-    "Last Sunday, five friends came to my house for lunch. I was busy all morning, so I sent everybody the same message: “Please bring some food!” I didn’t say what kind of food. That was my mistake.",
-    "At twelve o’clock, Thảo arrived first with a big pot of rice. “Great!” I said. “We need some rice.” Then Phúc came in with some rice, too. Ten minutes later, there were five pots of rice on my table! There wasn’t any meat or fish, and there wasn’t any fruit. Nobody spoke. Then Thảo laughed, and soon everybody was laughing.",
-    "“What’s in the fridge?” asked Phúc. We looked. There were six eggs, two onions, a carrot and some butter. There was some cheese, too, but it was very old. Phúc works in a restaurant at weekends. “That’s plenty,” Phúc said. “Give me ten minutes and some music!”",
-    "Phúc made a huge plate of egg fried rice. It was hot and delicious, and we ate it all. There was still some rice in the other pots, so we made small rice balls and took them to our neighbours. Now I always send my friends a list!"
+    "My brother and I planned to make vegetable soup for three friends and ourselves. We bought two carrots and three potatoes, but we forgot the bread. At home I chopped the vegetables while my brother looked for a recipe.",
+    "The recipe said to add two spoonfuls of rice. My brother read it too quickly and put in two cups. Soon the soup was so thick that our wooden spoon could stand up in it. We added more water, but our pot was too small to hold everything.",
+    "Our neighbour lent us a second pot. We divided the soup between the two pots and added some salt. The guests enjoyed the meal, and one of them brought a fresh loaf to share. We froze the extra soup for another day. Next time, I’ll check the size of the spoon first!"
    ],
    "items": [
     {
-     "q": "The writer told the friends what kind of food to bring.",
-     "a": "False",
+     "q": "The meal was for five people.",
      "o": [
       "True",
-      "False",
-      "Not given"
+      "False"
      ],
-     "fixed": true,
-     "ev": "I didn’t say what kind of food."
-    },
-    {
-     "q": "Thảo got there before the other friends.",
      "a": "True",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
      "fixed": true,
-     "ev": "At twelve o’clock, Thảo arrived first with a big pot of rice."
+     "ev": "My brother and I planned to make vegetable soup for three friends and ourselves."
     },
     {
-     "q": "Phúc came to the house by bike.",
-     "a": "Not given",
+     "q": "They remembered to buy bread.",
      "o": [
       "True",
-      "False",
-      "Not given"
+      "False"
      ],
-     "fixed": true
-    },
-    {
-     "q": "There was some fruit on the table.",
      "a": "False",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
      "fixed": true,
-     "ev": "there wasn’t any fruit"
+     "ev": "We bought two carrots and three potatoes, but we forgot the bread."
     },
     {
-     "q": "The friends were angry about the rice.",
+     "q": "The brother followed the amount in the recipe exactly.",
+     "o": [
+      "True",
+      "False"
+     ],
      "a": "False",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
      "fixed": true,
-     "ev": "Then Thảo laughed, and soon everybody was laughing."
+     "ev": "The recipe said to add two spoonfuls of rice. My brother read it too quickly and put in two cups."
     },
     {
-     "q": "The writer bought the eggs at a market.",
-     "a": "Not given",
+     "q": "The soup became very thick.",
      "o": [
       "True",
-      "False",
-      "Not given"
+      "False"
      ],
-     "fixed": true
-    },
-    {
-     "q": "Phúc has a job in a restaurant.",
      "a": "True",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
      "fixed": true,
-     "ev": "Phúc works in a restaurant at weekends."
+     "ev": "Soon the soup was so thick that our wooden spoon could stand up in it."
     },
     {
-     "q": "The neighbours got some food, too.",
-     "a": "True",
+     "q": "They had enough space in the first pot.",
      "o": [
       "True",
-      "False",
-      "Not given"
+      "False"
      ],
+     "a": "False",
      "fixed": true,
-     "ev": "we made small rice balls and took them to our neighbours"
+     "ev": "We added more water, but our pot was too small to hold everything."
+    },
+    {
+     "q": "They borrowed a pot from next door.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "fixed": true,
+     "ev": "Our neighbour lent us a second pot. We divided the soup between the two pots and added some salt."
+    },
+    {
+     "q": "There was bread at the meal.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "fixed": true,
+     "ev": "The guests enjoyed the meal, and one of them brought a fresh loaf to share."
+    },
+    {
+     "q": "They threw away all the extra soup.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "fixed": true,
+     "ev": "We froze the extra soup for another day. Next time, I’ll check the size of the spoon first!"
     }
    ]
   },
@@ -1424,56 +1276,48 @@ window.A2_UNITS[22] = {
    "id": "sp-w",
    "stage": "speak",
    "type": "words",
-   "title": "Useful expressions",
+   "title": "Useful phrases",
    "tag": "Speaking · language bank",
    "words": [
     [
-     "❓",
-     "Have we got any",
-     "/ˌhæv wi ˈɡɒt eni/",
+     "🔍",
+     "check the fridge",
+     "/tʃek ðə ˈfrɪdʒ/",
      "phrase",
-     "Mình có … nào không?",
-     "**Have we got any** eggs?"
+     "kiểm tra tủ lạnh",
+     "Let’s **check the fridge** first."
     ],
     [
-     "✅",
-     "We’ve got some",
-     "/wiv ˈɡɒt səm/",
+     "🍞",
+     "a loaf of bread",
+     "/ə ləʊf əv ˈbred/",
      "phrase",
-     "Mình có một ít",
-     "**We’ve got some** rice and two onions."
+     "một ổ bánh mì",
+     "We need **a loaf of bread**."
     ],
     [
-     "❌",
-     "We haven’t got any",
-     "/wi ˌhævnt ˈɡɒt eni/",
+     "🥛",
+     "a carton of milk",
+     "/ə kɑːtn əv ˈmɪlk/",
      "phrase",
-     "Mình không có … nào",
-     "**We haven’t got any** milk."
+     "một hộp sữa",
+     "Can you buy **a carton of milk**?"
     ],
     [
-     "📝",
-     "We need some",
-     "/wi ˈniːd səm/",
+     "🧀",
+     "a slice of cheese",
+     "/ə slaɪs əv ˈtʃiːz/",
      "phrase",
-     "Mình cần một ít",
-     "**We need some** noodles for the soup."
+     "một lát phô mai",
+     "Add **a slice of cheese**."
     ],
     [
      "🛒",
-     "Let’s buy",
-     "/lets ˈbaɪ/",
+     "run out of",
+     "/rʌn ˈaʊt əv/",
      "phrase",
-     "Mình mua … nhé",
-     "**Let’s buy** some fruit for later."
-    ],
-    [
-     "🍵",
-     "Would you like some",
-     "/ˌwʊd jə ˈlaɪk səm/",
-     "phrase",
-     "Bạn dùng một ít … nhé?",
-     "**Would you like some** tea?"
+     "dùng hết",
+     "We’ve **run out of** rice."
     ]
    ]
   },
@@ -1482,142 +1326,137 @@ window.A2_UNITS[22] = {
    "stage": "speak",
    "type": "pairs",
    "title": "Find the reply",
-   "lead": "Match the lines. Then cover the replies and practise with a partner.",
+   "lead": "Match each question to its reply. Cover the replies and practise in pairs.",
+   "right": [
+    "One loaf.",
+    "At the corner shop.",
+    "Mai can bring them.",
+    "Yes, three green ones.",
+    "Four, including us.",
+    "A little olive oil.",
+    "No, the bottle is empty."
+   ],
    "items": [
     {
-     "t": "match",
-     "q": "Have we got any eggs?",
-     "a": "Yes, there are six in the fridge."
+     "q": "How many people are coming?",
+     "a": "Four, including us.",
+     "t": "match"
     },
     {
-     "t": "match",
-     "q": "Is there any milk?",
-     "a": "No, there isn’t. Let’s buy some."
+     "q": "Is there any juice?",
+     "a": "No, the bottle is empty.",
+     "t": "match"
     },
     {
-     "t": "match",
-     "q": "Would you like some tea?",
-     "a": "Yes, please. With some lemon."
+     "q": "Are there any apples?",
+     "a": "Yes, three green ones.",
+     "t": "match"
     },
     {
-     "t": "match",
-     "q": "What do we need for the salad?",
-     "a": "Some tomatoes, a cucumber and a lettuce."
+     "q": "How much bread do we need?",
+     "a": "One loaf.",
+     "t": "match"
     },
     {
-     "t": "match",
-     "q": "Where are the scissors?",
-     "a": "They’re in the drawer, next to the spoons."
+     "q": "Who will bring the cups?",
+     "a": "Mai can bring them.",
+     "t": "match"
     },
     {
-     "t": "match",
-     "q": "Is there room for one more person?",
-     "a": "Of course! Come and sit here."
+     "q": "What can we use instead of butter?",
+     "a": "A little olive oil.",
+     "t": "match"
     },
     {
-     "t": "match",
-     "q": "Who made this cake?",
-     "a": "My brother. He made two cakes this morning."
+     "q": "Where shall we shop?",
+     "a": "At the corner shop.",
+     "t": "match"
     }
-   ],
-   "right": [
-    "Yes, please. With some lemon.",
-    "They’re in the drawer, next to the spoons.",
-    "No, there isn’t. Let’s buy some.",
-    "My brother. He made two cakes this morning.",
-    "Some tomatoes, a cucumber and a lettuce.",
-    "Yes, there are six in the fridge.",
-    "Of course! Come and sit here."
    ]
   },
   {
    "id": "sp-gap",
    "stage": "speak",
    "type": "gap",
-   "title": "What do we need to buy?",
-   "lead": "Keep your information private. Take turns to ask and answer. Agree on a result, then switch roles.",
+   "title": "Pack a picnic for four",
+   "lead": "Keep the other role hidden. Compare the kitchen with the plan. Work out exactly what is missing and agree on who will bring each item.",
    "roles": [
     {
      "name": "Student A",
-     "who": "You are at home, in the kitchen",
+     "who": "Kitchen helper",
      "info": [
-      "There are four eggs, two onions and some oil in the kitchen.",
-      "There isn’t any milk, and there isn’t any cheese or fruit.",
-      "Six friends are coming. Bảo doesn’t eat meat."
+      "There are six slices of bread and four slices of cheese.",
+      "You have two apples and no juice.",
+      "You can bring cups."
      ],
      "ask": [
-      "What do we need for the omelettes?",
-      "Is there anything nice for dessert?",
-      "What are you going to buy?"
+      "How many slices does each person need?",
+      "How many apples and cartons of juice do we need?",
+      "Who will shop?"
      ]
     },
     {
      "name": "Student B",
-     "who": "You are in the shop",
+     "who": "Picnic planner",
      "info": [
-      "The recipe for the omelettes: ten eggs, some milk, some cheese and two onions.",
-      "The shop has eggs, milk, cheese and ham.",
-      "There are some mangoes, too, but there aren’t any bananas today."
+      "Four people need two slices of bread and one slice of cheese each.",
+      "Plan one apple and one small carton of juice per person.",
+      "You can buy the missing food but have no cups."
      ],
      "ask": [
-      "What have we got at home?",
-      "Does everybody eat meat?",
-      "How many friends are coming?"
+      "What bread and cheese do we have?",
+      "Is there any juice? How many apples are there?",
+      "Who can bring cups?"
      ]
     }
    ],
    "useful": [
-    "Have we got any",
-    "We’ve got some",
-    "We haven’t got any",
-    "We need some",
-    "Let’s buy",
-    "Would you like some"
+    "Is there any …?",
+    "Are there any …?",
+    "We have some …",
+    "We still need …",
+    "I’ll bring …"
    ],
    "model": [
-    "**A:** What do we need for the omelettes?",
-    "**B:** Ten eggs, some milk, some cheese and two onions. What have we got at home?",
-    "**A:** We’ve got four eggs and two onions, but we haven’t got any milk or cheese.",
-    "**B:** OK, so we need six eggs, some milk and some cheese. Does everybody eat meat? There’s some nice ham here.",
-    "**A:** No, Bảo doesn’t eat meat. Is there anything nice for dessert?",
-    "**B:** There are some mangoes. How many friends are coming?",
-    "**A:** Six. Let’s buy four big mangoes.",
-    "**B:** Great! I’m coming home in ten minutes."
+    "**A**  How much bread do we need?",
+    "**B**  Eight slices. How many have we got?",
+    "**A**  Six, plus four slices of cheese.",
+    "**B**  So we need two more slices of bread. Have we got any fruit or juice?",
+    "**A**  Two apples and no juice. I can bring cups.",
+    "**B**  I’ll get two apples, four small cartons of juice and the extra bread."
    ]
   },
   {
    "id": "sp-task",
    "stage": "speak",
    "type": "speak",
-   "title": "One shopping list for six friends",
+   "title": "A last-minute guest",
    "icon": "🎯",
-   "task": "You are planning a meal for six friends. Choose a dish, check your kitchens and agree on one shopping list. Have you forgotten anything?",
+   "task": "Plan a meal for three friends. A fourth person calls. Change the shopping list together.",
    "steps": [
-    "Choose a dish. Say what you need for it: “We need some … and a …”.",
-    "Ask about your partner’s kitchen: “Have you got any …?” Your partner decides what is there.",
-    "Write a list of five things to buy. Read it to another pair. Can they guess your dish?"
+    "Agree on a dish and one portion per person.",
+    "Ask about two countable foods and two uncountable foods.",
+    "Add the fourth person. Compare what you have with what you need.",
+    "Agree on quantities and divide the jobs."
    ],
    "useful": [
-    "Have we got any",
-    "We’ve got some",
-    "We haven’t got any",
-    "We need some",
-    "Let’s buy",
-    "Would you like some"
+    "Is there any …?",
+    "Are there any …?",
+    "We have some …",
+    "We still need …",
+    "I’ll bring …"
    ],
    "timer": 150,
    "record": true,
    "rubric": true,
    "model": [
-    "**A:** Let’s make fried noodles. We need some noodles, some vegetables and some eggs.",
-    "**B:** Good idea. Have you got any noodles at home?",
-    "**A:** No, I haven’t got any, but I’ve got some eggs. What have you got?",
-    "**B:** I’ve got an onion and three carrots. Have we got any soy sauce?",
-    "**A:** Yes, there’s some in my kitchen. What about drinks?",
-    "**B:** We haven’t got any. Let’s buy some orange juice and some ice.",
-    "**A:** Would you like some fruit, too?",
-    "**B:** Yes, please! Let’s buy a big watermelon.",
-    "**A:** So we need some noodles, some juice, some ice and a watermelon."
+    "**A**  Let’s make fruit bowls. Are there any bananas?",
+    "**B**  Yes, three. Is there any yoghurt?",
+    "**A**  There’s enough for four bowls. Linh is coming too.",
+    "**B**  Then we need one more banana. What about apples?",
+    "**A**  We have four, but we don’t have any juice.",
+    "**B**  I’ll buy a banana and a bottle of juice. Can you wash the apples?",
+    "**A**  Of course. I’ll get four bowls too."
    ]
   },
   {
@@ -1625,93 +1464,93 @@ window.A2_UNITS[22] = {
    "stage": "write",
    "type": "read",
    "title": "Read like a writer",
-   "lead": "Read the model paragraph. Find the topic sentence, the details and the closing sentence.",
+   "tag": "Writing · model paragraph",
+   "textIcon": "📝",
    "textTitle": "A meal I like to make for friends",
-   "textIcon": "🍛",
-   "numbered": false,
+   "lead": "Read the model. Find the opening idea, supporting details and closing thought.",
    "text": [
-    "The meal I like to make for friends is chicken curry. It’s cheap, and everybody loves it. I need some chicken, two big potatoes, three carrots, an onion and some coconut milk. First, I fry the chicken with the onion and some curry powder. Then I add the vegetables and the milk, and I cook everything slowly for forty minutes. We eat the curry with warm bread. There isn’t much room in my kitchen, but there’s always some food for one more friend!"
+    "I like making egg sandwiches when my friends come over for lunch. For four people, I need four eggs, eight slices of bread and some cucumber. First, I boil the eggs and let them cool. Then I cut them into small pieces and mix them with a little salt. I put the mixture and some thin cucumber slices between the pieces of bread. My friends love these sandwiches because they are fresh and easy to eat outside."
    ],
    "items": [
     {
      "q": "Which meal does the writer make?",
      "o": [
-      "Chicken curry",
-      "Potato soup",
-      "Fried noodles"
+      "Egg sandwiches",
+      "Vegetable soup",
+      "Fruit salad"
      ],
-     "a": "Chicken curry",
-     "ev": "The meal I like to make for friends is chicken curry."
+     "a": "Egg sandwiches",
+     "ev": "I like making egg sandwiches when my friends come over for lunch."
     },
     {
-     "q": "What does the writer cook first?",
+     "q": "How much bread is needed?",
      "o": [
-      "The chicken and the onion",
-      "The potatoes",
-      "The coconut milk"
+      "Eight slices",
+      "Four slices",
+      "Two slices"
      ],
-     "a": "The chicken and the onion",
-     "ev": "First, I fry the chicken with the onion and some curry powder."
+     "a": "Eight slices",
+     "ev": "For four people, I need four eggs, eight slices of bread and some cucumber."
     },
     {
-     "q": "What do the friends eat with it?",
+     "q": "What happens after the eggs cool?",
      "o": [
-      "Bread",
-      "Rice",
-      "Noodles"
+      "They are cut up.",
+      "They are boiled again.",
+      "They are washed."
      ],
-     "a": "Bread",
-     "ev": "We eat the curry with warm bread."
+     "a": "They are cut up.",
+     "ev": "First, I boil the eggs and let them cool. Then I cut them into small pieces and mix them with a little salt."
     },
     {
-     "q": "What does the closing sentence tell us?",
+     "q": "Why are the sandwiches popular?",
      "o": [
-      "Friends are always welcome",
-      "The kitchen is very big",
-      "There is no food left"
+      "They are good for eating outdoors.",
+      "They are sweet.",
+      "They cost a lot."
      ],
-     "a": "Friends are always welcome",
-     "ev": "There isn’t much room in my kitchen, but there’s always some food for one more friend!"
+     "a": "They are good for eating outdoors.",
+     "ev": "My friends love these sandwiches because they are fresh and easy to eat outside."
     }
-   ]
+   ],
+   "numbered": false
   },
   {
    "id": "w-task",
    "stage": "write",
    "type": "write",
-   "title": "Write about a meal for friends",
-   "task": "Write **one short paragraph** (**70–90 words**) about **a meal you like to make for friends**. Say what you need and how you make it.",
+   "title": "A meal I like to make for friends",
+   "task": "Write **one short paragraph** (**70–90 words**) about **a meal I like to make for friends**. Explain how you make one meal for your friends.",
    "plan": [
-    "**Topic sentence:** name the meal. *The meal I like to make for friends is …*",
-    "**What you need:** name five or six things. *I need some …, two … and a …*",
-    "**How you make it:** give the steps in order. *First, … Then …*",
-    "**Closing sentence:** say something about your friends or your kitchen."
+    "**Topic sentence:** Name the dish and the occasion.",
+    "List the main ingredients with amounts.",
+    "Explain two or three steps in order.",
+    "**Closing sentence:** Say why your friends enjoy it."
    ],
    "checklist": [
-    "My first sentence names the meal.",
-    "I used some with uncountable nouns and plural nouns.",
-    "I used a, an or a number with countable nouns.",
-    "I put the steps in the right order.",
+    "My first sentence introduces the topic.",
+    "I included countable and uncountable nouns.",
+    "I checked quantities and singular or plural verbs.",
     "I wrote one paragraph with 70–90 words."
    ],
    "min": 70,
    "max": 90,
+   "draft": true,
    "model": [
     "A meal I like to make for friends",
-    "The meal I like to make for friends is chicken curry. It’s cheap, and everybody loves it. I need some chicken, two big potatoes, three carrots, an onion and some coconut milk. First, I fry the chicken with the onion and some curry powder. Then I add the vegetables and the milk, and I cook everything slowly for forty minutes. We eat the curry with warm bread. There isn’t much room in my kitchen, but there’s always some food for one more friend!"
-   ],
-   "draft": true
+    "I like making egg sandwiches when my friends come over for lunch. For four people, I need four eggs, eight slices of bread and some cucumber. First, I boil the eggs and let them cool. Then I cut them into small pieces and mix them with a little salt. I put the mixture and some thin cucumber slices between the pieces of bread. My friends love these sandwiches because they are fresh and easy to eat outside."
+   ]
   },
   {
    "id": "u-check",
    "stage": "review",
    "type": "practice",
    "title": "Quick check",
-   "lead": "Choose the best answer. Explain two answers to a partner.",
+   "lead": "Choose the best answer. Explain two choices to a partner.",
    "cols": true,
    "items": [
     {
-     "q": "There ___ some cheese on the table. Help yourself!",
+     "q": "There ___ some rice in the bowl.",
      "o": [
       "is",
       "are",
@@ -1720,7 +1559,7 @@ window.A2_UNITS[22] = {
      "a": "is"
     },
     {
-     "q": "Have you got ___ brothers or sisters?",
+     "q": "Are there ___ clean spoons in the drawer?",
      "o": [
       "any",
       "a",
@@ -1729,76 +1568,76 @@ window.A2_UNITS[22] = {
      "a": "any"
     },
     {
-     "q": "I need ___ new pair of gloves for the winter.",
+     "q": "We haven’t got ___ milk left.",
      "o": [
-      "a",
       "any",
-      "some"
+      "a",
+      "an"
      ],
-     "a": "a"
+     "a": "any"
     },
     {
-     "q": "Your hair ___ wet. Would you like a towel?",
+     "q": "Please buy a ___ of bread.",
      "o": [
-      "is",
-      "are",
-      "be"
+      "loaf",
+      "cup",
+      "tin"
      ],
-     "a": "is"
+     "a": "loaf"
     },
     {
-     "q": "Where ___ my sunglasses? I can’t find them.",
+     "q": "My new jeans ___ blue.",
      "o": [
       "are",
       "is",
-      "be"
+      "has"
      ],
      "a": "are"
     },
     {
-     "q": "We can’t take the table in this car. There isn’t enough ___.",
+     "q": "There’s ___ apple on the plate.",
+     "o": [
+      "an",
+      "a",
+      "some"
+     ],
+     "a": "an"
+    },
+    {
+     "q": "The news ___ good today.",
+     "o": [
+      "is",
+      "are",
+      "were"
+     ],
+     "a": "is"
+    },
+    {
+     "q": "How many ___ do we need for the cake?",
+     "o": [
+      "eggs",
+      "milk",
+      "butter"
+     ],
+     "a": "eggs"
+    },
+    {
+     "q": "We need three ___ of cheese.",
+     "o": [
+      "slices",
+      "slice",
+      "cheeses"
+     ],
+     "a": "slices"
+    },
+    {
+     "q": "There isn’t enough ___ for another chair.",
      "o": [
       "room",
       "rooms",
       "a room"
      ],
      "a": "room"
-    },
-    {
-     "q": "Our teacher gave us ___ useful information about the trip.",
-     "o": [
-      "some",
-      "an",
-      "a"
-     ],
-     "a": "some"
-    },
-    {
-     "q": "There aren’t ___ buses on Sunday evenings.",
-     "o": [
-      "any",
-      "some",
-      "a"
-     ],
-     "a": "any"
-    },
-    {
-     "q": "The food at the wedding ___ delicious.",
-     "o": [
-      "was",
-      "were",
-      "are"
-     ],
-     "a": "was"
-    },
-    {
-     "q": "I’ve been to Đà Nẵng three ___.",
-     "o": [
-      "times",
-      "time",
-      "a time"
-     ],
-     "a": "times"
     }
    ]
   },
@@ -1806,14 +1645,14 @@ window.A2_UNITS[22] = {
    "id": "u-wrap",
    "stage": "review",
    "type": "wrap",
-   "title": "Ready to move on?",
+   "title": "What can you do now?",
    "cando": [
-    "use countable and uncountable nouns with the correct verb.",
-    "use some and any to talk about food.",
-    "plan what to buy and cook for friends.",
+    "sort food and everyday nouns by meaning and number.",
+    "check what is in the kitchen using some and any.",
+    "agree on a meal and a shopping list for friends.",
     "write a short paragraph about a meal I like to make for friends."
    ],
-   "extra": "Open your fridge at home. Say five things that are there and two things that are not: “There’s some …”, “There aren’t any …”."
+   "extra": "Say what you have in the kitchen and what you still need for dinner. Then complete the six homework parts."
   }
  ]
 };

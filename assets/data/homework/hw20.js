@@ -4,192 +4,123 @@ window.A2_HOMEWORK[20] = {
  "title": "Finding the right place",
  "unitTitle": "Grammar · Articles",
  "heading": "Unit 20 ==homework==",
- "intro": "Complete all six parts. Check your answers in Parts 1–4, send your writing in Part 5 and record your voice in Part 6.",
+ "intro": "Check Parts 1–4. Then write one paragraph and record your voice note.",
  "audio": {
   "hw": {
-   "src": "https://elllo.org/Audio/1ME-A2BEG/A2-027-ROCiO-WHAT-IS-NEAR-YOUR-HOUSE.mp3",
-   "page": "https://elllo.org/video/A2BEG/A2-027-ROCiO-WHAT-IS-NEAR-YOUR-HOUSE.htm",
-   "length": "1:06",
-   "title": "What is near your house?",
-   "level": "A2",
-   "provider": "ELLLO One Minute English A2-027",
-   "speakers": "Rocio"
+   "src": "https://elllo.org/Audio/SoundGrammar/A1-Audio4x/A1-21-1-There-is-There-are.mp3",
+   "page": "https://elllo.org/book/A1/A1-21-There-is-There-are.html",
+   "length": "0:22",
+   "title": "Inside the hotel",
+   "level": "A1",
+   "provider": "ELLLO Sound Grammar A1-21 · Conversation 1",
+   "speakers": "A man and a woman"
   },
   "hw2": {
-   "src": "https://elllo.org/Audio/SoundGrammar/A1-Audio4x/A1-21-2-There-is-There-are.mp3",
-   "page": "https://elllo.org/book/A1/A1-21-There-is-There-are.html",
-   "length": "0:29",
-   "title": "A town with parks",
-   "level": "A1",
-   "provider": "ELLLO Sound Grammar A1-21 · Conversation 2",
+   "src": "https://elllo.org/Audio/SoundGrammar/A2-Audio4x/A2-23-1-Much-Many-Town.mp3",
+   "page": "https://elllo.org/book/A2/A2-23-Much-Many.html",
+   "length": "0:26",
+   "title": "A town to live in",
+   "level": "A2",
+   "provider": "ELLLO Sound Grammar A2-23 · Conversation 1",
    "speakers": "A man and a woman"
   }
  },
  "parts": [
   {
    "id": "forms",
-   "title": "A, an, the or no article?",
-   "icon": "📝",
-   "instructions": "Write **a**, **an** or **the**. If there is no article, write a dash (**–**) or **x**.",
+   "title": "First mention and sound",
+   "icon": "📚",
+   "instructions": "Choose the best answer.",
    "cols": true,
    "items": [
     {
-     "q": "My aunt is ___ architect in Huế.",
+     "q": "What {a|an} unusual roof!",
      "a": "an"
     },
     {
-     "q": "___ Nile is a very long river.",
-     "a": "The"
-    },
-    {
-     "q": "We had ___ great time at the beach.",
+     "q": "I need {an|a} map of your neighbourhood.",
      "a": "a"
     },
     {
-     "q": "Does your cousin speak ___ Korean?",
-     "a": [
-      "–",
-      "-",
-      "—",
-      "x",
-      "/",
-      "0",
-      "ø"
-     ],
-     "show": "– (no article)"
-    },
-    {
-     "q": "There’s a cat in our garden. ___ cat is asleep under a chair.",
-     "a": "The"
-    },
-    {
-     "q": "My uncle is in ___ police.",
-     "a": "the"
-    },
-    {
-     "q": "They live on ___ Pine Street.",
-     "a": [
-      "–",
-      "-",
-      "—",
-      "x",
-      "/",
-      "0",
-      "ø"
-     ],
-     "show": "– (no article)"
-    },
-    {
-     "q": "I waited for ___ hour, but nobody came.",
+     "q": "It’s {a|an} easy walk from the station.",
      "a": "an"
     },
     {
-     "q": "Is there ___ university in your town?",
+     "q": "I met {a|an} European visitor yesterday.",
      "a": "a"
     },
     {
-     "q": "___ Dutch ride their bikes everywhere.",
-     "a": "The",
-     "why": "Nói về cả dân tộc: **the Dutch** (người Hà Lan)."
+     "q": "We had {a|an} excellent meal.",
+     "a": "an"
+    },
+    {
+     "q": "There is {an|a} hotel on the hill.",
+     "a": "a"
+    },
+    {
+     "q": "He has {an|a} very old bicycle.",
+     "a": "a"
+    },
+    {
+     "q": "She is {a|an} honest guide.",
+     "a": "an"
+    },
+    {
+     "q": "What {an|a} interesting place to stop!",
+     "a": "an"
+    },
+    {
+     "q": "He wants to be {a|an} engineer.",
+     "a": "an"
     }
    ]
   },
   {
    "id": "grammar",
-   "title": "Choose the right words",
-   "icon": "📚",
-   "instructions": "Choose the best answer for each sentence.",
+   "title": "Names and places",
+   "icon": "🧩",
+   "instructions": "Choose the best answer. A dash means no article.",
    "cols": true,
    "items": [
     {
-     "q": "My parents met in ___.",
-     "o": [
-      "the United Kingdom",
-      "United Kingdom",
-      "a United Kingdom"
-     ],
-     "a": "the United Kingdom"
+     "q": "We spent a week in {the|–} Singapore.",
+     "a": "–"
     },
     {
-     "q": "Their ship sailed across ___.",
-     "o": [
-      "the Pacific",
-      "Pacific",
-      "a Pacific"
-     ],
-     "a": "the Pacific"
+     "q": "I bought a map. {A|The} map was out of date.",
+     "a": "The"
     },
     {
-     "q": "My teacher climbed ___ last summer.",
-     "o": [
-      "Mount Fuji",
-      "the Mount Fuji",
-      "a Mount Fuji"
-     ],
-     "a": "Mount Fuji"
+     "q": "They went sailing on {the|–} Pacific Ocean.",
+     "a": "the"
     },
     {
-     "q": "My brother wants to be ___.",
-     "o": [
-      "a pilot",
-      "pilot",
-      "the pilot"
-     ],
-     "a": "a pilot"
+     "q": "Is that {the|–} Oxford Street?",
+     "a": "–"
     },
     {
-     "q": "I love ___. I eat them every day.",
-     "o": [
-      "bananas",
-      "the bananas",
-      "a bananas"
-     ],
-     "a": "bananas"
+     "q": "We stopped at {the|–} Lake Como.",
+     "a": "–"
     },
     {
-     "q": "Look at ___! It’s so bright tonight.",
-     "o": [
-      "the moon",
-      "a moon",
-      "moon"
-     ],
-     "a": "the moon"
+     "q": "Did you see {a|the} first house on the right?",
+     "a": "the"
     },
     {
-     "q": "We had soup and a sandwich. ___ was too salty.",
-     "o": [
-      "The soup",
-      "A soup",
-      "Soup"
-     ],
-     "a": "The soup"
+     "q": "We flew to {the|–} Netherlands.",
+     "a": "the"
     },
     {
-     "q": "___ is the largest continent in the world.",
-     "o": [
-      "Asia",
-      "The Asia",
-      "An Asia"
-     ],
-     "a": "Asia"
+     "q": "She speaks {a|–} English at work.",
+     "a": "–"
     },
     {
-     "q": "Trang bought ___ for her interview.",
-     "o": [
-      "an expensive jacket",
-      "a expensive jacket",
-      "expensive jacket"
-     ],
-     "a": "an expensive jacket"
+     "q": "He joined {a|the} police after university.",
+     "a": "the"
     },
     {
-     "q": "We stayed on ___ for a week.",
-     "o": [
-      "Phú Quốc",
-      "the Phú Quốc",
-      "a Phú Quốc"
-     ],
-     "a": "Phú Quốc"
+     "q": "What can you see in {a|the} sky above us?",
+     "a": "the"
     }
    ]
   },
@@ -197,78 +128,84 @@ window.A2_HOMEWORK[20] = {
    "id": "listening",
    "title": "Listening",
    "icon": "🎧",
-   "instructions": "Listen twice to each clip. Answer 1–4 for the first clip and 5–8 for the second.",
+   "instructions": "Listen twice. Questions 1–4 are about the first recording and 5–8 are about the second.",
    "audio": [
     "hw",
     "hw2"
    ],
-   "glossary": "groceries (đồ ăn, hàng tạp hoá), peaceful (yên bình), nature (thiên nhiên), recommend (gợi ý, giới thiệu), huge (rất to), parking lot (bãi đỗ xe, tiếng Anh Mỹ)",
+   "glossary": "gym (phòng tập), roof (sân thượng, mái nhà), changing room (phòng thay đồ), restroom (nhà vệ sinh), a few (một vài)",
    "items": [
     {
-     "q": "What does Rocio do in the park in the afternoons?",
+     "q": "Where is the gym?",
      "o": [
-      "Walks the dog",
-      "Plays football",
-      "Buys groceries"
+      "On the first floor",
+      "On the roof",
+      "In the basement"
      ],
-     "a": "Walks the dog"
+     "a": "On the first floor"
     },
     {
-     "q": "The supermarket is about ___ minutes away.",
-     "a": [
-      "five",
-      "5"
-     ]
-    },
-    {
-     "q": "Which place smells amazing?",
+     "q": "What is on the roof?",
      "o": [
-      "The bakery",
-      "The supermarket",
-      "The park"
+      "A pool",
+      "A café",
+      "A garden"
      ],
-     "a": "The bakery"
+     "a": "A pool"
     },
     {
-     "q": "What is Rocio’s neighbourhood like?",
+     "q": "What does the man ask about last?",
      "o": [
-      "Quiet",
-      "Noisy",
-      "Expensive"
+      "A changing room",
+      "A towel",
+      "A restaurant"
      ],
-     "a": "Quiet"
+     "a": "A changing room"
     },
     {
-     "q": "The town has a mall, a ___ and a few parks.",
-     "a": "cinema"
-    },
-    {
-     "q": "What does the man love?",
+     "q": "What is available near the pool?",
      "o": [
-      "Nature",
-      "Films",
-      "Shopping"
+      "A restroom",
+      "A changing room",
+      "A kitchen"
      ],
-     "a": "Nature"
+     "a": "A restroom"
     },
     {
-     "q": "What is there in Central City Park?",
+     "q": "What is the man’s first question about in the second conversation?",
      "o": [
-      "A huge garden",
-      "A small zoo",
-      "A swimming pool"
+      "Life in the town",
+      "The price of a house",
+      "Travel to school"
      ],
-     "a": "A huge garden"
+     "a": "Life in the town"
     },
     {
-     "q": "Visitors to the park can’t park their cars nearby.",
-     "a": "False",
+     "q": "Which places does the woman praise together?",
      "o": [
-      "True",
-      "False"
+      "Parks and restaurants",
+      "Hotels and banks",
+      "Shops and cinemas"
      ],
-     "fixed": true,
-     "why": "The woman says **there’s a huge parking lot across the street**."
+     "a": "Parks and restaurants"
+    },
+    {
+     "q": "What does the man like to do in cafés?",
+     "o": [
+      "Study",
+      "Work as a waiter",
+      "Meet his customers"
+     ],
+     "a": "Study"
+    },
+    {
+     "q": "What does she think of the local cafés?",
+     "o": [
+      "They aren’t very good.",
+      "They are all excellent.",
+      "There are none."
+     ],
+     "a": "They aren’t very good."
     }
    ]
   },
@@ -278,112 +215,112 @@ window.A2_HOMEWORK[20] = {
    "icon": "📖",
    "instructions": "Choose True if the text agrees, False if it says the opposite or Not given if there is not enough information.",
    "text": {
-    "title": "No street names? No problem!",
-    "icon": "🗺️",
+    "title": "Meet me at the old cinema",
+    "icon": "📖",
     "paragraphs": [
-     "How do you explain where you live? In many countries, you give a house number and the name of a street. But what do you do in a place where the streets have no names, or where nobody uses them?",
-     "In Costa Rica, people often use a building, a shop or a tree. An address might be “two hundred metres south of the church, the white house”. One famous address near the capital uses an old fig tree. The old tree isn’t there now, but people still use it when they give directions!",
-     "Japan has a different system. Most small streets don’t have names. Instead, a town is divided into blocks, and each block has a number. Each building in the block has a number, too. In many areas, the numbers show which building was built first, so number 2 might be a long way from number 3. Visitors often get lost, but there is usually a small police station near the train station. The officers there have detailed maps, and they help people who can’t find an address.",
-     "Phones have made life easier, but they aren’t perfect. A phone can take you to the right street and the wrong door. So the next time you invite a friend, don’t just send an address. Add something your friend can see, hear or smell, such as a red gate, a noisy dog or a bakery on the corner."
+     "Our town has two buildings that people call the old cinema. The first one, on Station Road, stopped showing films fifteen years ago. Today it is a library, although the word CINEMA is still painted above the door.",
+     "The other building is beside the river. It became an indoor market when a larger cinema opened near the station. On my first morning as a walking tour guide, I asked six visitors to meet me outside the old cinema. I waited beside the river, but only two people arrived. The others were waiting at the library. Luckily, one of them had my phone number.",
+     "We agreed to meet halfway, at a small bridge with a red clock. From there it took us less than five minutes to reach the market.",
+     "Now I send a photo and the name of the street before every walk. I also ask visitors to tell me what they can see when they arrive. Since I started doing this, nobody has missed the beginning of a tour."
     ]
    },
    "items": [
     {
-     "q": "In Costa Rica, a church can be part of an address.",
-     "a": "True",
+     "q": "The building on Station Road is still used to show films.",
      "o": [
       "True",
       "False",
       "Not given"
      ],
-     "fixed": true,
-     "ev": "An address might be “two hundred metres south of the church, the white house”."
-    },
-    {
-     "q": "Visitors can still see the old fig tree.",
      "a": "False",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
      "fixed": true,
-     "ev": "The old tree isn’t there now, but people still use it when they give directions!"
+     "ev": "Our town has two buildings that people call the old cinema. The first one, on Station Road, stopped showing films fifteen years ago. Today it is a library, although the word CINEMA is still painted above the door."
     },
     {
-     "q": "Costa Rica has more visitors than Japan.",
-     "a": "Not given",
+     "q": "The library opens every Sunday.",
      "o": [
       "True",
       "False",
       "Not given"
      ],
+     "a": "Not given",
      "fixed": true
     },
     {
-     "q": "In Japan, most small streets have a name.",
+     "q": "Visitors can now shop in the building by the river.",
+     "o": [
+      "True",
+      "False",
+      "Not given"
+     ],
+     "a": "True",
+     "fixed": true,
+     "ev": "The other building is beside the river. It became an indoor market when a larger cinema opened near the station."
+    },
+    {
+     "q": "Four people were missing from the riverside meeting point.",
+     "o": [
+      "True",
+      "False",
+      "Not given"
+     ],
+     "a": "True",
+     "fixed": true,
+     "ev": "On my first morning as a walking tour guide, I asked six visitors to meet me outside the old cinema. I waited beside the river, but only two people arrived."
+    },
+    {
+     "q": "The guide had to find the visitors without any phone contact.",
+     "o": [
+      "True",
+      "False",
+      "Not given"
+     ],
      "a": "False",
+     "fixed": true,
+     "ev": "The others were waiting at the library. Luckily, one of them had my phone number."
+    },
+    {
+     "q": "The walk from the bridge to the market took more than ten minutes.",
      "o": [
       "True",
       "False",
       "Not given"
      ],
+     "a": "False",
      "fixed": true,
-     "ev": "Most small streets don’t have names."
+     "ev": "We agreed to meet halfway, at a small bridge with a red clock. From there it took us less than five minutes to reach the market."
     },
     {
-     "q": "In many parts of Japan, building number 2 is older than building number 3.",
-     "a": "True",
+     "q": "The visitors bought souvenirs at the market.",
      "o": [
       "True",
       "False",
       "Not given"
      ],
-     "fixed": true,
-     "ev": "In many areas, the numbers show which building was built first, so number 2 might be a long way from number 3."
-    },
-    {
-     "q": "Japanese police officers can help people who are lost.",
-     "a": "True",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
-     "fixed": true,
-     "ev": "The officers there have detailed maps, and they help people who can’t find an address."
-    },
-    {
-     "q": "The police officers all speak English.",
      "a": "Not given",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
      "fixed": true
     },
     {
-     "q": "A phone always takes you to the right door.",
-     "a": "False",
+     "q": "Visitors are asked to describe their surroundings.",
      "o": [
       "True",
       "False",
       "Not given"
      ],
+     "a": "True",
      "fixed": true,
-     "ev": "A phone can take you to the right street and the wrong door."
+     "ev": "Now I send a photo and the name of the street before every walk. I also ask visitors to tell me what they can see when they arrive."
     },
     {
-     "q": "The writer thinks you should describe something near your home.",
-     "a": "True",
+     "q": "Everyone has been on time for the start since the change.",
      "o": [
       "True",
       "False",
       "Not given"
      ],
+     "a": "True",
      "fixed": true,
-     "ev": "Add something your friend can see, hear or smell, such as a red gate, a noisy dog or a bakery on the corner."
+     "ev": "Since I started doing this, nobody has missed the beginning of a tour."
     }
    ]
   },
@@ -391,45 +328,43 @@ window.A2_HOMEWORK[20] = {
    "id": "writing",
    "title": "Writing",
    "icon": "✍️",
-   "instructions": "Write 80–100 words. Follow the plan and check your work.",
+   "instructions": "Plan your ideas, write one paragraph and check the word count.",
    "auto": false,
    "type": "writing",
-   "task": "Write **one short paragraph** (**80–100 words**) about **the way from your home to school**. Describe the places you pass.",
+   "task": "Write **one short paragraph** (**80–100 words**) about **the best meeting point near my school**. Help a new student find a meeting point without getting lost.",
    "plan": [
-    "**Topic sentence:** say how you go to school and how long it takes.",
-    "**The start:** say where you live and what is near your home.",
-    "**The way:** describe three places in order. *First, I pass a … The … is …*",
-    "**A detail:** say what you can see, hear or smell.",
-    "**Closing sentence:** say what you like about the way to school."
+    "**Topic sentence:** Identify the place and who uses it.",
+    "Describe a route from the school gate.",
+    "Give a detail that distinguishes it from a similar place.",
+    "**Closing sentence:** Explain why it is easy to meet there."
+   ],
+   "checklist": [
+    "My first sentence introduces the topic.",
+    "I used articles for new and familiar places.",
+    "I checked the street names and directions.",
+    "I wrote one paragraph with 80–100 words."
    ],
    "min": 80,
-   "max": 100,
-   "checklist": [
-    "My first sentence gives the topic.",
-    "I used a or an when I named a place for the first time.",
-    "I used the when I wrote about the same place again.",
-    "I used next to, opposite or between.",
-    "I wrote one paragraph with 80–100 words."
-   ]
+   "max": 100
   },
   {
    "id": "speaking",
    "title": "Speaking (voice note)",
    "icon": "🎙️",
-   "instructions": "Record yourself for about one minute. Listen, then send your recording to your teacher.",
+   "instructions": "Record yourself for about one minute. Listen again, then send your recording to your teacher.",
    "auto": false,
    "type": "speaking",
-   "task": "A visitor is standing outside your school and wants to eat something good. Give directions to a place you like.",
+   "task": "Give a visitor spoken directions from a bus stop to a place you know.",
    "prompts": [
-    "What kind of place is it?",
-    "Which way should the visitor go first?",
-    "What will the visitor see on the way?",
-    "How long does it take?"
+    "What is the starting point?",
+    "Which landmarks will the visitor pass?",
+    "Where should the visitor turn?",
+    "How can the visitor recognise the right entrance?"
    ],
    "checklist": [
-    "I used a or an for new places.",
-    "I gave at least three directions.",
-    "I said how long it takes."
+    "I named two landmarks and made the route clear.",
+    "I used a or an and then the when I mentioned the same place again.",
+    "I spoke for about one minute."
    ]
   }
  ]

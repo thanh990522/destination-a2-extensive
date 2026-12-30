@@ -6,13 +6,22 @@ window.A2_UNITS[21] = {
  "focus": "Customs and traditions",
  "book": "Destination A2 · Unit 21 · pages 84–87",
  "goals": [
-  "Talk about festivals, parties and customs.",
-  "Understand when and how people celebrate.",
-  "Explain a celebration to a visitor.",
+  "Name the people, objects and actions at a celebration.",
+  "Compare two traditions and find details in an invitation.",
+  "Explain a custom to a visitor and help them join in.",
   "Write a short paragraph about a celebration I love."
  ],
  "audio": {
   "a1": {
+   "src": "https://elllo.org/Audio/1ME-1451/1475-Ty-Kathy-Christmas.mp3",
+   "page": "https://elllo.org/video/1451/1475-Ty-Kathy-Christmas.html",
+   "length": "1:13",
+   "title": "Christmas in Viet Nam",
+   "level": "B1",
+   "provider": "ELLLO One Minute English 1475",
+   "speakers": "Ty and Kathy"
+  },
+  "a2": {
    "src": "https://elllo.org/Audio/1ME-A2BEG/A2-043-ELISE-MONTHS.mp3",
    "page": "https://elllo.org/video/A2BEG/A2-043-ELISE-MONTHS.htm",
    "length": "1:27",
@@ -20,15 +29,6 @@ window.A2_UNITS[21] = {
    "level": "A2",
    "provider": "ELLLO One Minute English A2-043",
    "speakers": "Elise"
-  },
-  "a2": {
-   "src": "https://elllo.org/Audio/A0901/936-Santi-Chinese.mp3",
-   "page": "https://elllo.org/english/0901/T936-Santi-Chinese.htm",
-   "length": "2:23",
-   "title": "New Year with Santi",
-   "level": "B1",
-   "provider": "ELLLO Views #936",
-   "speakers": "Todd and Santi"
   }
  },
  "stages": [
@@ -37,84 +37,84 @@ window.A2_UNITS[21] = {
    "skill": "start",
    "icon": "👋",
    "name": "Welcome",
-   "caption": "What do you celebrate?"
+   "caption": "Which tradition would you share?"
   },
   {
    "id": "nouns",
    "skill": "vocab",
    "icon": "🎪",
    "name": "Nouns",
-   "caption": "Events, party things, sounds and feelings → exercises A and B."
+   "caption": "People, places, objects and feelings · A–B."
   },
   {
    "id": "verbs",
    "skill": "vocab",
-   "icon": "🥳",
+   "icon": "🎬",
    "name": "Verbs and phrasal verbs",
-   "caption": "Before, during and after a party → exercises C, D and E."
+   "caption": "Plan the event and describe what happened · C–E."
   },
   {
    "id": "phrases",
    "skill": "vocab",
-   "icon": "📚",
+   "icon": "💬",
    "name": "Phrases",
-   "caption": "Party phrases and useful phrases → exercises F and G."
+   "caption": "Invite people and tell the story · F–G."
   },
   {
    "id": "adj",
    "skill": "vocab",
-   "icon": "💡",
+   "icon": "🎨",
    "name": "Adjectives and adverbs",
-   "caption": "Describe customs → exercise H."
+   "caption": "Describe an atmosphere or movement · H."
   },
   {
    "id": "wf",
    "skill": "vocab",
    "icon": "🧩",
    "name": "Word formation",
-   "caption": "Learn the word families, then complete exercises I and J."
+   "caption": "Choose the word family and form · I–J."
   },
   {
    "id": "l1",
    "skill": "listening",
    "icon": "🎧",
    "name": "Listening 1",
-   "caption": "A year in Peru"
+   "caption": "Listen for the speakers’ own Christmas experiences."
   },
   {
    "id": "l2",
    "skill": "listening",
    "icon": "🎧",
    "name": "Listening 2",
-   "caption": "New Year with Santi"
+   "caption": "Listen to Elise and match celebrations to months."
   },
   {
    "id": "read",
    "skill": "reading",
    "icon": "📖",
    "name": "Reading",
-   "caption": "An invitation and a family tradition · Read for meaning, then find evidence."
+   "caption": "You’re invited to Lantern Night and a second story."
   },
   {
    "id": "speak",
    "skill": "speaking",
-   "icon": "🗣️",
+   "icon": "🎤",
    "name": "Speaking",
-   "caption": "Choose a celebration and explain it to a visitor."
+   "caption": "Help a guest join in"
   },
   {
    "id": "write",
    "skill": "writing",
    "icon": "✍️",
    "name": "Writing",
-   "caption": "A short paragraph: a celebration I love."
+   "caption": "A celebration I love"
   },
   {
    "id": "review",
    "skill": "review",
    "icon": "🏁",
-   "name": "Review",
-   "caption": "Check what you can do."
+   "name": "Finish",
+   "caption": "Quick check and self-assessment."
   }
  ],
  "cards": [
@@ -128,42 +128,42 @@ window.A2_UNITS[21] = {
    "id": "warm",
    "stage": "start",
    "type": "talk",
-   "title": "What do you celebrate?",
+   "title": "Which tradition would you share?",
    "tag": "Warm-up · speaking",
-   "lead": "Ask a partner. Give a full answer and ask one more question.",
+   "lead": "Ask a partner. Give a reason or an example, then ask a follow-up question.",
    "items": [
     {
-     "q": "What’s your favourite celebration?",
-     "frame": "My favourite celebration is ___ because ___.",
-     "model": "My favourite celebration is Tết because the whole family is together."
+     "q": "Which special day do you enjoy?",
+     "frame": "I love ___ because ___.",
+     "model": "I love Tết because I see my cousins."
     },
     {
-     "q": "What do people wear on that day?",
-     "frame": "People wear ___.",
-     "model": "People wear new clothes, and my grandmother wears an áo dài."
+     "q": "Who prepares the food?",
+     "frame": "___ usually prepares ___.",
+     "model": "My dad usually prepares the chicken."
     },
     {
-     "q": "What do you usually eat?",
-     "frame": "We usually eat ___.",
-     "model": "We usually eat sticky rice and chicken."
+     "q": "What do you do first?",
+     "frame": "As soon as we arrive, we ___.",
+     "model": "As soon as we arrive, we greet our grandparents."
     },
     {
-     "q": "Have you ever been to a parade?",
-     "frame": "Yes, I went to ___. / No, but I’d like to ___.",
-     "model": "Yes, I went to a flower parade in Đà Lạt."
+     "q": "Which custom would you show a visitor?",
+     "frame": "I’d show them how to ___.",
+     "model": "I’d show them how to wrap a rice cake."
     }
    ],
    "art": [
-    "🎊",
-    "🥁",
-    "🏮"
+    "🎉",
+    "🏮",
+    "🎭"
    ]
   },
   {
    "id": "n1",
    "stage": "nouns",
    "type": "words",
-   "title": "Fun ==places and events==",
+   "title": "Events in town",
    "tag": "Vocabulary",
    "words": [
     [
@@ -171,8 +171,8 @@ window.A2_UNITS[21] = {
      "circus",
      "/ˈsɜːkəs/",
      "noun",
-     "rạp xiếc, gánh xiếc",
-     "My cousin works in a **circus**."
+     "rạp xiếc, đoàn xiếc",
+     "We saw acrobats at the **circus**."
     ],
     [
      "🎡",
@@ -180,23 +180,23 @@ window.A2_UNITS[21] = {
      "/feə/",
      "noun",
      "hội chợ",
-     "We went on six rides at the **fair**."
+     "There are games at the village **fair**."
     ],
     [
-     "🎊",
+     "🎉",
      "festival",
      "/ˈfestɪvl/",
      "noun",
      "lễ hội",
-     "There’s a flower **festival** in our town."
+     "Our food **festival** lasts two days."
     ],
     [
      "🥁",
      "parade",
      "/pəˈreɪd/",
      "noun",
-     "cuộc diễu hành",
-     "The **parade** is coming down our street!"
+     "đoàn diễu hành",
+     "A band leads the **parade**."
     ],
     [
      "🎭",
@@ -204,15 +204,15 @@ window.A2_UNITS[21] = {
      "/ʃəʊ/",
      "noun",
      "buổi biểu diễn",
-     "The **show** starts at eight."
+     "The evening **show** starts at six."
     ],
     [
      "🏛️",
      "town hall",
      "/ˌtaʊn ˈhɔːl/",
      "noun",
-     "toà thị chính",
-     "The **town hall** is next to the library."
+     "tòa thị chính",
+     "Meet outside the **town hall**."
     ]
    ]
   },
@@ -220,7 +220,7 @@ window.A2_UNITS[21] = {
    "id": "n2",
    "stage": "nouns",
    "type": "words",
-   "title": "Things ==for a show or a party==",
+   "title": "What people bring and wear",
    "tag": "Vocabulary",
    "words": [
     [
@@ -228,32 +228,32 @@ window.A2_UNITS[21] = {
      "cardboard",
      "/ˈkɑːdbɔːd/",
      "noun",
-     "bìa cứng, giấy các-tông",
-     "We made a robot out of **cardboard**."
+     "bìa cứng",
+     "I made a crown from **cardboard**."
     ],
     [
-     "🦸",
+     "🎭",
      "costume",
      "/ˈkɒstjuːm/",
      "noun",
-     "trang phục hoá trang, trang phục biểu diễn",
-     "My sister wore a tiger **costume**."
+     "trang phục hóa trang",
+     "He wore a lion **costume**."
     ],
     [
-     "🎈",
+     "🎀",
      "decoration",
      "/ˌdekəˈreɪʃn/",
      "noun",
      "đồ trang trí",
-     "The paper stars are **decorations** for our classroom."
+     "Hang one **decoration** on each door."
     ],
     [
      "⚔️",
      "sword",
      "/sɔːd/",
      "noun",
-     "thanh kiếm (chữ w không đọc)",
-     "The dancer is holding a **sword**."
+     "thanh kiếm",
+     "The actor carried a toy **sword**."
     ],
     [
      "💎",
@@ -261,7 +261,7 @@ window.A2_UNITS[21] = {
      "/ˈtreʒə/",
      "noun",
      "kho báu",
-     "They found **treasure** under the old house."
+     "The map led us to the **treasure**."
     ]
    ]
   },
@@ -269,32 +269,16 @@ window.A2_UNITS[21] = {
    "id": "n3",
    "stage": "nouns",
    "type": "words",
-   "title": "Sounds ==and people==",
+   "title": "Who can you hear?",
    "tag": "Vocabulary",
    "words": [
     [
-     "🔊",
-     "noise",
-     "/nɔɪz/",
+     "📋",
+     "organiser",
+     "/ˈɔːɡənaɪzə/",
      "noun",
-     "tiếng ồn",
-     "What’s that strange **noise**?"
-    ],
-    [
-     "😱",
-     "scream",
-     "/skriːm/",
-     "noun",
-     "tiếng hét",
-     "I heard a **scream** and ran outside."
-    ],
-    [
-     "🎤",
-     "voice",
-     "/vɔɪs/",
-     "noun",
-     "giọng nói, giọng hát",
-     "Your **voice** sounds different on the phone."
+     "người tổ chức",
+     "Ask the **organiser** for a map."
     ],
     [
      "🎙️",
@@ -305,12 +289,28 @@ window.A2_UNITS[21] = {
      "The head teacher gave a short **speech**."
     ],
     [
-     "📋",
-     "organiser",
-     "/ˈɔːɡənaɪzə/",
+     "🗣️",
+     "voice",
+     "/vɔɪs/",
      "noun",
-     "người tổ chức",
-     "The **organisers** need more helpers."
+     "giọng nói",
+     "I recognised her **voice**."
+    ],
+    [
+     "🔊",
+     "noise",
+     "/nɔɪz/",
+     "noun",
+     "tiếng ồn",
+     "What was that loud **noise**?"
+    ],
+    [
+     "😱",
+     "scream",
+     "/skriːm/",
+     "noun",
+     "tiếng hét",
+     "I heard a **scream** from the ride."
     ]
    ]
   },
@@ -318,7 +318,7 @@ window.A2_UNITS[21] = {
    "id": "n4",
    "stage": "nouns",
    "type": "words",
-   "title": "Feelings, habits ==and reasons==",
+   "title": "How do you feel?",
    "tag": "Vocabulary",
    "words": [
     [
@@ -326,8 +326,16 @@ window.A2_UNITS[21] = {
      "fun",
      "/fʌn/",
      "noun",
-     "niềm vui, sự vui vẻ",
-     "The picnic was a lot of **fun**."
+     "niềm vui",
+     "We had great **fun**."
+    ],
+    [
+     "🔄",
+     "habit",
+     "/ˈhæbɪt/",
+     "noun",
+     "thói quen",
+     "Biting my nails is a bad **habit**."
     ],
     [
      "🙂",
@@ -335,15 +343,7 @@ window.A2_UNITS[21] = {
      "/muːd/",
      "noun",
      "tâm trạng",
-     "Grandpa is always in a good **mood**."
-    ],
-    [
-     "🔁",
-     "habit",
-     "/ˈhæbɪt/",
-     "noun",
-     "thói quen",
-     "Eating fruit every day is a good **habit**."
+     "I’m in a good **mood** today."
     ],
     [
      "💡",
@@ -351,7 +351,7 @@ window.A2_UNITS[21] = {
      "/ˈriːzn/",
      "noun",
      "lý do",
-     "What’s the **reason** for the party?"
+     "What’s the **reason** for the change?"
     ]
    ]
   },
@@ -362,56 +362,56 @@ window.A2_UNITS[21] = {
    "title": "Exercise ==A==",
    "book": "A",
    "page": 85,
-   "lead": "Circle the correct answer.",
    "tag": "Vocabulary · book",
+   "lead": "Choose one word on each line. Read each A–B exchange with a partner.",
    "cols": true,
    "items": [
     {
-     "q": "**1 A:** The carnival {parade|treasure} was well organised.",
+     "q": "1A · The carnival {parade|treasure} was well organised.",
      "a": "parade"
     },
     {
-     "q": "**1 B:** I loved the beautiful {costumes|habits} everyone wore.",
+     "q": "1B · I loved the beautiful {costumes|habits} everyone wore.",
      "a": "costumes"
     },
     {
-     "q": "**2 A:** Did the mayor make a {noise|speech} last night?",
+     "q": "2A · Did the mayor make a {noise|speech} last night?",
      "a": "speech"
     },
     {
-     "q": "**2 B:** Yes. Lots of people were at the town {hall|show} to listen to him.",
+     "q": "2B · Yes. Lots of people were at the town {hall|show} to listen to him.",
      "a": "hall"
     },
     {
-     "q": "**3 A:** Did you go to the {circus|scream} yesterday?",
+     "q": "3A · Did you go to the {circus|scream} yesterday?",
      "a": "circus"
     },
     {
-     "q": "**3 B:** Yes, it was great. We had a lot of {fun|fair} there.",
+     "q": "3B · Yes, it was great. We had a lot of {fun|fair} there.",
      "a": "fun"
     },
     {
-     "q": "**4 A:** Paul was in a very bad {habit|mood} today.",
+     "q": "4A · Paul was in a very bad {habit|mood} today.",
      "a": "mood"
     },
     {
-     "q": "**4 B:** Yes. It was because he wasn’t allowed to take part in the {show|treasure}.",
+     "q": "4B · Yes. It was because he wasn’t allowed to take part in the {show|treasure}.",
      "a": "show"
     },
     {
-     "q": "**5 A:** Is that a real Japanese {treasure|sword}?",
+     "q": "5A · Is that a real Japanese {treasure|sword}?",
      "a": "sword"
     },
     {
-     "q": "**5 B:** No. It’s made from {decoration|cardboard}.",
+     "q": "5B · No. It’s made from {decoration|cardboard}.",
      "a": "cardboard"
     },
     {
-     "q": "**6 A:** Why wasn’t the music {festival|costume} a success?",
+     "q": "6A · Why wasn’t the music {festival|costume} a success?",
      "a": "festival"
     },
     {
-     "q": "**6 B:** The {speech|reason} was that not many people knew about it.",
+     "q": "6B · The {speech|reason} was that not many people knew about it.",
      "a": "reason"
     }
    ]
@@ -423,19 +423,9 @@ window.A2_UNITS[21] = {
    "title": "Exercise ==B==",
    "book": "B",
    "page": 85,
-   "lead": "Fill in the gaps using the words given in the box.",
    "tag": "Vocabulary · book",
+   "lead": "Use each noun once.",
    "cols": true,
-   "bank": [
-    "decorations",
-    "fair",
-    "fun",
-    "habit",
-    "noise",
-    "organisers",
-    "treasure",
-    "voice"
-   ],
    "items": [
     {
      "q": "The ___ was found buried on an island.",
@@ -463,52 +453,65 @@ window.A2_UNITS[21] = {
     },
     {
      "q": "The ___ worked very hard to make the food festival a success.",
-     "a": "organisers"
+     "a": [
+      "organisers",
+      "organizers"
+     ]
     },
     {
      "q": "Chewing your nails is a very bad ___.",
      "a": "habit"
     }
+   ],
+   "bank": [
+    "decorations",
+    "fair",
+    "fun",
+    "habit",
+    "noise",
+    "organisers",
+    "treasure",
+    "voice"
    ]
   },
   {
    "id": "v1",
    "stage": "verbs",
    "type": "words",
-   "title": "Before ==and after== the party",
+   "title": "Before the event",
    "tag": "Vocabulary",
    "words": [
     [
-     "🗂️",
-     "organise",
-     "/ˈɔːɡənaɪz/",
-     "verb",
-     "tổ chức",
-     "We’re **organising** a party for our teacher."
-    ],
-    [
-     "💌",
+     "📩",
      "invite",
      "/ɪnˈvaɪt/",
      "verb",
      "mời",
-     "Let’s **invite** the new student."
+     "Let’s **invite** the neighbours."
     ],
     [
-     "🍳",
+     "📋",
+     "organise",
+     "/ˈɔːɡənaɪz/",
+     "verb",
+     "tổ chức",
+     "We **organise** a fair every May."
+    ],
+    [
+     "🍱",
      "prepare",
      "/prɪˈpeə/",
      "verb",
      "chuẩn bị",
-     "Dad is **preparing** lunch for ten people."
+     "Can you **prepare** the snacks?"
     ],
     [
      "🏆",
      "judge",
      "/dʒʌdʒ/",
      "verb",
-     "chấm thi, đánh giá",
-     "A famous chef is going to **judge** our cakes."
+     "chấm thi",
+     "Who will **judge** the competition?"
     ],
     [
      "📰",
@@ -516,15 +519,7 @@ window.A2_UNITS[21] = {
      "/rɪˈpɔːt/",
      "verb",
      "đưa tin",
-     "The local newspaper **reported** the story."
-    ],
-    [
-     "🔙",
-     "return",
-     "/rɪˈtɜːn/",
-     "verb",
-     "quay lại, trở về",
-     "The dancers will **return** next year."
+     "We **report** the results on local radio."
     ]
    ]
   },
@@ -532,16 +527,24 @@ window.A2_UNITS[21] = {
    "id": "v2",
    "stage": "verbs",
    "type": "words",
-   "title": "==At== the party",
+   "title": "Surprises and reactions",
    "tag": "Vocabulary",
    "words": [
     [
-     "🤩",
+     "😲",
      "amaze",
      "/əˈmeɪz/",
      "verb",
      "làm kinh ngạc",
-     "Her singing **amazed** everybody."
+     "These tricks always **amaze** us."
+    ],
+    [
+     "🎈",
+     "burst",
+     "/bɜːst/",
+     "verb",
+     "vỡ, bật ra",
+     "The balloon **burst** near my ear."
     ],
     [
      "🤔",
@@ -549,39 +552,23 @@ window.A2_UNITS[21] = {
      "/ɡes/",
      "verb",
      "đoán",
-     "Can you **guess** my age?"
+     "Can you **guess** who is inside?"
     ],
     [
-     "🤡",
+     "😄",
      "joke",
      "/dʒəʊk/",
      "verb",
      "nói đùa",
-     "Don’t worry. I was only **joking**!"
+     "We often **joke** about our hats."
     ],
     [
-     "🥸",
+     "🎭",
      "pretend",
      "/prɪˈtend/",
      "verb",
      "giả vờ",
-     "Let’s **pretend** to be statues."
-    ],
-    [
-     "😊",
-     "smile",
-     "/smaɪl/",
-     "verb",
-     "mỉm cười",
-     "Look at the camera and **smile**!"
-    ],
-    [
-     "😱",
-     "scream",
-     "/skriːm/",
-     "verb",
-     "hét lên",
-     "The children **screamed** when they saw the spider."
+     "Let’s **pretend** to be pirates."
     ]
    ]
   },
@@ -589,16 +576,40 @@ window.A2_UNITS[21] = {
    "id": "v3",
    "stage": "verbs",
    "type": "words",
-   "title": "What ==happens next==?",
+   "title": "During the party",
    "tag": "Vocabulary",
    "words": [
     [
-     "💥",
-     "burst",
-     "/bɜːst/",
+     "▶️",
+     "continue",
+     "/kənˈtɪnjuː/",
      "verb",
-     "nổ, vỡ tung",
-     "My balloon **burst** after five minutes."
+     "tiếp tục",
+     "The show will **continue** after lunch."
+    ],
+    [
+     "↩️",
+     "return",
+     "/rɪˈtɜːn/",
+     "verb",
+     "quay lại, trả lại",
+     "Please **return** the masks tomorrow."
+    ],
+    [
+     "😱",
+     "scream",
+     "/skriːm/",
+     "verb",
+     "hét lên",
+     "Some people **scream** on this ride."
+    ],
+    [
+     "😊",
+     "smile",
+     "/smaɪl/",
+     "verb",
+     "mỉm cười",
+     "Please **smile** for the camera."
     ],
     [
      "💦",
@@ -606,39 +617,40 @@ window.A2_UNITS[21] = {
      "/spreɪ/",
      "verb",
      "phun, xịt",
-     "They **sprayed** water on the crowd."
-    ],
+     "They **spray** water into the air."
+    ]
+   ]
+  },
+  {
+   "id": "v4",
+   "stage": "verbs",
+   "type": "words",
+   "title": "Keep the party going",
+   "tag": "Vocabulary",
+   "words": [
     [
-     "➡️",
-     "continue",
-     "/kənˈtɪnjuː/",
-     "verb",
-     "tiếp tục",
-     "The dance **continued** in the rain."
-    ],
-    [
-     "▶️",
-     "go on (= continue)",
+     "⏩",
+     "go on",
      "/ɡəʊ ˈɒn/",
      "phrasal verb",
-     "tiếp tục",
-     "The concert **went on** for three hours."
+     "tiếp diễn",
+     "The party will **go on** until ten."
     ],
     [
-     "🖼️",
-     "put up (= hang, mount)",
+     "🎏",
+     "put up",
      "/pʊt ˈʌp/",
      "phrasal verb",
      "treo lên, dựng lên",
-     "Help me **put up** this picture."
+     "We **put up** flags outside."
     ],
     [
      "🏃",
-     "run after (someone / something)",
+     "run after",
      "/rʌn ˈɑːftə/",
      "phrasal verb",
-     "đuổi theo (ai, cái gì)",
-     "The dog **ran after** the cat."
+     "chạy theo",
+     "Don’t **run after** the bus."
     ]
    ]
   },
@@ -649,10 +661,9 @@ window.A2_UNITS[21] = {
    "title": "Exercise ==C==",
    "book": "C",
    "page": 85,
-   "lead": "Choose the correct answer.",
    "tag": "Vocabulary · book",
+   "lead": "Choose the correct answer.",
    "cols": true,
-   "abc": true,
    "items": [
     {
      "q": "The decorations ___ by pupils from Year 8.",
@@ -708,7 +719,8 @@ window.A2_UNITS[21] = {
      ],
      "a": "was judged"
     }
-   ]
+   ],
+   "abc": true
   },
   {
    "id": "exD",
@@ -717,8 +729,8 @@ window.A2_UNITS[21] = {
    "title": "Exercise ==D==",
    "book": "D",
    "page": 86,
-   "lead": "Match the two halves of each sentence.",
    "tag": "Vocabulary · book",
+   "lead": "Match the two halves of each sentence.",
    "right": [
     "fell and hurt her knee.",
     "were reported in the newspaper.",
@@ -729,34 +741,34 @@ window.A2_UNITS[21] = {
    ],
    "items": [
     {
-     "t": "match",
      "q": "The boy stole an apple and",
-     "a": "the shopkeeper ran after him."
+     "a": "the shopkeeper ran after him.",
+     "t": "match"
     },
     {
-     "t": "match",
      "q": "The children were smiling and",
-     "a": "joking while their photos were taken."
+     "a": "joking while their photos were taken.",
+     "t": "match"
     },
     {
-     "t": "match",
      "q": "Samantha screamed when she",
-     "a": "fell and hurt her knee."
+     "a": "fell and hurt her knee.",
+     "t": "match"
     },
     {
-     "t": "match",
      "q": "All the events at the festival",
-     "a": "were reported in the newspaper."
+     "a": "were reported in the newspaper.",
+     "t": "match"
     },
     {
-     "t": "match",
      "q": "We returned to the party",
-     "a": "as they were opening their presents."
+     "a": "as they were opening their presents.",
+     "t": "match"
     },
     {
-     "t": "match",
      "q": "I was invited to go to",
-     "a": "their wedding last summer."
+     "a": "their wedding last summer.",
+     "t": "match"
     }
    ]
   },
@@ -767,24 +779,22 @@ window.A2_UNITS[21] = {
    "title": "Exercise ==E==",
    "book": "E",
    "page": 86,
-   "lead": "Swap the words in bold to make the sentences correct.",
    "tag": "Vocabulary · book",
+   "lead": "Swap the bold words. Type the replacement word or the corrected sentence.",
    "cols": true,
-   "note": "Use each word in bold once, in a different sentence. Type the word or the whole sentence.",
    "items": [
     {
-     "t": "error",
      "q": "The party **burst** on until 2 o’clock in the morning.",
+     "t": "error",
      "a": [
       "went",
-      "went on",
       "The party went on until 2 o’clock in the morning."
      ],
      "show": "The party **went** on until 2 o’clock in the morning."
     },
     {
-     "t": "error",
      "q": "Andy **guessed** some pictures up on his wall.",
+     "t": "error",
      "a": [
       "put",
       "Andy put some pictures up on his wall."
@@ -792,29 +802,26 @@ window.A2_UNITS[21] = {
      "show": "Andy **put** some pictures up on his wall."
     },
     {
-     "t": "error",
      "q": "My dog escaped so I **put** after him down the road.",
+     "t": "error",
      "a": [
       "ran",
-      "ran after",
       "My dog escaped so I ran after him down the road."
      ],
      "show": "My dog escaped so I **ran** after him down the road."
     },
     {
-     "t": "error",
      "q": "I didn’t know the answer so I **ran** it!",
+     "t": "error",
      "a": [
       "guessed",
-      "guessed it",
-      "I didn’t know the answer so I guessed it!",
-      "I did not know the answer so I guessed it!"
+      "I didn’t know the answer so I guessed it!"
      ],
      "show": "I didn’t know the answer so I **guessed** it!"
     },
     {
-     "t": "error",
      "q": "Daniel **went** to be asleep when his mum came in the room.",
+     "t": "error",
      "a": [
       "pretended",
       "Daniel pretended to be asleep when his mum came in the room."
@@ -822,8 +829,8 @@ window.A2_UNITS[21] = {
      "show": "Daniel **pretended** to be asleep when his mum came in the room."
     },
     {
-     "t": "error",
      "q": "The balloon **pretended** and frightened the cat!",
+     "t": "error",
      "a": [
       "burst",
       "The balloon burst and frightened the cat!"
@@ -833,100 +840,51 @@ window.A2_UNITS[21] = {
    ]
   },
   {
-   "id": "ph1",
+   "id": "p1",
    "stage": "phrases",
    "type": "words",
-   "title": "==Party== phrases",
+   "title": "Make plans",
    "tag": "Vocabulary",
    "words": [
     [
-     "🎂",
-     "have a party",
-     "/hæv ə ˈpɑːti/",
-     "phrase",
-     "tổ chức tiệc",
-     "We’re **having a party** on Friday."
-    ],
-    [
-     "🧛",
-     "fancy dress costume / party",
-     "/ˌfænsi ˈdres/",
-     "phrase",
-     "trang phục hoá trang / tiệc hoá trang",
-     "I need a hat for the **fancy dress party**."
-    ],
-    [
-     "💌",
-     "invite someone to something",
-     "/ɪnˈvaɪt … tə/",
-     "phrase",
-     "mời ai đến (sự kiện)",
-     "They **invited** us **to** their wedding."
-    ],
-    [
-     "📸",
-     "take photo(graph)s",
-     "/teɪk ˈfəʊtəʊz/",
-     "phrase",
-     "chụp ảnh",
-     "You can’t **take photos** in the museum."
-    ],
-    [
-     "📍",
-     "take place",
-     "/teɪk ˈpleɪs/",
-     "phrase",
-     "diễn ra",
-     "The race **takes place** in May."
-    ],
-    [
-     "🤗",
-     "look forward to (something)",
-     "/lʊk ˈfɔːwəd tə/",
-     "phrase",
-     "mong chờ (điều gì)",
-     "I’m **looking forward to** the weekend."
-    ]
-   ]
-  },
-  {
-   "id": "ph2",
-   "stage": "phrases",
-   "type": "words",
-   "title": "==Useful== phrases",
-   "tag": "Vocabulary",
-   "words": [
-    [
-     "⏱️",
+     "⏰",
      "as soon as",
      "/əz ˈsuːn əz/",
      "phrase",
      "ngay khi",
-     "Open the present **as soon as** you get home."
+     "Call me **as soon as** you arrive."
     ],
     [
-     "🛡️",
-     "fight against (something)",
-     "/ˈfaɪt əˌɡenst/",
+     "🎭",
+     "fancy dress party",
+     "/ˌfænsi ˈdres pɑːti/",
      "phrase",
-     "chiến đấu chống lại",
-     "Doctors **fight against** disease every day."
+     "tiệc hóa trang",
+     "Wear a fancy dress costume to the **fancy dress party**."
     ],
     [
-     "🧩",
-     "kind of",
-     "/ˈkaɪnd əv/",
+     "🎉",
+     "have a party",
+     "/hæv ə ˈpɑːti/",
      "phrase",
-     "loại",
-     "What **kind of** dance is this?"
+     "tổ chức tiệc",
+     "Let’s **have a party** in the garden."
     ],
     [
-     "😂",
-     "laugh at (someone / something)",
-     "/ˈlɑːf ət/",
+     "📩",
+     "invite someone to",
+     "/ɪnˈvaɪt sʌmwʌn tə/",
      "phrase",
-     "cười (ai, điều gì), cười nhạo",
-     "Everyone **laughed at** my joke."
+     "mời ai đến",
+     "Can I **invite Mai to** the concert?"
+    ],
+    [
+     "🤩",
+     "look forward to",
+     "/lʊk ˈfɔːwəd tə/",
+     "phrase",
+     "mong chờ",
+     "I **look forward to** seeing everyone."
     ],
     [
      "👍",
@@ -934,7 +892,56 @@ window.A2_UNITS[21] = {
      "/əv ˈkɔːs/",
      "phrase",
      "tất nhiên",
-     "‘Can I join you?’ ‘**Of course**!’"
+     "Yes, **of course** you can come."
+    ]
+   ]
+  },
+  {
+   "id": "p2",
+   "stage": "phrases",
+   "type": "words",
+   "title": "Tell a festival story",
+   "tag": "Vocabulary",
+   "words": [
+    [
+     "🛡️",
+     "fight against",
+     "/faɪt əˈɡenst/",
+     "phrase",
+     "đấu tranh chống lại",
+     "The story is about a **fight against** injustice."
+    ],
+    [
+     "🥁",
+     "kind of",
+     "/ˈkaɪnd əv/",
+     "phrase",
+     "loại",
+     "It’s a **kind of** drum."
+    ],
+    [
+     "😂",
+     "laugh at",
+     "/ˈlɑːf æt/",
+     "phrase",
+     "cười vì, cười nhạo",
+     "We **laugh at** his jokes."
+    ],
+    [
+     "📷",
+     "take photos",
+     "/teɪk ˈfəʊtəʊz/",
+     "phrase",
+     "chụp ảnh",
+     "Can I **take photos** here?"
+    ],
+    [
+     "📍",
+     "take place",
+     "/teɪk ˈpleɪs/",
+     "phrase",
+     "diễn ra",
+     "Where does the parade **take place**?"
     ],
     [
      "🚶",
@@ -942,7 +949,7 @@ window.A2_UNITS[21] = {
      "/wɔːk ˈpɑːst/",
      "phrase",
      "đi ngang qua",
-     "I **walk past** the town hall every morning."
+     "We **walk past** the school every day."
     ]
    ]
   },
@@ -953,8 +960,8 @@ window.A2_UNITS[21] = {
    "title": "Exercise ==F==",
    "book": "F",
    "page": 86,
-   "lead": "Fill in the blanks using **of**, **as**, **to** or **at**.",
    "tag": "Vocabulary · book",
+   "lead": "Use of, as, to or at. Some words repeat.",
    "cols": true,
    "items": [
     {
@@ -981,6 +988,12 @@ window.A2_UNITS[21] = {
      "q": "The crowd cheered as soon ___ the parade started.",
      "a": "as"
     }
+   ],
+   "bank": [
+    "of",
+    "as",
+    "to",
+    "at"
    ]
   },
   {
@@ -990,17 +1003,9 @@ window.A2_UNITS[21] = {
    "title": "Exercise ==G==",
    "book": "G",
    "page": 86,
-   "lead": "Fill in the blanks with the words given in the box.",
    "tag": "Vocabulary · book",
+   "lead": "Use each word once.",
    "cols": true,
-   "bank": [
-    "against",
-    "dress",
-    "having",
-    "past",
-    "place",
-    "taken"
-   ],
    "items": [
     {
      "q": "She wore a fancy ___ costume for the party.",
@@ -1026,87 +1031,95 @@ window.A2_UNITS[21] = {
      "q": "On that day we remember how the country fought ___ its enemies.",
      "a": "against"
     }
+   ],
+   "bank": [
+    "against",
+    "dress",
+    "having",
+    "past",
+    "place",
+    "taken"
    ]
   },
   {
    "id": "adj1",
    "stage": "adj",
    "type": "words",
-   "title": "Describe ==a custom==",
+   "title": "Describe the event",
    "tag": "Vocabulary",
    "words": [
     [
-     "👥",
+     "🏠",
      "common",
      "/ˈkɒmən/",
      "adjective",
-     "phổ biến, thường gặp",
-     "Nam is a **common** name in Vietnam."
+     "phổ biến",
+     "Tea is a **common** drink here."
     ],
     [
-     "🏟️",
+     "👥",
      "crowded",
      "/ˈkraʊdɪd/",
      "adjective",
      "đông đúc",
-     "The beach is **crowded** in July."
+     "The square was **crowded**."
     ],
     [
-     "🧐",
+     "🤔",
      "curious",
      "/ˈkjʊəriəs/",
      "adjective",
      "tò mò",
-     "I’m **curious** about this old photo."
+     "I’m **curious** about the masks."
     ],
     [
      "👽",
      "strange",
      "/streɪndʒ/",
      "adjective",
-     "lạ, kỳ lạ",
-     "There’s a **strange** smell in here."
+     "lạ lùng",
+     "I heard a **strange** sound."
     ],
     [
-     "🏮",
+     "🥁",
      "traditional",
      "/trəˈdɪʃənl/",
      "adjective",
      "truyền thống",
-     "We sang a **traditional** song."
+     "We tried a **traditional** dance."
     ],
     [
-     "🍕",
+     "🌙",
      "whole",
      "/həʊl/",
      "adjective",
-     "toàn bộ, cả",
-     "He ate the **whole** pizza!"
+     "toàn bộ",
+     "We danced the **whole** night."
     ]
    ]
   },
   {
-   "id": "adj2",
+   "id": "adv1",
    "stage": "adj",
    "type": "words",
-   "title": "==Adverbs==",
+   "title": "Add detail",
    "tag": "Vocabulary",
    "words": [
     [
-     "⏪",
+     "⬅️",
      "backwards",
      "/ˈbækwədz/",
      "adverb",
-     "lùi, ngược về phía sau",
-     "Can you count **backwards** from ten?"
+     "về phía sau",
+     "Take two steps **backwards**."
     ],
     [
-     "⏩",
+     "➡️",
      "forwards",
      "/ˈfɔːwədz/",
      "adverb",
      "về phía trước",
-     "Take two steps **forwards**."
+     "Now move **forwards**."
     ],
     [
      "⭐",
@@ -1114,15 +1127,15 @@ window.A2_UNITS[21] = {
      "/ɪˈspeʃəli/",
      "adverb",
      "đặc biệt là",
-     "I love fruit, **especially** mangoes."
+     "I like fruit, **especially** mangoes."
     ],
     [
-     "✅",
+     "👏",
      "indeed",
      "/ɪnˈdiːd/",
      "adverb",
-     "thật sự, quả thực",
-     "Thank you very much **indeed**."
+     "quả thật, thực sự",
+     "It was very good **indeed**."
     ]
    ]
   },
@@ -1133,45 +1146,72 @@ window.A2_UNITS[21] = {
    "title": "Exercise ==H==",
    "book": "H",
    "page": 87,
-   "lead": "Swap the words in bold to make the sentences correct.",
    "tag": "Vocabulary · book",
+   "lead": "Swap the bold words. Type the replacement word or the corrected sentence.",
    "cols": true,
-   "note": "Use each word in bold once, in a different sentence.",
    "items": [
     {
-     "t": "short",
      "q": "The theatre was very **common** and there was nowhere to sit.",
-     "a": "crowded"
+     "t": "error",
+     "a": [
+      "crowded",
+      "The theatre was very crowded and there was nowhere to sit."
+     ],
+     "show": "The theatre was very **crowded** and there was nowhere to sit."
     },
     {
-     "t": "short",
      "q": "I was **strange** to find out how the custom started.",
-     "a": "curious"
+     "t": "error",
+     "a": [
+      "curious",
+      "I was curious to find out how the custom started."
+     ],
+     "show": "I was **curious** to find out how the custom started."
     },
     {
-     "t": "short",
      "q": "We danced the **curious** night without stopping.",
-     "a": "whole"
+     "t": "error",
+     "a": [
+      "whole",
+      "We danced the whole night without stopping."
+     ],
+     "show": "We danced the **whole** night without stopping."
     },
     {
-     "t": "short",
      "q": "The men made **whole** movements with their heads as they danced.",
-     "a": "strange"
+     "t": "error",
+     "a": [
+      "strange",
+      "The men made strange movements with their heads as they danced."
+     ],
+     "show": "The men made **strange** movements with their heads as they danced."
     },
     {
-     "t": "short",
      "q": "It’s a very popular festival **especially**.",
-     "a": "indeed"
+     "t": "error",
+     "a": [
+      "indeed",
+      "It’s a very popular festival indeed."
+     ],
+     "show": "It’s a very popular festival **indeed**."
     },
     {
-     "t": "short",
      "q": "It’s a **crowded** custom to give the guests a gift before they leave.",
-     "a": "common"
+     "t": "error",
+     "a": [
+      "common",
+      "It’s a common custom to give the guests a gift before they leave."
+     ],
+     "show": "It’s a **common** custom to give the guests a gift before they leave."
     },
     {
-     "t": "short",
      "q": "None of the shows were **indeed** exciting.",
-     "a": "especially"
+     "t": "error",
+     "a": [
+      "especially",
+      "None of the shows were especially exciting."
+     ],
+     "show": "None of the shows were **especially** exciting."
     }
    ]
   },
@@ -1179,7 +1219,8 @@ window.A2_UNITS[21] = {
    "id": "g1",
    "stage": "wf",
    "type": "grammar",
-   "title": "Word families: ==amaze to fun==",
+   "title": "Word families · ==events and reactions==",
+   "tag": "Customs and traditions",
    "blocks": [
     {
      "form": {
@@ -1236,7 +1277,9 @@ window.A2_UNITS[21] = {
      }
     },
     {
-     "vi": "**Frightened** là cảm thấy sợ, **frightening** là đáng sợ. **Fun** là vui, thú vị; **funny** là buồn cười. **Attend** là tham dự, **attention** là sự chú ý."
+     "watch": {
+      "text": "**Frightened** diễn tả cảm giác. **Frightening** tả điều gây sợ. **Fun** là vui, còn **funny** thường có nghĩa là buồn cười."
+     }
     }
    ]
   },
@@ -1244,7 +1287,8 @@ window.A2_UNITS[21] = {
    "id": "g2",
    "stage": "wf",
    "type": "grammar",
-   "title": "Word families: ==laugh to tradition==",
+   "title": "Word families · ==people and actions==",
+   "tag": "Customs and traditions",
    "blocks": [
     {
      "form": {
@@ -1301,7 +1345,9 @@ window.A2_UNITS[21] = {
      }
     },
     {
-     "vi": "**Organiser** và **reporter** là người; **organisation** là việc tổ chức hoặc một tổ chức. **Laughter** là tiếng cười, không đếm được. Thêm **un-** để có nghĩa ngược lại: **unlucky**."
+     "watch": {
+      "text": "Dựa vào vị trí từ. **A noisy crowd** cần tính từ. **They cheered noisily** cần trạng từ. **An organiser** là người, **an organisation** là tổ chức."
+     }
     }
    ]
   },
@@ -1312,8 +1358,8 @@ window.A2_UNITS[21] = {
    "title": "Exercise ==I==",
    "book": "I",
    "page": 87,
-   "lead": "Fill in the gaps by converting the highlighted words so that they fit grammatically and in meaning.",
    "tag": "Vocabulary · book",
+   "lead": "Change the word in capitals to fit the gap.",
    "cols": true,
    "items": [
     {
@@ -1323,7 +1369,10 @@ window.A2_UNITS[21] = {
     },
     {
      "q": "When you arrive, go ___ to the festival ticket office.",
-     "a": "directly",
+     "a": [
+      "directly",
+      "direct"
+     ],
      "hint": "**DIRECT**"
     },
     {
@@ -1371,9 +1420,9 @@ window.A2_UNITS[21] = {
    "title": "Exercise ==J==",
    "book": "J",
    "page": 87,
-   "lead": "Read the text below. Use the words in capitals to form words that fit the gaps grammatically and in meaning.",
    "tag": "Vocabulary · book",
-   "text": "We knew the festival would be [1], but we didn’t want to miss such an [2] show. There were thousands of people dressed up as skeletons and ghosts but it wasn’t [3] at all. The streets and houses were covered in fantastic Halloween [4] and there was music from a live band. Everyone was having a lot of [5] and we could hear the sound of [6] everywhere we went. We felt so [7] that we could be there to join in. I hope we can come again next year!",
+   "lead": "Form a word from each prompt to complete the story.",
+   "text": "We knew the festival would be [1], but we didn’t want to miss such an [2] show. There were thousands of people dressed up as skeletons and ghosts but it wasn’t [3] at all.\n\nThe streets and houses were covered in fantastic Halloween [4] and there was music from a live band. Everyone was having a lot of [5] and we could hear the sound of [6] everywhere we went. We felt so [7] that we could be there to join in. I hope we can come again next year!",
    "items": [
     {
      "a": "crowded",
@@ -1409,56 +1458,48 @@ window.A2_UNITS[21] = {
    "id": "l1-w",
    "stage": "l1",
    "type": "words",
-   "title": "Before you listen · ==A year in Peru==",
+   "title": "Before you listen",
    "tag": "Listening 1 · key words",
    "words": [
     [
-     "🥁",
-     "carnival",
-     "/ˈkɑːnɪvl/",
-     "noun",
-     "lễ hội hoá trang đường phố",
-     "People dance in the street at **carnival**."
+     "👫",
+     "hang out",
+     "/hæŋ ˈaʊt/",
+     "phrasal verb",
+     "dành thời gian bên nhau",
+     "We **hang out** at the mall."
     ],
     [
-     "🎈",
-     "water balloon",
-     "/ˈwɔːtə bəˌluːn/",
+     "🎁",
+     "present",
+     "/ˈpreznt/",
      "noun",
-     "bóng nước",
-     "He threw a **water balloon** at me!"
+     "món quà",
+     "I bought a **present** for my friend."
     ],
     [
-     "🥚",
-     "Easter",
-     "/ˈiːstə/",
+     "👨‍👩‍👧",
+     "gathering",
+     "/ˈɡæðərɪŋ/",
      "noun",
-     "lễ Phục sinh",
-     "We eat chocolate eggs at **Easter**."
+     "buổi tụ họp",
+     "Our family **gathering** is tomorrow."
     ],
     [
-     "🙏",
+     "🕯️",
      "religious",
      "/rɪˈlɪdʒəs/",
      "adjective",
-     "thuộc về tôn giáo",
-     "This is an important **religious** festival."
+     "thuộc tôn giáo",
+     "They attend a **religious** ceremony."
     ],
     [
-     "🎆",
-     "Independence Day",
-     "/ˌɪndɪˈpendəns deɪ/",
+     "💭",
+     "belief",
+     "/bɪˈliːf/",
      "noun",
-     "ngày Quốc khánh, ngày Độc lập",
-     "There are fireworks on **Independence Day**."
-    ],
-    [
-     "🌧️",
-     "rainy season",
-     "/ˈreɪni ˌsiːzn/",
-     "noun",
-     "mùa mưa",
-     "The **rainy season** starts in May here."
+     "niềm tin",
+     "They share a **belief** in good luck."
     ]
    ]
   },
@@ -1466,99 +1507,99 @@ window.A2_UNITS[21] = {
    "id": "l1-det",
    "stage": "l1",
    "type": "listen",
-   "title": "A year in Peru",
-   "tag": "Listening 1 · while listening",
+   "title": "Christmas in Viet Nam",
+   "tag": "Listening 1 · listen for detail",
    "audio": "a1",
-   "task": "Elise is talking about a year in Peru. Choose the correct answers and complete the gaps with one word or number.",
+   "task": "Listen for the speakers’ own Christmas experiences. Listen again and choose the best answer.",
    "items": [
     {
-     "q": "Where do lots of people go in January?",
+     "q": "Where are both speakers from?",
      "o": [
-      "To the beach",
-      "To the mountains",
-      "To the jungle"
+      "Viet Nam",
+      "Peru",
+      "Japan"
      ],
-     "a": "To the beach"
+     "a": "Viet Nam"
     },
     {
-     "q": "In February, people throw water ___ at each other.",
-     "a": "balloons"
-    },
-    {
-     "q": "What happens in March?",
+     "q": "How often does Ty say they celebrate?",
      "o": [
-      "Children go back to school",
-      "Many tourists arrive",
-      "It starts to rain"
+      "Every year",
+      "Every other year",
+      "Only once"
      ],
-     "a": "Children go back to school"
+     "a": "Every year"
     },
     {
-     "q": "People eat delicious special ___ at Easter.",
-     "a": [
-      "breads",
-      "bread"
-     ]
-    },
-    {
-     "q": "It is hot in Peru in May.",
-     "a": "False",
+     "q": "Which food does he mention?",
      "o": [
-      "True",
-      "False"
+      "Fried chicken",
+      "Rice cakes",
+      "Grilled fish"
      ],
-     "fixed": true,
-     "why": "Elise says **it’s quite cold because it’s almost winter**."
+     "a": "Fried chicken"
     },
     {
-     "q": "When is Independence Day?",
+     "q": "What does Kathy add to the list of things they do?",
      "o": [
-      "At the end of July",
-      "At the beginning of July",
-      "At the end of June"
+      "Buy gifts",
+      "Make snowmen",
+      "Write cards"
      ],
-     "a": "At the end of July"
+     "a": "Buy gifts"
     },
     {
-     "q": "Children have ___ weeks of holiday in August.",
-     "a": [
-      "two",
-      "2"
-     ]
-    },
-    {
-     "q": "Where is the religious festival in October biggest?",
+     "q": "Where is the large tree?",
      "o": [
-      "In Lima",
-      "In Cusco",
-      "In the mountains"
+      "In the city centre",
+      "At their school",
+      "On the beach"
      ],
-     "a": "In Lima"
+     "a": "In the city centre"
+    },
+    {
+     "q": "What difference in the weather does Kathy mention?",
+     "o": [
+      "No snow",
+      "No rain",
+      "Strong wind"
+     ],
+     "a": "No snow"
+    },
+    {
+     "q": "What does Kathy especially value about the day?",
+     "o": [
+      "Getting together",
+      "Winning a prize",
+      "Going abroad"
+     ],
+     "a": "Getting together"
     }
-   ]
+   ],
+   "cols": true
   },
   {
    "id": "l1-say",
    "stage": "l1",
    "type": "talk",
-   "title": "Your turn · A year in Peru",
-   "tag": "Listening 1 · post-listening",
-   "lead": "Ask a partner. Give a full answer and ask one more question.",
+   "title": "Compare your own experience",
+   "tag": "Listening 1 · speaking",
+   "lead": "Ask a partner. Give a reason or an example, then ask a follow-up question.",
    "items": [
     {
-     "q": "When would you like to visit Peru? Why?",
-     "frame": "I’d like to go in ___ because ___.",
-     "model": "I’d like to go in June because I’m curious about the festival in Cusco."
+     "q": "Which detail sounds familiar?",
+     "frame": "We also ___ at ___.",
+     "model": "We also meet friends at Christmas."
     },
     {
-     "q": "What do people in your country celebrate in spring?",
-     "frame": "We celebrate ___ in ___.",
-     "model": "We celebrate Tết in January or February."
+     "q": "What is different in your family?",
+     "frame": "In my family, we ___.",
+     "model": "In my family, we cook at home."
     },
     {
-     "q": "Is it fun to throw water balloons? Why?",
-     "frame": "Yes / No, because ___.",
-     "model": "Yes, because it’s a great way to cool down on a hot day."
+     "q": "What would you like to ask Ty?",
+     "frame": "Do you usually ___?",
+     "model": "Do you usually choose the gifts together?"
     }
    ]
   },
@@ -1566,56 +1607,48 @@ window.A2_UNITS[21] = {
    "id": "l2-w",
    "stage": "l2",
    "type": "words",
-   "title": "Before you listen · ==New Year with Santi==",
+   "title": "Before you listen",
    "tag": "Listening 2 · key words",
    "words": [
     [
-     "📅",
-     "calendar",
-     "/ˈkælɪndə/",
+     "🎊",
+     "festivities",
+     "/feˈstɪvətiz/",
+     "plural noun",
+     "các hoạt động lễ hội",
+     "The **festivities** begin in June."
+    ],
+    [
+     "🌊",
+     "coast",
+     "/kəʊst/",
      "noun",
-     "lịch",
-     "Put the date on your **calendar**."
+     "vùng ven biển",
+     "My cousins live on the **coast**."
     ],
     [
-     "🍲",
-     "dish",
-     "/dɪʃ/",
+     "🎈",
+     "water balloon",
+     "/ˈwɔːtə bəˌluːn/",
      "noun",
-     "món ăn",
-     "My favourite **dish** is fried rice."
+     "bóng nước",
+     "She filled a **water balloon**."
     ],
     [
-     "👵",
-     "elder",
-     "/ˈeldə/",
+     "🥁",
+     "carnival",
+     "/ˈkɑːnɪvl/",
      "noun",
-     "người lớn tuổi, bậc trên",
-     "Children should listen to their **elders**."
+     "lễ hội đường phố",
+     "We danced at the **carnival**."
     ],
     [
-     "☔",
-     "for a rainy day",
-     "/fər ə ˌreɪni ˈdeɪ/",
-     "phrase",
-     "để dành cho lúc khó khăn",
-     "I’m saving this money **for a rainy day**."
-    ],
-    [
-     "🤝",
-     "trust",
-     "/trʌst/",
-     "verb",
-     "tin tưởng",
-     "I **trust** my best friend."
-    ],
-    [
-     "👀",
-     "expect",
-     "/ɪkˈspekt/",
-     "verb",
-     "mong đợi, chờ đợi",
-     "We **expect** a lot of visitors today."
+     "🇵🇪",
+     "Independence Day",
+     "/ˌɪndɪˈpendəns deɪ/",
+     "noun",
+     "ngày quốc khánh",
+     "There’s a parade on **Independence Day**."
     ]
    ]
   },
@@ -1623,105 +1656,74 @@ window.A2_UNITS[21] = {
    "id": "l2-det",
    "stage": "l2",
    "type": "listen",
-   "title": "New Year with Santi",
-   "tag": "Listening 2 · while listening",
+   "title": "A year in Peru",
+   "tag": "Listening 2 · listen for detail",
    "audio": "a2",
-   "task": "Todd is asking Santi about Chinese New Year. Choose the correct answers and complete the gaps with one word or number.",
+   "task": "Listen for the months. Complete notes 1–5 with a month or a season. Then choose True or False.",
    "items": [
     {
-     "q": "Chinese New Year is on the same date every year.",
-     "a": "False",
+     "q": "January · season in Peru ___",
+     "a": "summer"
+    },
+    {
+     "q": "Carnival with water balloons · ___",
+     "a": "February"
+    },
+    {
+     "q": "Back to school · ___",
+     "a": "March"
+    },
+    {
+     "q": "Special breads at Easter · ___",
+     "a": "April"
+    },
+    {
+     "q": "Independence Day · end of ___",
+     "a": "July"
+    },
+    {
+     "q": "Elise says Inti Raymi takes place in Lima.",
      "o": [
       "True",
       "False"
      ],
-     "fixed": true,
-     "why": "Santi says they celebrate on **different dates every year**."
+     "a": "False",
+     "fixed": true
     },
     {
-     "q": "Who in the family understands the calendar?",
+     "q": "The October festival she names is biggest in Lima.",
      "o": [
-      "Santi’s grandmother",
-      "Santi’s mother",
-      "Santi"
+      "True",
+      "False"
      ],
-     "a": "Santi’s grandmother"
-    },
-    {
-     "q": "There are ___ types of dishes at dinner because this number is lucky.",
-     "a": [
-      "seven",
-      "7"
-     ]
-    },
-    {
-     "q": "What does Santi get from the elders?",
-     "o": [
-      "Money",
-      "Clothes",
-      "A present"
-     ],
-     "a": "Money"
-    },
-    {
-     "q": "What do the elders want the children to do with it?",
-     "o": [
-      "Save it",
-      "Share it",
-      "Spend it"
-     ],
-     "a": "Save it"
-    },
-    {
-     "q": "What do most of Santi’s cousins do?",
-     "o": [
-      "Buy clothes, bags and shoes",
-      "Put the money in a bank",
-      "Give the money to their parents"
-     ],
-     "a": "Buy clothes, bags and shoes"
-    },
-    {
-     "q": "Santi’s ___ looks after Santi’s money.",
-     "a": [
-      "mother",
-      "mum",
-      "mom"
-     ]
-    },
-    {
-     "q": "What joke does Todd make at the end?",
-     "o": [
-      "Todd’s mother will want some money",
-      "Todd’s mother will be angry with Santi",
-      "Todd’s mother will come to dinner"
-     ],
-     "a": "Todd’s mother will want some money"
+     "a": "True",
+     "fixed": true
     }
-   ]
+   ],
+   "cols": true
   },
   {
    "id": "l2-say",
    "stage": "l2",
    "type": "talk",
-   "title": "Your turn · New Year with Santi",
-   "tag": "Listening 2 · post-listening",
-   "lead": "Ask a partner. Give a full answer and ask one more question.",
+   "title": "Build a festival calendar",
+   "tag": "Listening 2 · speaking",
+   "lead": "Ask a partner. Give a reason or an example, then ask a follow-up question.",
    "items": [
     {
-     "q": "Who gives you lucky money at New Year?",
-     "frame": "___ give(s) me lucky money.",
-     "model": "My grandparents and my aunts give me lucky money."
+     "q": "Which month would you choose to visit Peru?",
+     "frame": "I’d go in ___ to ___.",
+     "model": "I’d go in February to see the carnival."
     },
     {
-     "q": "Do you save your money or spend it?",
-     "frame": "I usually ___ because ___.",
-     "model": "I usually save it because I want to buy a bike."
+     "q": "Which local event would you add?",
+     "frame": "I’d add ___ in ___.",
+     "model": "I’d add our school fair in May."
     },
     {
-     "q": "Which number is lucky for you?",
-     "frame": "My lucky number is ___ because ___.",
-     "model": "My lucky number is eight because my birthday is on the eighth of August."
+     "q": "What should visitors bring?",
+     "frame": "Bring ___ because ___.",
+     "model": "Bring a spare shirt because you might get wet."
     }
    ]
   },
@@ -1729,48 +1731,48 @@ window.A2_UNITS[21] = {
    "id": "r-w1",
    "stage": "read",
    "type": "words",
-   "title": "Before you read · ==Lantern Night==",
+   "title": "Before reading · You’re invited to Lantern Night",
    "tag": "Reading 1 · key words",
    "words": [
     [
-     "🏡",
-     "lane",
-     "/leɪn/",
+     "🏮",
+     "lantern",
+     "/ˈlæntən/",
      "noun",
-     "ngõ, đường nhỏ",
-     "Our house is at the end of the **lane**."
+     "đèn lồng",
+     "My **lantern** looks like a fish."
     ],
     [
-     "✂️",
-     "scissors",
-     "/ˈsɪzəz/",
+     "🏫",
+     "courtyard",
+     "/ˈkɔːtjɑːd/",
      "noun",
-     "cái kéo",
-     "Cut the paper with these **scissors**."
+     "sân trong",
+     "Meet in the **courtyard**."
     ],
     [
-     "🍰",
-     "share",
-     "/ʃeə/",
-     "verb",
-     "chia sẻ",
-     "Let’s **share** this cake."
-    ],
-    [
-     "🥇",
-     "prize",
-     "/praɪz/",
+     "🥁",
+     "drummer",
+     "/ˈdrʌmə/",
      "noun",
-     "giải thưởng",
-     "The first **prize** is a new bike."
+     "người đánh trống",
+     "The **drummer** starts the parade."
     ],
     [
-     "✋",
-     "by hand",
-     "/baɪ ˈhænd/",
+     "🪑",
+     "save a seat",
+     "/seɪv ə ˈsiːt/",
      "phrase",
-     "bằng tay",
-     "She makes all her bags **by hand**."
+     "giữ chỗ",
+     "Can you **save a seat** for me?"
+    ],
+    [
+     "🧷",
+     "attach",
+     "/əˈtætʃ/",
+     "verb",
+     "gắn vào",
+     "Please **attach** a name card."
     ]
    ]
   },
@@ -1778,61 +1780,96 @@ window.A2_UNITS[21] = {
    "id": "r-t1",
    "stage": "read",
    "type": "read",
-   "title": "Lantern Night",
+   "title": "You’re invited to Lantern Night",
    "tag": "Reading 1 · A2",
-   "lead": "Read the invitation. Complete the notes with one word or a number from the text.",
-   "textTitle": "Lantern Night",
-   "textIcon": "🏮",
-   "numbered": false,
+   "textIcon": "📖",
+   "textTitle": "You’re invited to Lantern Night",
+   "lead": "Choose an answer. Find the evidence.",
    "text": [
-    "**You’re invited!**  The children of Bamboo Lane are having a Mid-Autumn party, and all our neighbours can come. It takes place this Saturday in the yard behind the town hall. It starts at half past five and goes on until nine.",
-    "**Before the party**  We’re meeting at four o’clock to put up the decorations. We have lots of cardboard and paper, but we need more scissors. Please bring some fruit or a traditional cake, too. We’re going to share all the food.",
-    "**The lantern parade**  The parade starts as soon as it gets dark. You don’t have to wear a fancy dress costume, but it’s more fun! Mrs Vân from the bookshop is going to judge the lanterns. There’s a prize for the best lantern, and you must make it by hand.",
-    "**Can you come?**  Please tell Hà at number 12 before Thursday. The streets near the town hall are always crowded on Saturdays, so come on foot or by bike. We’re looking forward to seeing you!"
+    "Dear neighbours, join us on Saturday 14 September for our school’s Lantern Night! We’ll open the courtyard at five so families can finish their lanterns together. Bring a clean paper bag. We’ll give you coloured paper and a small battery light.",
+    "At six, our youngest drummer will lead a short parade around the playground. Please attach your name to your lantern before you put it on the long table. After the walk, two grandparents will tell stories about their childhood.",
+    "If it rains, everything will take place in the sports hall. Call Ms Linh by Thursday if you want us to save a seat for an older guest."
    ],
    "items": [
     {
-     "q": "Organisers: the ___ of Bamboo Lane.",
-     "a": "children",
-     "ev": "The children of Bamboo Lane are having a Mid-Autumn party, and all our neighbours can come."
-    },
-    {
-     "q": "Place: the ___ behind the town hall.",
-     "a": "yard",
-     "ev": "It takes place this Saturday in the yard behind the town hall."
-    },
-    {
-     "q": "The party finishes at ___ o’clock.",
-     "a": [
-      "nine",
-      "9"
+     "q": "Who is the invitation for?",
+     "o": [
+      "Local people",
+      "Only teachers",
+      "Only new students"
      ],
-     "ev": "It starts at half past five and goes on until nine."
+     "a": "Local people",
+     "ev": "Dear neighbours, join us on Saturday 14 September for our school’s Lantern Night!"
     },
     {
-     "q": "Job at four o’clock: put up the ___.",
-     "a": "decorations",
-     "ev": "We’re meeting at four o’clock to put up the decorations."
+     "q": "Why can families arrive at five?",
+     "o": [
+      "To finish their lanterns",
+      "To hear a speech",
+      "To watch a film"
+     ],
+     "a": "To finish their lanterns",
+     "ev": "We’ll open the courtyard at five so families can finish their lanterns together."
     },
     {
-     "q": "They haven’t got enough ___.",
-     "a": "scissors",
-     "ev": "We have lots of cardboard and paper, but we need more scissors."
+     "q": "What should each family bring?",
+     "o": [
+      "A paper bag",
+      "A battery light",
+      "Coloured paper"
+     ],
+     "a": "A paper bag",
+     "ev": "Bring a clean paper bag. We’ll give you coloured paper and a small battery light."
     },
     {
-     "q": "Food to bring: a cake or some ___.",
-     "a": "fruit",
-     "ev": "Please bring some fruit or a traditional cake, too."
+     "q": "Who walks first?",
+     "o": [
+      "A drummer",
+      "A teacher",
+      "A singer"
+     ],
+     "a": "A drummer",
+     "ev": "At six, our youngest drummer will lead a short parade around the playground."
     },
     {
-     "q": "The judge works in a ___.",
-     "a": "bookshop",
-     "ev": "Mrs Vân from the bookshop is going to judge the lanterns."
+     "q": "What belongs on each lantern?",
+     "o": [
+      "The maker’s name",
+      "A price",
+      "The date"
+     ],
+     "a": "The maker’s name",
+     "ev": "Please attach your name to your lantern before you put it on the long table."
     },
     {
-     "q": "Tell Hà before ___.",
-     "a": "Thursday",
-     "ev": "Please tell Hà at number 12 before Thursday."
+     "q": "What follows the parade?",
+     "o": [
+      "Family stories",
+      "A cooking lesson",
+      "A competition"
+     ],
+     "a": "Family stories",
+     "ev": "After the walk, two grandparents will tell stories about their childhood."
+    },
+    {
+     "q": "Where will people go in wet weather?",
+     "o": [
+      "The sports hall",
+      "The library",
+      "The town hall"
+     ],
+     "a": "The sports hall",
+     "ev": "If it rains, everything will take place in the sports hall."
+    },
+    {
+     "q": "What is the call for?",
+     "o": [
+      "A seat for an older visitor",
+      "Extra food",
+      "A new lantern"
+     ],
+     "a": "A seat for an older visitor",
+     "ev": "Call Ms Linh by Thursday if you want us to save a seat for an older guest."
     }
    ]
   },
@@ -1840,48 +1877,48 @@ window.A2_UNITS[21] = {
    "id": "r-w2",
    "stage": "read",
    "type": "words",
-   "title": "Before you read · ==The first visitor==",
+   "title": "Before reading · A quiet drum for Grandpa",
    "tag": "Reading 2 · key words",
    "words": [
     [
-     "🧧",
-     "custom",
-     "/ˈkʌstəm/",
+     "👴",
+     "relative",
+     "/ˈrelətɪv/",
      "noun",
-     "phong tục",
-     "It’s a **custom** to take off your shoes here."
+     "người thân",
+     "Each **relative** brings a dish."
     ],
     [
-     "💭",
-     "believe",
-     "/bɪˈliːv/",
+     "🎶",
+     "beat",
+     "/biːt/",
+     "noun",
+     "nhịp",
+     "Can you follow the **beat**?"
+    ],
+    [
+     "👐",
+     "tap",
+     "/tæp/",
      "verb",
-     "tin",
-     "Do you **believe** this story?"
+     "gõ nhẹ",
+     "Please **tap** the table twice."
     ],
     [
-     "😃",
-     "cheerful",
-     "/ˈtʃɪəfl/",
-     "adjective",
-     "vui vẻ",
-     "Our bus driver is always **cheerful**."
+     "❓",
+     "suggest",
+     "/səˈdʒest/",
+     "verb",
+     "đề xuất",
+     "May I **suggest** a game?"
     ],
     [
-     "🕛",
-     "midnight",
-     "/ˈmɪdnaɪt/",
-     "noun",
-     "nửa đêm",
-     "The fireworks start at **midnight**."
-    ],
-    [
-     "🤣",
-     "burst out laughing",
-     "/ˌbɜːst aʊt ˈlɑːfɪŋ/",
-     "phrase",
-     "phá lên cười",
-     "We saw his hat and **burst out laughing**."
+     "👋",
+     "welcome",
+     "/ˈwelkəm/",
+     "verb",
+     "chào đón",
+     "We **welcome** every guest."
     ]
    ]
   },
@@ -1889,98 +1926,96 @@ window.A2_UNITS[21] = {
    "id": "r-t2",
    "stage": "read",
    "type": "read",
-   "title": "The first visitor",
+   "title": "A quiet drum for Grandpa",
    "tag": "Reading 2 · A2+",
-   "lead": "Read about a family tradition. Choose the correct answer and find the words that helped you.",
-   "textTitle": "The first visitor",
-   "textIcon": "🧧",
-   "numbered": false,
+   "textIcon": "📖",
+   "textTitle": "A quiet drum for Grandpa",
+   "lead": "True or false? Correct the false statements in pairs.",
    "text": [
-    "In Vietnam, many people believe that the first visitor of the New Year brings good or bad luck for the whole year. This custom is very important to my grandmother. Every year she chooses someone kind and cheerful, and she invites that person to come to our house just after midnight.",
-    "Last year she chose Uncle Bình. He’s always in a good mood, and his voice makes everybody smile. We cleaned the house, put up red decorations and prepared traditional food. After eleven o’clock, nobody could leave the house. If you go out and come back after midnight, you are the first visitor!",
-    "At ten past twelve, we heard a strange noise outside. My dad opened the door, and a big wet dog ran into the living room! It was Vàng, our neighbour’s dog. It ran after our cat, jumped on a chair and ate a piece of cake. My brother screamed, and I burst out laughing. A minute later Uncle Bình arrived, but he was too late.",
-    "We all looked at Grandma. Was she angry? Not at all! “When a dog comes into your house, it brings good luck,” she said. It was a great year indeed. Mum got a better job, and my brother won a singing competition. So Uncle Bình is coming again this year, of course, but Grandma has invited Vàng, too. The dog is going to come in first!"
+    "In our family, every guest plays a little drum before coming in for the New Year meal. Grandpa started the custom when my mother was a child. Each person has a different beat, so we can often guess who is outside.",
+    "Last year Grandpa had a headache and wanted the house to stay quiet. My sister suggested that we tap the beat on our hands instead. She showed the younger children what to do while I met people at the gate.",
+    "Grandpa sat in the hall and watched each visitor’s hands. He even recognised my uncle’s beat before he saw his face. This year the drum is back, but guests can choose to use their hands too. Both ways make everyone feel welcome."
    ],
    "items": [
     {
-     "q": "What do many people think the first visitor can change?",
+     "q": "Guests usually play music before they enter.",
      "o": [
-      "The family’s luck",
-      "The family’s plans",
-      "The family’s habits"
+      "True",
+      "False"
      ],
-     "a": "The family’s luck",
-     "ev": "many people believe that the first visitor of the New Year brings good or bad luck for the whole year"
+     "a": "True",
+     "fixed": true,
+     "ev": "In our family, every guest plays a little drum before coming in for the New Year meal."
     },
     {
-     "q": "What kind of person does Grandma look for?",
+     "q": "The custom began last year.",
      "o": [
-      "Nice and happy",
-      "Rich and famous",
-      "Young and strong"
+      "True",
+      "False"
      ],
-     "a": "Nice and happy",
-     "ev": "Every year she chooses someone kind and cheerful"
+     "a": "False",
+     "fixed": true,
+     "ev": "Grandpa started the custom when my mother was a child."
     },
     {
-     "q": "What do people like about Uncle Bình?",
+     "q": "Grandpa asked for a louder drum.",
      "o": [
-      "His voice",
-      "His cooking",
-      "His clothes"
+      "True",
+      "False"
      ],
-     "a": "His voice",
-     "ev": "his voice makes everybody smile"
+     "a": "False",
+     "fixed": true,
+     "ev": "Last year Grandpa had a headache and wanted the house to stay quiet."
     },
     {
-     "q": "What was the reason for staying at home after eleven?",
+     "q": "The writer’s sister had an idea for a quieter activity.",
      "o": [
-      "The custom",
-      "The rain",
-      "The housework"
+      "True",
+      "False"
      ],
-     "a": "The custom",
-     "ev": "If you go out and come back after midnight, you are the first visitor!"
+     "a": "True",
+     "fixed": true,
+     "ev": "My sister suggested that we tap the beat on our hands instead."
     },
     {
-     "q": "Who was the first visitor last year?",
+     "q": "The writer taught the children the new activity.",
      "o": [
-      "The neighbour’s dog",
-      "Uncle Bình",
-      "A small cat"
+      "True",
+      "False"
      ],
-     "a": "The neighbour’s dog",
-     "ev": "It was Vàng, our neighbour’s dog."
+     "a": "False",
+     "fixed": true,
+     "ev": "She showed the younger children what to do while I met people at the gate."
     },
     {
-     "q": "How did the writer feel about it?",
+     "q": "Grandpa could see the guests as they arrived.",
      "o": [
-      "It was funny",
-      "It was frightening",
-      "It was boring"
+      "True",
+      "False"
      ],
-     "a": "It was funny",
-     "ev": "I burst out laughing"
+     "a": "True",
+     "fixed": true,
+     "ev": "Grandpa sat in the hall and watched each visitor’s hands."
     },
     {
-     "q": "What did Grandma think about the visit?",
+     "q": "Grandpa needed to see the visitor’s face to recognise the beat.",
      "o": [
-      "It was lucky",
-      "It was unlucky",
-      "It was too noisy"
+      "True",
+      "False"
      ],
-     "a": "It was lucky",
-     "ev": "“When a dog comes into your house, it brings good luck,” she said."
+     "a": "False",
+     "fixed": true,
+     "ev": "He even recognised my uncle’s beat before he saw his face."
     },
     {
-     "q": "Who does Grandma want as the first visitor this year?",
+     "q": "There are now two ways to join in.",
      "o": [
-      "The dog",
-      "Uncle Bình",
-      "The writer’s brother"
+      "True",
+      "False"
      ],
-     "a": "The dog",
-     "ev": "The dog is going to come in first!"
+     "a": "True",
+     "fixed": true,
+     "ev": "This year the drum is back, but guests can choose to use their hands too. Both ways make everyone feel welcome."
     }
    ]
   },
@@ -1988,56 +2023,48 @@ window.A2_UNITS[21] = {
    "id": "sp-w",
    "stage": "speak",
    "type": "words",
-   "title": "Useful expressions",
+   "title": "Useful phrases",
    "tag": "Speaking · language bank",
    "words": [
     [
-     "🎂",
-     "How do you celebrate",
-     "/ˌhaʊ də jə ˈselɪbreɪt/",
+     "📆",
+     "once a year",
+     "/wʌns ə ˈjɪə/",
      "phrase",
-     "Bạn ăn mừng … thế nào?",
-     "**How do you celebrate** your birthday?"
+     "mỗi năm một lần",
+     "We meet **once a year**."
     ],
     [
-     "📅",
-     "It takes place in",
-     "/ɪt ˌteɪks ˈpleɪs ɪn/",
+     "🎊",
+     "join in",
+     "/dʒɔɪn ˈɪn/",
      "phrase",
-     "Nó diễn ra vào, ở",
-     "**It takes place in** the spring."
+     "tham gia",
+     "Can we **join in**?"
     ],
     [
-     "🍡",
-     "It’s a kind of",
-     "/ɪts ə ˈkaɪnd əv/",
+     "🎭",
+     "dress up",
+     "/dres ˈʌp/",
      "phrase",
-     "Đó là một loại",
-     "What’s xôi? **It’s a kind of** sticky rice."
+     "hóa trang",
+     "We **dress up** as animals."
     ],
     [
-     "⭐",
-     "The best part is",
-     "/ðə ˌbest ˈpɑːt ɪz/",
+     "🍽️",
+     "share a meal",
+     "/ʃeər ə ˈmiːl/",
      "phrase",
-     "Phần hay nhất là",
-     "**The best part is** the music."
+     "dùng bữa cùng nhau",
+     "We **share a meal** after the walk."
     ],
     [
-     "💌",
-     "Would you like to come",
-     "/ˌwʊd jə laɪk tə ˈkʌm/",
+     "🙏",
+     "show respect",
+     "/ʃəʊ rɪˈspekt/",
      "phrase",
-     "Bạn có muốn đến không?",
-     "We’re having a party. **Would you like to come**?"
-    ],
-    [
-     "😃",
-     "I’d love to",
-     "/aɪd ˈlʌv tə/",
-     "phrase",
-     "Mình rất muốn",
-     "‘Can you help us?’ ‘**I’d love to**!’"
+     "thể hiện sự tôn trọng",
+     "We listen quietly to **show respect**."
     ]
    ]
   },
@@ -2046,143 +2073,138 @@ window.A2_UNITS[21] = {
    "stage": "speak",
    "type": "pairs",
    "title": "Find the reply",
-   "lead": "Match the lines. Then cover the replies and practise with a partner.",
+   "lead": "Match each question to its reply. Cover the replies and practise in pairs.",
+   "right": [
+    "At the river gate.",
+    "Please put up these flags.",
+    "On the first Sunday in May.",
+    "The oldest child.",
+    "We move inside.",
+    "To show the way home.",
+    "Yes, but ask people first."
+   ],
    "items": [
     {
-     "t": "match",
-     "q": "How do you celebrate the end of the school year?",
-     "a": "We have a party, and our teacher makes a speech."
+     "q": "When does the walk take place?",
+     "a": "On the first Sunday in May.",
+     "t": "match"
     },
     {
-     "t": "match",
-     "q": "When does the flower festival take place?",
-     "a": "In December. The weather is lovely then."
+     "q": "Who leads the parade?",
+     "a": "The oldest child.",
+     "t": "match"
     },
     {
-     "t": "match",
-     "q": "What’s bánh tét?",
-     "a": "It’s a kind of rice cake."
+     "q": "Why do you carry lights?",
+     "a": "To show the way home.",
+     "t": "match"
     },
     {
-     "t": "match",
-     "q": "Would you like to come to my party?",
-     "a": "I’d love to! What time does it start?"
+     "q": "Where does the walk end?",
+     "a": "At the river gate.",
+     "t": "match"
     },
     {
-     "t": "match",
-     "q": "Do I have to wear a costume?",
-     "a": "Yes, it’s a fancy dress party."
+     "q": "How can I help?",
+     "a": "Please put up these flags.",
+     "t": "match"
     },
     {
-     "t": "match",
-     "q": "What’s the best part of the parade?",
-     "a": "The dragon, of course! It’s amazing."
+     "q": "Can I take photos?",
+     "a": "Yes, but ask people first.",
+     "t": "match"
     },
     {
-     "t": "match",
-     "q": "Can I take photos of the dancers?",
-     "a": "Yes, but please ask them first."
+     "q": "What if it rains?",
+     "a": "We move inside.",
+     "t": "match"
     }
-   ],
-   "right": [
-    "I’d love to! What time does it start?",
-    "The dragon, of course! It’s amazing.",
-    "We have a party, and our teacher makes a speech.",
-    "Yes, but please ask them first.",
-    "In December. The weather is lovely then.",
-    "It’s a kind of rice cake.",
-    "Yes, it’s a fancy dress party."
    ]
   },
   {
    "id": "sp-gap",
    "stage": "speak",
    "type": "gap",
-   "title": "One day, two celebrations",
-   "lead": "Keep your information private. Take turns to ask and answer. Agree on a result, then switch roles.",
+   "title": "Help a guest join in",
+   "lead": "Keep the other role hidden. Find one activity that works for both visitors. Agree on a time, a place and what to bring.",
    "roles": [
     {
      "name": "Student A",
-     "who": "You know about the celebrations",
+     "who": "New neighbour",
      "info": [
-      "The Flower Fair is on Saturday from 8 a.m. to noon at the town hall. It is free. The parade is at ten.",
-      "The River Festival is on Saturday from 4 p.m. to 9 p.m. by the bridge. Tickets are 30,000 dong. There are boat races and traditional music.",
-      "People can wear costumes and take photos at both celebrations."
+      "You can arrive at 5.30 pm.",
+      "Your little brother dislikes loud music.",
+      "You can bring paper and coloured pencils."
      ],
      "ask": [
-      "When is Mia free on Saturday?",
-      "What does Mia like?",
-      "How much can Mia spend?"
+      "Which activity can we join?",
+      "Where can we sit quietly?",
+      "What should we bring?"
      ]
     },
     {
      "name": "Student B",
-     "who": "You know your visitor, Mia",
+     "who": "Host",
      "info": [
-      "Mia is coming to your town for the first time. Mia’s train arrives on Saturday at one o’clock.",
-      "Mia loves music and wants to take lots of photos.",
-      "Mia has 50,000 dong for a ticket."
+      "Drumming starts at five in the yard.",
+      "At six, families make cards in the quiet room upstairs.",
+      "Bring pencils. Paper is provided. A family story is shared at seven."
      ],
      "ask": [
-      "When does each celebration start and finish?",
-      "What can you see there?",
-      "How much are the tickets?"
+      "When will you arrive?",
+      "What does your brother like or dislike?",
+      "Do you have any art supplies?"
      ]
     }
    ],
    "useful": [
-    "How do you celebrate",
-    "It takes place in",
-    "It’s a kind of",
-    "The best part is",
-    "Would you like to come",
-    "I’d love to"
+    "It takes place …",
+    "Would you like to …?",
+    "Is it OK to …?",
+    "You can join in by …",
+    "We’re looking forward to …"
    ],
    "model": [
-    "**A:** There are two celebrations on Saturday. When is Mia free?",
-    "**B:** Mia’s train arrives at one o’clock.",
-    "**A:** Oh no! The Flower Fair finishes at noon. What about the River Festival?",
-    "**B:** When does it start, and what can you see there?",
-    "**A:** It starts at four and goes on until nine. There are boat races and traditional music.",
-    "**B:** Great! Mia loves music. How much are the tickets?",
-    "**A:** Only 30,000 dong. The best part is the last boat race.",
-    "**B:** Perfect. Let’s invite Mia to the River Festival!"
+    "**A**  Can we come at half past five?",
+    "**B**  Of course. Would you like to join the drummers?",
+    "**A**  My brother dislikes loud music. Is there a quiet activity?",
+    "**B**  We make cards upstairs at six. Can you bring pencils?",
+    "**A**  Yes. Do we need paper?",
+    "**B**  No, we have some. Stay for a story at seven."
    ]
   },
   {
    "id": "sp-task",
    "stage": "speak",
    "type": "speak",
-   "title": "Explain it to a visitor",
+   "title": "Welcome a first-time visitor",
    "icon": "🎯",
-   "task": "A visitor from another country is staying with your family. Explain a celebration and invite your visitor to join in. Does your visitor know what to do, wear or bring?",
+   "task": "Explain a real or imagined celebration and help a visitor take part respectfully.",
    "steps": [
-    "Choose a celebration. Say when and where it takes place.",
-    "Explain two customs. Your visitor is curious and asks about everything.",
-    "Invite your visitor. Say what to wear or bring, then swap roles."
+    "Give the name, time and place.",
+    "Explain two customs and the reason for one of them.",
+    "The visitor asks what to wear and whether photos are welcome.",
+    "Agree on an activity and switch roles."
    ],
    "useful": [
-    "How do you celebrate",
-    "It takes place in",
-    "It’s a kind of",
-    "The best part is",
-    "Would you like to come",
-    "I’d love to"
+    "It takes place …",
+    "Would you like to …?",
+    "Is it OK to …?",
+    "You can join in by …",
+    "We’re looking forward to …"
    ],
    "timer": 150,
    "record": true,
    "rubric": true,
    "model": [
-    "**Visitor:** What are you making? It smells great!",
-    "**Host:** Bánh chưng for Tết. It’s a kind of rice cake.",
-    "**Visitor:** When does Tết take place?",
-    "**Host:** In January or February. It’s our New Year, and the whole family comes home.",
-    "**Visitor:** Why are those envelopes red?",
-    "**Host:** Red is a lucky colour. We put money in them for the children.",
-    "**Visitor:** What a lovely custom! What’s the best part for you?",
-    "**Host:** The big dinner on the last night of the year. Would you like to come?",
-    "**Visitor:** I’d love to! What should I bring?",
-    "**Host:** Just bring a big smile!"
+    "**A**  Our family has a special meal on the first day of Tết.",
+    "**B**  What happens first?",
+    "**A**  We greet our grandparents to show respect. Then we share lunch.",
+    "**B**  What should I wear?",
+    "**A**  Wear something smart and comfortable.",
+    "**B**  Can I take photos?",
+    "**A**  Please ask first. Would you like to help set the table?",
+    "**B**  Of course. I’m looking forward to meeting everyone."
    ]
   },
   {
@@ -2190,147 +2212,129 @@ window.A2_UNITS[21] = {
    "stage": "write",
    "type": "read",
    "title": "Read like a writer",
-   "lead": "Read the model paragraph. Find the topic sentence, the details and the closing sentence.",
+   "tag": "Writing · model paragraph",
+   "textIcon": "📝",
    "textTitle": "A celebration I love",
-   "textIcon": "🎏",
-   "numbered": false,
+   "lead": "Read the model. Find the opening idea, supporting details and closing thought.",
    "text": [
-    "The celebration I love most is the fishing festival in my grandparents’ village. It takes place on the beach every spring. First, the fishermen ask the sea for good weather and lots of fish. Then there’s a noisy parade with drums, flags and traditional costumes. My cousins and I always take lots of photos of the boats. In the evening, the whole village has dinner together on the sand. I always look forward to this festival because it makes everyone feel like one big family."
+    "The celebration I love most is the Mid-Autumn Festival with my cousins. Every year, we meet at my grandmother’s house just before sunset. We put up paper decorations and share small pieces of mooncake. As soon as it gets dark, we carry our lanterns down the street. My little cousin always walks in front with a bright red star. I look forward to this evening because even our busiest relatives make time for one another."
    ],
    "items": [
     {
-     "q": "Which celebration does the writer describe?",
+     "q": "What is the topic?",
      "o": [
-      "A fishing festival",
-      "A birthday party",
-      "A music show"
+      "A favourite festival",
+      "A family trip",
+      "A school day"
      ],
-     "a": "A fishing festival",
-     "ev": "The celebration I love most is the fishing festival in my grandparents’ village."
+     "a": "A favourite festival",
+     "ev": "The celebration I love most is the Mid-Autumn Festival with my cousins."
     },
     {
-     "q": "When does the festival take place?",
+     "q": "Where does the family meet?",
      "o": [
-      "In spring",
-      "In summer",
-      "In winter"
+      "At Grandma’s house",
+      "At a park",
+      "At a shop"
      ],
-     "a": "In spring",
-     "ev": "It takes place on the beach every spring."
+     "a": "At Grandma’s house",
+     "ev": "Every year, we meet at my grandmother’s house just before sunset."
     },
     {
-     "q": "What does everybody do in the evening?",
+     "q": "When do they take their lanterns outside?",
      "o": [
-      "They eat together",
-      "They go fishing",
-      "They watch the parade"
+      "When it gets dark",
+      "Before lunch",
+      "At sunrise"
      ],
-     "a": "They eat together",
-     "ev": "In the evening, the whole village has dinner together on the sand."
+     "a": "When it gets dark",
+     "ev": "We put up paper decorations and share small pieces of mooncake. As soon as it gets dark, we carry our lanterns down the street."
     },
     {
-     "q": "What does the writer explain in the closing sentence?",
+     "q": "Why does the writer look forward to it?",
      "o": [
-      "Why this festival is special",
-      "How to get to the village",
-      "What to wear"
+      "The family gets together.",
+      "There are prizes.",
+      "Classes finish early."
      ],
-     "a": "Why this festival is special",
-     "ev": "I always look forward to this festival because it makes everyone feel like one big family."
+     "a": "The family gets together.",
+     "ev": "I look forward to this evening because even our busiest relatives make time for one another."
     }
-   ]
+   ],
+   "numbered": false
   },
   {
    "id": "w-task",
    "stage": "write",
    "type": "write",
-   "title": "Write about a celebration",
-   "task": "Write **one short paragraph** (**70–90 words**) about **a celebration you love**. Say when it takes place and what people do.",
+   "title": "A celebration I love",
+   "task": "Write **one short paragraph** (**70–90 words**) about **a celebration I love**. Describe one celebration you really enjoy.",
    "plan": [
-    "**Topic sentence:** name the celebration. *The celebration I love most is …*",
-    "**When and where:** say when and where it takes place.",
-    "**What people do:** describe two or three customs in order. *First, … Then … In the evening, …*",
-    "**Closing sentence:** say why you love it. *I always look forward to it because …*"
+    "**Topic sentence:** Name the celebration and who joins you.",
+    "Say when and where it takes place.",
+    "Describe two customs in order. Add a detail you remember.",
+    "**Closing sentence:** Explain how this occasion makes you feel."
    ],
    "checklist": [
-    "My first sentence names the celebration.",
-    "I said when and where it takes place.",
-    "I described two or three customs in order.",
-    "I used at least five words from this Unit.",
+    "My first sentence introduces the topic.",
+    "I used three celebration words and a time expression.",
+    "I included a personal detail.",
     "I wrote one paragraph with 70–90 words."
    ],
    "min": 70,
    "max": 90,
+   "draft": true,
    "model": [
     "A celebration I love",
-    "The celebration I love most is the fishing festival in my grandparents’ village. It takes place on the beach every spring. First, the fishermen ask the sea for good weather and lots of fish. Then there’s a noisy parade with drums, flags and traditional costumes. My cousins and I always take lots of photos of the boats. In the evening, the whole village has dinner together on the sand. I always look forward to this festival because it makes everyone feel like one big family."
-   ],
-   "draft": true
+    "The celebration I love most is the Mid-Autumn Festival with my cousins. Every year, we meet at my grandmother’s house just before sunset. We put up paper decorations and share small pieces of mooncake. As soon as it gets dark, we carry our lanterns down the street. My little cousin always walks in front with a bright red star. I look forward to this evening because even our busiest relatives make time for one another."
+   ]
   },
   {
    "id": "u-check",
    "stage": "review",
    "type": "practice",
    "title": "Quick check",
-   "lead": "Choose the best answer. Explain two answers to a partner.",
+   "lead": "Choose the best answer. Explain two choices to a partner.",
    "cols": true,
    "items": [
     {
-     "q": "The actors wore long red ___ in the school play.",
-     "o": [
-      "costumes",
-      "habits",
-      "swords"
-     ],
-     "a": "costumes"
-    },
-    {
-     "q": "Please be quiet. You’re making too much ___!",
-     "o": [
-      "noise",
-      "mood",
-      "speech"
-     ],
-     "a": "noise"
-    },
-    {
-     "q": "Can you ___ what’s in this box? I’ll give you a clue.",
-     "o": [
-      "guess",
-      "joke",
-      "burst"
-     ],
-     "a": "guess"
-    },
-    {
-     "q": "Phone me as ___ as you get home, please.",
-     "o": [
-      "soon",
-      "quick",
-      "early"
-     ],
-     "a": "soon"
-    },
-    {
-     "q": "What ___ of music do they play at your parties?",
-     "o": [
-      "kind",
-      "reason",
-      "show"
-     ],
-     "a": "kind"
-    },
-    {
-     "q": "Let’s put ___ the lanterns before the guests arrive.",
+     "q": "We all helped to put ___ the stars.",
      "o": [
       "up",
-      "after",
-      "against"
+      "of",
+      "after"
      ],
      "a": "up"
     },
     {
-     "q": "The market was so ___ that we couldn’t move.",
+     "q": "The dance takes ___ at noon.",
+     "o": [
+      "place",
+      "part",
+      "photos"
+     ],
+     "a": "place"
+    },
+    {
+     "q": "You can hear her clear singing ___.",
+     "o": [
+      "voice",
+      "sword",
+      "parade"
+     ],
+     "a": "voice"
+    },
+    {
+     "q": "The children laughed ___ the joke.",
+     "o": [
+      "at",
+      "of",
+      "to"
+     ],
+     "a": "at"
+    },
+    {
+     "q": "The hall was full of people. It was ___.",
      "o": [
       "crowded",
       "curious",
@@ -2339,7 +2343,34 @@ window.A2_UNITS[21] = {
      "a": "crowded"
     },
     {
-     "q": "My little brother was ___ of the big mask.",
+     "q": "Can you ___ who is wearing that mask?",
+     "o": [
+      "guess",
+      "spray",
+      "burst"
+     ],
+     "a": "guess"
+    },
+    {
+     "q": "We’re looking forward to ___ our cousins.",
+     "o": [
+      "seeing",
+      "see",
+      "saw"
+     ],
+     "a": "seeing"
+    },
+    {
+     "q": "The dancers wore ___ clothes.",
+     "o": [
+      "traditional",
+      "tradition",
+      "traditionally"
+     ],
+     "a": "traditional"
+    },
+    {
+     "q": "The children were ___ by the sudden noise.",
      "o": [
       "frightened",
       "frightening",
@@ -2348,22 +2379,13 @@ window.A2_UNITS[21] = {
      "a": "frightened"
     },
     {
-     "q": "The boy ___ to be a statue. He didn’t move at all.",
+     "q": "The clown made the room ring with ___.",
      "o": [
-      "pretended",
-      "judged",
-      "returned"
+      "laughter",
+      "lucky",
+      "funny"
      ],
-     "a": "pretended"
-    },
-    {
-     "q": "The ___ for their wedding took six months.",
-     "o": [
-      "preparations",
-      "prepare",
-      "prepared"
-     ],
-     "a": "preparations"
+     "a": "laughter"
     }
    ]
   },
@@ -2371,14 +2393,14 @@ window.A2_UNITS[21] = {
    "id": "u-wrap",
    "stage": "review",
    "type": "wrap",
-   "title": "Ready to move on?",
+   "title": "What can you do now?",
    "cando": [
-    "talk about festivals, parties and customs.",
-    "understand when and how people celebrate.",
-    "explain a celebration to a visitor.",
+    "name the people, objects and actions at a celebration.",
+    "compare two traditions and find details in an invitation.",
+    "explain a custom to a visitor and help them join in.",
     "write a short paragraph about a celebration I love."
    ],
-   "extra": "Ask an older person in your family about a custom from their childhood. Tell your class about it in English."
+   "extra": "Explain one family custom to someone who has never seen it. Then complete the six homework parts."
   }
  ]
 };

@@ -4,425 +4,428 @@ window.A2_HOMEWORK[107] = {
  "title": "Review 7",
  "unitTitle": "Units 19, 20 and 21",
  "heading": "Review 7 ==homework==",
- "intro": "Complete 50 vocabulary questions and 50 grammar questions. Each part is marked automatically. Reach the pass mark in both parts to finish.",
+ "intro": "Complete 50 vocabulary questions and 50 grammar questions. Reach the pass mark in each part to finish.",
  "audio": {},
  "parts": [
   {
    "id": "vocab",
    "title": "Vocabulary (50 questions)",
    "icon": "📚",
-   "instructions": "Choose the best answer in 1–40. Use the word given to form the missing word in 41–50.",
+   "instructions": "Choose the best answer in 1–40. Form a word from the prompt in 41–50.",
    "cols": true,
    "items": [
     {
-     "q": "The children made a boat out of an old ___ box.",
+     "q": "Our town holds a film ___ with prizes for directors.",
      "o": [
-      "cardboard",
-      "treasure",
-      "costume"
+      "festival",
+      "habit",
+      "mood"
      ],
-     "a": "cardboard"
+     "a": "festival"
     },
     {
-     "q": "There are no animals in this ___. It only has clowns and acrobats.",
+     "q": "You can buy cakes and play games at the summer ___.",
+     "o": [
+      "fair",
+      "voice",
+      "reason"
+     ],
+     "a": "fair"
+    },
+    {
+     "q": "The acrobats work in a travelling ___.",
      "o": [
       "circus",
-      "town hall",
+      "sword",
       "speech"
      ],
      "a": "circus"
     },
     {
-     "q": "Trinh is making a witch’s ___ for Halloween.",
+     "q": "The mayor has an office in the town ___.",
+     "o": [
+      "hall",
+      "voice",
+      "crowd"
+     ],
+     "a": "hall"
+    },
+    {
+     "q": "Floats and marching bands are part of the street ___.",
+     "o": [
+      "parade",
+      "cardboard",
+      "habit"
+     ],
+     "a": "parade"
+    },
+    {
+     "q": "The children followed a map to find buried ___.",
+     "o": [
+      "treasure",
+      "noise",
+      "mood"
+     ],
+     "a": "treasure"
+    },
+    {
+     "q": "The knight held a shield and a wooden ___.",
+     "o": [
+      "sword",
+      "reason",
+      "voice"
+     ],
+     "a": "sword"
+    },
+    {
+     "q": "We recycled an old ___ box to make the castle.",
+     "o": [
+      "cardboard",
+      "crowded",
+      "curious"
+     ],
+     "a": "cardboard"
+    },
+    {
+     "q": "The actor changed into a pirate ___ backstage.",
      "o": [
       "costume",
-      "habit",
-      "noise"
+      "festival",
+      "speech"
      ],
      "a": "costume"
     },
     {
-     "q": "We won a toy bear at the village ___.",
+     "q": "Please hang the last paper ___ on that branch.",
      "o": [
-      "fair",
-      "voice",
+      "decoration",
+      "parade",
+      "habit"
+     ],
+     "a": "decoration"
+    },
+    {
+     "q": "The bride’s father gave a short ___.",
+     "o": [
+      "speech",
+      "costume",
       "mood"
      ],
-     "a": "fair"
+     "a": "speech"
     },
     {
-     "q": "Thousands of fans come to the jazz ___ every July.",
+     "q": "I knew it was my sister by the sound of her ___.",
      "o": [
-      "festival",
-      "habit",
-      "sword"
-     ],
-     "a": "festival"
-    },
-    {
-     "q": "It rained, but we still had a lot of ___ at the beach.",
-     "o": [
-      "fun",
+      "voice",
       "fair",
+      "cardboard"
+     ],
+     "a": "voice"
+    },
+    {
+     "q": "There was a loud ___ when the drum fell over.",
+     "o": [
+      "noise",
+      "treasure",
       "reason"
      ],
-     "a": "fun"
+     "a": "noise"
     },
     {
-     "q": "Biting your pen is a silly ___.",
+     "q": "We heard a high ___ from the ghost train.",
+     "o": [
+      "scream",
+      "organiser",
+      "fair"
+     ],
+     "a": "scream"
+    },
+    {
+     "q": "Grandpa was in a happy ___ after the concert.",
+     "o": [
+      "mood",
+      "speech",
+      "parade"
+     ],
+     "a": "mood"
+    },
+    {
+     "q": "Checking the doors before bed is a good ___.",
      "o": [
       "habit",
-      "mood",
+      "circus",
       "show"
      ],
      "a": "habit"
     },
     {
-     "q": "Mum is in a good ___ because she’s got a new job.",
-     "o": [
-      "mood",
-      "voice",
-      "habit"
-     ],
-     "a": "mood"
-    },
-    {
-     "q": "The washing machine is making a terrible ___.",
-     "o": [
-      "noise",
-      "speech",
-      "show"
-     ],
-     "a": "noise"
-    },
-    {
-     "q": "The police stopped the cars because the ___ was coming.",
-     "o": [
-      "parade",
-      "decoration",
-      "treasure"
-     ],
-     "a": "parade"
-    },
-    {
-     "q": "Why are you laughing? There must be a ___!",
+     "q": "What was the ___ for closing the bridge?",
      "o": [
       "reason",
-      "habit",
-      "mood"
+      "treasure",
+      "sword"
      ],
      "a": "reason"
     },
     {
-     "q": "We’ve got tickets for a magic ___ on Saturday.",
+     "q": "The puppet ___ lasted half an hour.",
      "o": [
       "show",
       "mood",
-      "scream"
+      "voice"
      ],
      "a": "show"
     },
     {
-     "q": "Their wedding was at the ___, and the mayor was there, too.",
+     "q": "We had so much ___ trying to dance together.",
      "o": [
-      "town hall",
-      "sword",
-      "cardboard"
+      "fun",
+      "custom",
+      "parade"
      ],
-     "a": "town hall"
+     "a": "fun"
     },
     {
-     "q": "The divers found some gold ___ in an old ship.",
+     "q": "Our event ___ has booked a stage and three bands.",
      "o": [
-      "treasure",
-      "cardboard",
-      "noise"
+      "organiser",
+      "decoration",
+      "habit"
      ],
-     "a": "treasure"
+     "a": "organiser"
     },
     {
-     "q": "The size of the cake ___ all the guests.",
+     "q": "Please ___ the empty basket to its owner.",
      "o": [
-      "amazed",
-      "guessed",
-      "joked"
+      "return",
+      "joke",
+      "smile"
      ],
-     "a": "amazed"
+     "a": "return"
     },
     {
-     "q": "Don’t sit on that balloon, or it will ___!",
+     "q": "The balloon ___ when it touched a sharp branch.",
      "o": [
       "burst",
-      "spray",
-      "smile"
+      "judged",
+      "smiled"
      ],
      "a": "burst"
     },
     {
-     "q": "After a short break, the players ___ the game.",
-     "o": [
-      "continued",
-      "invited",
-      "burst"
-     ],
-     "a": "continued"
-    },
-    {
-     "q": "You’ll never ___ who I met today!",
-     "o": [
-      "guess",
-      "judge",
-      "report"
-     ],
-     "a": "guess"
-    },
-    {
-     "q": "My parents ___ all our neighbours to the barbecue.",
-     "o": [
-      "invited",
-      "reported",
-      "pretended"
-     ],
-     "a": "invited"
-    },
-    {
-     "q": "Three teachers are going to ___ the singing competition.",
+     "q": "Will two chefs ___ the cooking competition?",
      "o": [
       "judge",
-      "smile",
-      "joke"
+      "spray",
+      "scream"
      ],
      "a": "judge"
     },
     {
-     "q": "The fox ___ to be dead, but then it ran away.",
+     "q": "Let’s ___ we are explorers on a desert island.",
      "o": [
-      "pretended",
-      "judged",
-      "sprayed"
+      "pretend",
+      "spray",
+      "invite"
      ],
-     "a": "pretended"
+     "a": "pretend"
     },
     {
-     "q": "We left the hotel at nine and ___ in the evening.",
+     "q": "Can you ___ the number of beans in this jar?",
      "o": [
-      "returned",
-      "prepared",
-      "guessed"
+      "guess",
+      "burst",
+      "smile"
      ],
-     "a": "returned"
+     "a": "guess"
     },
     {
-     "q": "The children ___ each other with water from plastic bottles.",
+     "q": "I have to ___ the fruit before the guests arrive.",
      "o": [
-      "sprayed",
-      "joked",
-      "returned"
+      "prepare",
+      "laugh",
+      "scream"
      ],
-     "a": "sprayed"
+     "a": "prepare"
     },
     {
-     "q": "Sorry, please go ___ with your story.",
+     "q": "The children use little bottles to ___ water at us.",
+     "o": [
+      "spray",
+      "organise",
+      "joke"
+     ],
+     "a": "spray"
+    },
+    {
+     "q": "Which neighbours should we ___ to the meal?",
+     "o": [
+      "invite",
+      "continue",
+      "return"
+     ],
+     "a": "invite"
+    },
+    {
+     "q": "Our class wants to ___ a concert for charity.",
+     "o": [
+      "organise",
+      "smile",
+      "burst"
+     ],
+     "a": "organise"
+    },
+    {
+     "q": "The school newspaper will ___ the results tomorrow.",
+     "o": [
+      "report",
+      "pretend",
+      "spray"
+     ],
+     "a": "report"
+    },
+    {
+     "q": "The music went ___ for another hour.",
      "o": [
       "on",
-      "up",
-      "after"
+      "after",
+      "up"
      ],
      "a": "on"
     },
     {
-     "q": "We put ___ our tent next to the river.",
-     "o": [
-      "up",
-      "after",
-      "against"
-     ],
-     "a": "up"
-    },
-    {
-     "q": "The farmer ran ___ the goat and caught it.",
+     "q": "The puppy began to run ___ the falling leaves.",
      "o": [
       "after",
-      "up",
-      "as"
+      "on",
+      "of"
      ],
      "a": "after"
     },
     {
-     "q": "Everyone stood up as ___ as the head teacher came in.",
+     "q": "Let’s put ___ a welcome banner by the gate.",
      "o": [
-      "soon",
-      "much",
-      "early"
+      "up",
+      "to",
+      "at"
      ],
-     "a": "soon"
+     "a": "up"
     },
     {
-     "q": "Are you coming to my fancy ___ party? I’m going to be a robot!",
+     "q": "They were looking forward ___ meeting their cousins.",
      "o": [
-      "dress",
-      "clothes",
-      "costume"
+      "to",
+      "with",
+      "on"
      ],
-     "a": "dress"
+     "a": "to"
     },
     {
-     "q": "Grandpa is looking ___ to your visit.",
+     "q": "We clapped as soon ___ the singer appeared.",
      "o": [
-      "forward",
-      "after",
-      "past"
+      "as",
+      "of",
+      "at"
      ],
-     "a": "forward"
+     "a": "as"
     },
     {
-     "q": "My friends laughed ___ my new haircut.",
+     "q": "The children laughed ___ the clown’s silly hat.",
      "o": [
       "at",
-      "to",
+      "from",
       "of"
      ],
      "a": "at"
     },
     {
-     "q": "The final match took ___ in a huge stadium.",
+     "q": "What kind ___ dance are you learning?",
+     "o": [
+      "of",
+      "at",
+      "to"
+     ],
+     "a": "of"
+    },
+    {
+     "q": "The ceremony will take ___ inside the library.",
      "o": [
       "place",
-      "part",
-      "time"
+      "photos",
+      "dress"
      ],
      "a": "place"
     },
     {
-     "q": "I walk ___ your house on my way to school.",
+     "q": "Walk ___ the café and turn left at the next shop.",
      "o": [
       "past",
-      "after",
-      "at"
+      "against",
+      "to"
      ],
      "a": "past"
     },
     {
-     "q": "The whole village fought ___ the fire for three hours.",
+     "q": "The team fought ___ a plan to close the club.",
      "o": [
       "against",
-      "after",
-      "past"
+      "past",
+      "up"
      ],
      "a": "against"
     },
     {
-     "q": "Nguyễn is a very ___ family name in Vietnam.",
-     "o": [
-      "common",
-      "whole",
-      "curious"
-     ],
-     "a": "common"
+     "q": "We watched in ___ as the magician disappeared.",
+     "a": "amazement",
+     "hint": "**AMAZE**"
     },
     {
-     "q": "The last bus is always ___, so we usually stand.",
-     "o": [
-      "crowded",
-      "curious",
-      "common"
-     ],
-     "a": "crowded"
-    },
-    {
-     "q": "My little sister is very ___. She asks questions all day long.",
-     "o": [
-      "curious",
-      "crowded",
-      "whole"
-     ],
-     "a": "curious"
-    },
-    {
-     "q": "This milk tastes ___. How old is it?",
-     "o": [
-      "strange",
-      "common",
-      "whole"
-     ],
-     "a": "strange"
-    },
-    {
-     "q": "I read the ___ book in one day!",
-     "o": [
-      "whole",
-      "crowded",
-      "curious"
-     ],
-     "a": "whole"
-    },
-    {
-     "q": "He walked ___ to take a better photo, and he fell into the pool!",
-     "o": [
-      "backwards",
-      "especially",
-      "indeed"
-     ],
-     "a": "backwards"
-    },
-    {
-     "q": "Take a coat. It’s cold here, ___ at night.",
-     "o": [
-      "especially",
-      "indeed",
-      "forwards"
-     ],
-     "a": "especially"
-    },
-    {
-     "q": "The ___ on the walls were made by the students.",
-     "a": "decorations",
-     "hint": "**DECORATE**"
-    },
-    {
-     "q": "The library is ___ opposite the museum.",
-     "a": "directly",
-     "hint": "**DIRECT**"
-    },
-    {
-     "q": "I was so ___ by the storm that I hid under the bed.",
-     "a": "frightened",
-     "hint": "**FRIGHTEN**"
-    },
-    {
-     "q": "Her story was so ___ that we couldn’t stop laughing.",
-     "a": "funny",
-     "hint": "**FUN**"
-    },
-    {
-     "q": "The children’s ___ could be heard in the street.",
-     "a": "laughter",
-     "hint": "**LAUGH**"
-    },
-    {
-     "q": "We lost our tickets and missed the bus. What an ___ day!",
-     "a": "unlucky",
-     "hint": "**LUCK**"
-    },
-    {
-     "q": "The boys ate their soup very ___.",
+     "q": "The drummer played so ___ that we covered our ears.",
      "a": "noisily",
      "hint": "**NOISE**"
     },
     {
-     "q": "A ___ from the local newspaper asked us some questions.",
+     "q": "The lift goes ___ to the top floor without stopping.",
+     "a": [
+      "directly",
+      "direct"
+     ],
+     "hint": "**DIRECT**"
+    },
+    {
+     "q": "I couldn’t hear the actors over the audience’s ___.",
+     "a": "laughter",
+     "hint": "**LAUGH**"
+    },
+    {
+     "q": "The little boy felt ___ when the lights went out.",
+     "a": "frightened",
+     "hint": "**FRIGHTEN**"
+    },
+    {
+     "q": "The hall was too ___ to find a seat.",
+     "a": "crowded",
+     "hint": "**CROWD**"
+    },
+    {
+     "q": "We need your full ___ for the next two minutes.",
+     "a": "attention",
+     "hint": "**ATTEND**"
+    },
+    {
+     "q": "The young ___ works for the city newspaper.",
      "a": "reporter",
      "hint": "**REPORT**"
     },
     {
-     "q": "These hats are ___ made of palm leaves.",
+     "q": "These cakes are ___ served at weddings.",
      "a": "traditionally",
      "hint": "**TRADITION**"
     },
     {
-     "q": "The ten-year-old girl played the piano ___ well.",
-     "a": "amazingly",
-     "hint": "**AMAZE**"
+     "q": "How ___ we were to get the last two seats!",
+     "a": "lucky",
+     "hint": "**LUCK**"
     }
    ]
   },
@@ -430,38 +433,11 @@ window.A2_HOMEWORK[107] = {
    "id": "grammar",
    "title": "Grammar (50 questions)",
    "icon": "🧩",
-   "instructions": "Choose the correct answer in 1–20. Use the passive form of the words in brackets in 21–30. Write **a**, **an**, **the** or a dash (**–**) in 31–40. Correct the bold words in 41–50.",
+   "instructions": "Choose the best option in 1–40. A dash means no article. In 41–50, use the passive form of the verb given.",
    "cols": true,
    "items": [
     {
-     "q": "Glass ___ from sand.",
-     "o": [
-      "is made",
-      "makes",
-      "is making"
-     ],
-     "a": "is made"
-    },
-    {
-     "q": "Is that ___ moon or a street lamp?",
-     "o": [
-      "the",
-      "a",
-      "–"
-     ],
-     "a": "the"
-    },
-    {
-     "q": "The first text message ___ in 1992.",
-     "o": [
-      "was sent",
-      "sent",
-      "is sent"
-     ],
-     "a": "was sent"
-    },
-    {
-     "q": "Her cousin is ___ actor.",
+     "q": "My aunt is ___ architect.",
      "o": [
       "an",
       "a",
@@ -470,16 +446,7 @@ window.A2_HOMEWORK[107] = {
      "a": "an"
     },
     {
-     "q": "This castle ___ by thousands of tourists every year.",
-     "o": [
-      "is visited",
-      "visits",
-      "visiting"
-     ],
-     "a": "is visited"
-    },
-    {
-     "q": "There’s ___ spider in the bath! Help!",
+     "q": "It’s such ___ useful map!",
      "o": [
       "a",
       "an",
@@ -488,16 +455,79 @@ window.A2_HOMEWORK[107] = {
      "a": "a"
     },
     {
-     "q": "The prizes ___ next Monday.",
+     "q": "We waited for half ___ hour.",
      "o": [
-      "will be given",
-      "will give",
-      "were given"
+      "an",
+      "a",
+      "–"
      ],
-     "a": "will be given"
+     "a": "an"
     },
     {
-     "q": "___ Amazon is the longest river in South America.",
+     "q": "A ticket costs just ___ euro.",
+     "o": [
+      "a",
+      "an",
+      "–"
+     ],
+     "a": "a"
+    },
+    {
+     "q": "We saw ___ enormous kite for the first time.",
+     "o": [
+      "an",
+      "a",
+      "–"
+     ],
+     "a": "an"
+    },
+    {
+     "q": "What ___ wonderful surprise!",
+     "o": [
+      "a",
+      "an",
+      "–"
+     ],
+     "a": "a"
+    },
+    {
+     "q": "Leo wears ___ uniform to work.",
+     "o": [
+      "a",
+      "an",
+      "–"
+     ],
+     "a": "a"
+    },
+    {
+     "q": "It was ___ honour to meet the dancers.",
+     "o": [
+      "an",
+      "a",
+      "–"
+     ],
+     "a": "an"
+    },
+    {
+     "q": "She hopes to become ___ nurse one day.",
+     "o": [
+      "a",
+      "an",
+      "–"
+     ],
+     "a": "a"
+    },
+    {
+     "q": "It was ___ unusually quiet evening.",
+     "o": [
+      "an",
+      "a",
+      "–"
+     ],
+     "a": "an"
+    },
+    {
+     "q": "I found a ring. ___ ring had my name on it.",
      "o": [
       "The",
       "An",
@@ -506,332 +536,321 @@ window.A2_HOMEWORK[107] = {
      "a": "The"
     },
     {
-     "q": "Where ___ these photos taken?",
-     "o": [
-      "were",
-      "did",
-      "was"
-     ],
-     "a": "were"
-    },
-    {
-     "q": "My parents come from ___ Hải Phòng.",
-     "o": [
-      "–",
-      "the",
-      "a"
-     ],
-     "a": "–"
-    },
-    {
-     "q": "The costumes must ___ before six o’clock.",
-     "o": [
-      "be returned",
-      "return",
-      "be return"
-     ],
-     "a": "be returned"
-    },
-    {
-     "q": "We stayed in ___ United States for a month.",
+     "q": "Look at ___ moon tonight!",
      "o": [
       "the",
-      "–",
+      "a",
       "an"
      ],
      "a": "the"
     },
     {
-     "q": "The cake was decorated ___ my sister.",
+     "q": "They crossed ___ Atlantic by boat.",
+     "o": [
+      "the",
+      "an",
+      "a"
+     ],
+     "a": "the"
+    },
+    {
+     "q": "My cousins live in ___ Canada.",
+     "o": [
+      "–",
+      "a",
+      "the"
+     ],
+     "a": "–"
+    },
+    {
+     "q": "The capital of ___ United Kingdom is London.",
+     "o": [
+      "the",
+      "a",
+      "an"
+     ],
+     "a": "the"
+    },
+    {
+     "q": "We toured ___ Asia by train.",
+     "o": [
+      "–",
+      "an",
+      "the"
+     ],
+     "a": "–"
+    },
+    {
+     "q": "Have you ever seen ___ Lake Victoria?",
+     "o": [
+      "–",
+      "a",
+      "the"
+     ],
+     "a": "–"
+    },
+    {
+     "q": "We took a boat down ___ Nile.",
+     "o": [
+      "the",
+      "a",
+      "an"
+     ],
+     "a": "the"
+    },
+    {
+     "q": "I’m learning to speak ___ Italian.",
+     "o": [
+      "–",
+      "an",
+      "the"
+     ],
+     "a": "–"
+    },
+    {
+     "q": "We met on ___ King Street.",
+     "o": [
+      "–",
+      "a",
+      "an"
+     ],
+     "a": "–"
+    },
+    {
+     "q": "My sister is ___ French. She lives in Paris.",
+     "o": [
+      "–",
+      "the",
+      "an"
+     ],
+     "a": "–"
+    },
+    {
+     "q": "___ Alps look beautiful in winter.",
+     "o": [
+      "The",
+      "An",
+      "A"
+     ],
+     "a": "The"
+    },
+    {
+     "q": "We flew over ___ Mount Fuji.",
+     "o": [
+      "–",
+      "a",
+      "the"
+     ],
+     "a": "–"
+    },
+    {
+     "q": "They sailed around ___ Canary Islands.",
+     "o": [
+      "the",
+      "a",
+      "an"
+     ],
+     "a": "the"
+    },
+    {
+     "q": "Please give me ___ only key to this room.",
+     "o": [
+      "the",
+      "a",
+      "an"
+     ],
+     "a": "the"
+    },
+    {
+     "q": "Every year the main road ___ for the race.",
+     "o": [
+      "is closed",
+      "is close",
+      "close"
+     ],
+     "a": "is closed"
+    },
+    {
+     "q": "These flags ___ by hand each May.",
+     "o": [
+      "are painted",
+      "is painted",
+      "paint"
+     ],
+     "a": "are painted"
+    },
+    {
+     "q": "The invitations ___ last Monday.",
+     "o": [
+      "were sent",
+      "are send",
+      "was sent"
+     ],
+     "a": "were sent"
+    },
+    {
+     "q": "One prize ___ by a twelve-year-old yesterday.",
+     "o": [
+      "was won",
+      "won",
+      "were won"
+     ],
+     "a": "was won"
+    },
+    {
+     "q": "The village bell ___ at noon tomorrow.",
+     "o": [
+      "will be rung",
+      "will rang",
+      "will be ring"
+     ],
+     "a": "will be rung"
+    },
+    {
+     "q": "Tickets can ___ online.",
+     "o": [
+      "be booked",
+      "booked",
+      "be booking"
+     ],
+     "a": "be booked"
+    },
+    {
+     "q": "All phones must ___ off during the show.",
+     "o": [
+      "be turned",
+      "turning",
+      "turned"
+     ],
+     "a": "be turned"
+    },
+    {
+     "q": "The heavy boxes should ___ near the entrance.",
+     "o": [
+      "be left",
+      "be leave",
+      "left"
+     ],
+     "a": "be left"
+    },
+    {
+     "q": "Our songs might ___ on local radio.",
+     "o": [
+      "be played",
+      "played",
+      "be play"
+     ],
+     "a": "be played"
+    },
+    {
+     "q": "The dances were taught ___ a local artist.",
      "o": [
       "by",
-      "from",
+      "at",
       "of"
      ],
      "a": "by"
     },
     {
-     "q": "I never eat ___ mushrooms. I hate them all.",
+     "q": "Where ___ these drums made last year?",
      "o": [
-      "–",
-      "the",
-      "a"
+      "were",
+      "was",
+      "did"
      ],
-     "a": "–"
+     "a": "were"
     },
     {
-     "q": "Bikes ___ in front of this door.",
+     "q": "___ the stage built yesterday?",
      "o": [
-      "can’t be left",
-      "can’t leave",
-      "can’t left"
+      "Was",
+      "Did",
+      "Were"
      ],
-     "a": "can’t be left"
+     "a": "Was"
     },
     {
-     "q": "The Browns live at 12 ___ Park Road.",
+     "q": "How often ___ this hall used?",
      "o": [
-      "–",
-      "the",
-      "a"
+      "is",
+      "does",
+      "has"
      ],
-     "a": "–"
+     "a": "is"
     },
     {
-     "q": "The window ___ by a football yesterday.",
+     "q": "When will the winner ___ named?",
      "o": [
-      "was broken",
-      "broke",
-      "is broken"
+      "be",
+      "is",
+      "was"
      ],
-     "a": "was broken"
+     "a": "be"
     },
     {
-     "q": "I saw a film and read a book at the weekend. ___ book was better.",
+     "q": "Why ___ the chairs moved last night?",
      "o": [
-      "The",
-      "A",
-      "–"
+      "were",
+      "did",
+      "are"
      ],
-     "a": "The"
+     "a": "were"
     },
     {
-     "q": "___ the museum be opened again soon?",
-     "o": [
-      "Will",
-      "Is",
-      "Does"
-     ],
-     "a": "Will"
+     "q": "This bridge ___ in 1998.",
+     "a": "was built",
+     "hint": "**build**"
     },
     {
-     "q": "Her dad works in ___ office near the station.",
-     "o": [
-      "an",
-      "a",
-      "–"
-     ],
-     "a": "an"
-    },
-    {
-     "q": "Portuguese ___ in Brazil.",
-     "a": "is spoken",
-     "hint": "**speak**"
-    },
-    {
-     "q": "The Golden Gate Bridge ___ in 1937.",
-     "a": "was opened",
-     "hint": "**open**"
-    },
-    {
-     "q": "Your new desk ___ next Friday, so please stay at home that day.",
-     "a": [
-      "will be delivered",
-      "is going to be delivered",
-      "is being delivered"
-     ],
-     "hint": "**deliver**"
-    },
-    {
-     "q": "Her phone ___ on the bus yesterday.",
-     "a": "was stolen",
-     "hint": "**steal**"
-    },
-    {
-     "q": "The classrooms ___ every evening.",
+     "q": "The tables ___ after every meal.",
      "a": "are cleaned",
      "hint": "**clean**"
     },
     {
-     "q": "This medicine must ___ in the fridge.",
-     "a": "be kept",
-     "hint": "**keep**"
+     "q": "Our class photo ___ by Mum last week.",
+     "a": "was taken",
+     "hint": "**take**"
     },
     {
-     "q": "When ___? Was it in 1950?",
-     "a": "was this house built",
-     "hint": "**this house / build**"
+     "q": "All the windows ___ before the storm yesterday.",
+     "a": "were shut",
+     "hint": "**shut**"
     },
     {
-     "q": "The plants on the balcony ___ twice a week.",
-     "a": "are watered",
-     "hint": "**water**"
+     "q": "Two silver medals ___ at the next ceremony.",
+     "a": "will be given",
+     "hint": "**will / give**"
     },
     {
-     "q": "The old cinema ___ these days. It’s empty.",
+     "q": "The drum ___ without a teacher.",
      "a": [
-      "isn’t used",
-      "is not used"
+      "must not be used",
+      "mustn’t be used"
      ],
-     "hint": "**not use**"
+     "hint": "**must / not / use**"
     },
     {
-     "q": "We ___ to the wedding last week, so we stayed at home.",
+     "q": "A map ___ at the front desk.",
+     "a": "can be collected",
+     "hint": "**can / collect**"
+    },
+    {
+     "q": "These hats ___ in winter here.",
      "a": [
-      "weren’t invited",
-      "were not invited"
+      "are not worn",
+      "aren’t worn"
      ],
-     "hint": "**not invite**"
+     "hint": "**not / wear · present simple**"
     },
     {
-     "q": "Take ___ extra jumper with you. It’s cold.",
-     "a": "an"
+     "q": "Which songs ___ by the choir last Sunday?",
+     "a": "were sung",
+     "hint": "**sing**"
     },
     {
-     "q": "___ Sahara is one of the hottest places on Earth.",
-     "a": "The"
-    },
-    {
-     "q": "My sister wants to join ___ army.",
-     "a": "the"
-    },
-    {
-     "q": "___ Lake Geneva is between Switzerland and France.",
-     "a": [
-      "–",
-      "-",
-      "—",
-      "x",
-      "/",
-      "0",
-      "ø"
-     ],
-     "show": "– (no article)"
-    },
-    {
-     "q": "Is there ___ hospital near your school?",
-     "a": "a"
-    },
-    {
-     "q": "___ French are famous for their cheese.",
-     "a": "The"
-    },
-    {
-     "q": "My grandmother speaks ___ Thai very well.",
-     "a": [
-      "–",
-      "-",
-      "—",
-      "x",
-      "/",
-      "0",
-      "ø"
-     ],
-     "show": "– (no article)"
-    },
-    {
-     "q": "Look at ___ sky! It’s so dark.",
-     "a": "the"
-    },
-    {
-     "q": "They’ve got a dog and two cats. ___ dog is called Bim.",
-     "a": "The"
-    },
-    {
-     "q": "We’re flying to ___ Spain on Sunday.",
-     "a": [
-      "–",
-      "-",
-      "—",
-      "x",
-      "/",
-      "0",
-      "ø"
-     ],
-     "show": "– (no article)"
-    },
-    {
-     "t": "error",
-     "q": "The house **was build** in 1950.",
-     "a": [
-      "was built",
-      "The house was built in 1950."
-     ],
-     "show": "The house **was built** in 1950."
-    },
-    {
-     "t": "error",
-     "q": "This song is sung **from** a famous band.",
-     "a": [
-      "by",
-      "This song is sung by a famous band."
-     ],
-     "show": "This song is sung **by** a famous band."
-    },
-    {
-     "t": "error",
-     "q": "Mistakes can **be make** by anyone.",
-     "a": [
-      "be made",
-      "Mistakes can be made by anyone."
-     ],
-     "show": "Mistakes can **be made** by anyone."
-    },
-    {
-     "t": "error",
-     "q": "The letters **is delivered** at nine every day.",
-     "a": [
-      "are delivered",
-      "The letters are delivered at nine every day."
-     ],
-     "show": "The letters **are delivered** at nine every day."
-    },
-    {
-     "t": "error",
-     "q": "**Did** the dinner cooked by your dad?",
-     "a": [
-      "Was",
-      "Was the dinner cooked by your dad?"
-     ],
-     "show": "**Was** the dinner cooked by your dad?"
-    },
-    {
-     "t": "error",
-     "q": "Mrs Hồng is **doctor** at the new hospital.",
-     "a": [
-      "a doctor",
-      "Mrs Hồng is a doctor at the new hospital."
-     ],
-     "show": "Mrs Hồng is **a doctor** at the new hospital."
-    },
-    {
-     "t": "error",
-     "q": "That was **a** amazing story!",
-     "a": [
-      "an",
-      "an amazing story",
-      "That was an amazing story!"
-     ],
-     "show": "That was **an** amazing story!"
-    },
-    {
-     "t": "error",
-     "q": "I’d love to visit **Netherlands** one day.",
-     "a": [
-      "the Netherlands",
-      "I would love to visit the Netherlands one day.",
-      "I’d love to visit the Netherlands one day."
-     ],
-     "show": "I’d love to visit **the Netherlands** one day."
-    },
-    {
-     "t": "error",
-     "q": "We arrived in **the Paris** at midnight.",
-     "a": [
-      "Paris",
-      "We arrived in Paris at midnight."
-     ],
-     "show": "We arrived in **Paris** at midnight."
-    },
-    {
-     "t": "error",
-     "q": "**A** police arrived five minutes later.",
-     "a": [
-      "The",
-      "The police",
-      "The police arrived five minutes later."
-     ],
-     "show": "**The** police arrived five minutes later."
+     "q": "The main gate ___ at six every evening.",
+     "a": "is locked",
+     "hint": "**lock**"
     }
    ]
   }

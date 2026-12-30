@@ -4,174 +4,173 @@ window.A2_HOMEWORK[22] = {
  "title": "Food for a small gathering",
  "unitTitle": "Grammar · Countable and uncountable nouns 1",
  "heading": "Unit 22 ==homework==",
- "intro": "Complete all six parts. Check your answers in Parts 1–4, send your writing in Part 5 and record your voice in Part 6.",
+ "intro": "Check Parts 1–4. Then write one paragraph and record your voice note.",
  "audio": {
   "hw": {
-   "src": "https://elllo.org/Audio/SoundGrammar/A2-Audio4x/A2-23-2-Much-Many-Food.mp3",
-   "page": "https://elllo.org/book/A2/A2-23-Much-Many.html",
-   "length": "0:26",
-   "title": "At the supermarket",
-   "level": "A2",
-   "provider": "ELLLO Sound Grammar A2-23 · Conversation 2",
+   "src": "https://elllo.org/Audio/SoundGrammar/A1-Audio4x/A1-25-2-Any-Some-Eggs.mp3",
+   "page": "https://elllo.org/book/A1/A1-25-Any-Some.html",
+   "length": "0:25",
+   "title": "A change of breakfast",
+   "level": "A1",
+   "provider": "ELLLO Sound Grammar A1-25 · Conversation 2",
    "speakers": "A man and a woman"
   },
   "hw2": {
-   "src": "https://elllo.org/Audio/1ME-A2BEG/A2-022-HAZAL-WHAT-EAT-BREAKFAST.mp3",
-   "page": "https://elllo.org/video/A2BEG/A2-022-HAZAL-WHAT-EAT-BREAKFAST.htm",
-   "length": "1:03",
-   "title": "What do you eat for breakfast?",
-   "level": "A2",
-   "provider": "ELLLO One Minute English A2-022",
-   "speakers": "Hazal"
+   "src": "https://elllo.org/Audio/SoundGrammar/A1-Audio4x/A1-25-3-Any-Some-Coffee.mp3",
+   "page": "https://elllo.org/book/A1/A1-25-Any-Some.html",
+   "length": "0:18",
+   "title": "Something to drink",
+   "level": "A1",
+   "provider": "ELLLO Sound Grammar A1-25 · Conversation 3",
+   "speakers": "A man and a woman"
   }
  },
  "parts": [
   {
    "id": "forms",
-   "title": "A, an, some or any?",
-   "icon": "📝",
-   "instructions": "Complete each sentence with **a**, **an**, **some** or **any**.",
+   "title": "Nouns and quantities",
+   "icon": "📚",
+   "instructions": "Choose the best answer.",
    "cols": true,
    "items": [
     {
-     "q": "There’s ___ orange in my lunch box.",
-     "a": "an"
+     "q": "We bought two ___ for lunch.",
+     "o": [
+      "sandwiches",
+      "bread",
+      "rice"
+     ],
+     "a": "sandwiches"
     },
     {
-     "q": "We need ___ sugar for the lemon tea.",
-     "a": "some"
+     "q": "Can you cut me a slice of ___?",
+     "o": [
+      "cheese",
+      "apples",
+      "eggs"
+     ],
+     "a": "cheese"
     },
     {
-     "q": "Are there ___ mangoes at the market today?",
-     "a": "any"
+     "q": "Please get a carton of ___.",
+     "o": [
+      "milk",
+      "potatoes",
+      "bowls"
+     ],
+     "a": "milk"
     },
     {
-     "q": "Can you buy me ___ newspaper, please?",
-     "a": "a"
+     "q": "The recipe needs three ___.",
+     "o": [
+      "tomatoes",
+      "sugar",
+      "butter"
+     ],
+     "a": "tomatoes"
     },
     {
-     "q": "There isn’t ___ butter on my bread.",
-     "a": "any"
+     "q": "We have a bag of ___ for the rice cooker.",
+     "o": [
+      "rice",
+      "juice",
+      "water"
+     ],
+     "a": "rice"
     },
     {
-     "q": "I’ve got ___ good news for you!",
-     "a": "some"
+     "q": "How many ___ did you wash?",
+     "o": [
+      "plates",
+      "fruit",
+      "soup"
+     ],
+     "a": "plates"
     },
     {
-     "q": "My cousin plays ___ electric guitar in a band.",
-     "a": "an"
+     "q": "There isn’t enough ___ to put another table here.",
+     "o": [
+      "room",
+      "rooms",
+      "chairs"
+     ],
+     "a": "room"
     },
     {
-     "q": "There are ___ clean plates in the cupboard.",
-     "a": "some"
+     "q": "How many ___ have you made this dish?",
+     "o": [
+      "times",
+      "time",
+      "hours ago"
+     ],
+     "a": "times"
     },
     {
-     "q": "She didn’t find ___ information about the school.",
-     "a": "any"
+     "q": "Please switch off both kitchen ___.",
+     "o": [
+      "lights",
+      "light",
+      "electricity"
+     ],
+     "a": "lights"
     },
     {
-     "q": "I’m really thirsty. Can I have ___ water, please?",
-     "a": "some",
-     "why": "Câu xin lịch sự dùng **some**, không dùng any."
+     "q": "We received some useful ___ about the picnic.",
+     "o": [
+      "information",
+      "informations",
+      "advices"
+     ],
+     "a": "information"
     }
    ]
   },
   {
    "id": "grammar",
-   "title": "Choose the right words",
-   "icon": "📚",
-   "instructions": "Choose the best answer for each sentence.",
+   "title": "Some, any and agreement",
+   "icon": "🧩",
+   "instructions": "Choose the correct form in each sentence.",
    "cols": true,
    "items": [
     {
-     "q": "The news ___ very good this morning.",
-     "o": [
-      "is",
-      "are",
-      "be"
-     ],
+     "q": "There {is|are} some fruit on the table.",
      "a": "is"
     },
     {
-     "q": "These scissors ___ old, but they still work.",
-     "o": [
-      "are",
-      "is",
-      "be"
-     ],
+     "q": "There {is|are} three clean knives here.",
      "a": "are"
     },
     {
-     "q": "My grandmother has beautiful white ___.",
-     "o": [
-      "hair",
-      "hairs",
-      "a hair"
-     ],
-     "a": "hair"
+     "q": "We don’t have {some|any} sugar left.",
+     "a": "any"
     },
     {
-     "q": "There isn’t any ___ in the new flat yet.",
-     "o": [
-      "furniture",
-      "furnitures",
-      "a furniture"
-     ],
-     "a": "furniture"
+     "q": "We bought {some|a} grapes this morning.",
+     "a": "some"
     },
     {
-     "q": "Can I have a piece of ___, please? I want to draw a map.",
-     "o": [
-      "paper",
-      "papers",
-      "a paper"
-     ],
-     "a": "paper"
+     "q": "Is there {any|an} butter in the fridge?",
+     "a": "any"
     },
     {
-     "q": "We don’t need any ___. There are six on the table.",
-     "o": [
-      "knives",
-      "knife",
-      "a knife"
-     ],
-     "a": "knives"
-    },
-    {
-     "q": "Your trousers ___ on the chair.",
-     "o": [
-      "are",
-      "is",
-      "was"
-     ],
+     "q": "My new shorts {is|are} too small.",
      "a": "are"
     },
     {
-     "q": "I’ve got some ___ to finish before dinner.",
-     "o": [
-      "work",
-      "works",
-      "a work"
-     ],
-     "a": "work"
+     "q": "The furniture in this café {looks|look} old.",
+     "a": "looks"
     },
     {
-     "q": "___ in this museum is a thousand years old.",
-     "o": [
-      "The jewellery",
-      "The jewelleries",
-      "Jewelleries"
-     ],
-     "a": "The jewellery"
+     "q": "This pair of glasses {is|are} mine.",
+     "a": "is"
     },
     {
-     "q": "Is there ___ for my bag under the seat?",
-     "o": [
-      "room",
-      "rooms",
-      "a room"
-     ],
-     "a": "room"
+     "q": "We haven’t got {any|a} bread for tomorrow.",
+     "a": "any"
+    },
+    {
+     "q": "Would you like {some|a} water with your meal?",
+     "a": "some"
     }
    ]
   },
@@ -179,75 +178,84 @@ window.A2_HOMEWORK[22] = {
    "id": "listening",
    "title": "Listening",
    "icon": "🎧",
-   "instructions": "Listen twice to each clip. Answer 1–4 for the first clip and 5–8 for the second.",
+   "instructions": "Listen twice. Questions 1–4 are about the first recording and 5–8 are about the second.",
    "audio": [
     "hw",
     "hw2"
    ],
-   "glossary": "juice (nước ép), a lot of (nhiều), a little / a few (một ít), generally (nói chung, thường thì), keep me full (làm mình no lâu), oatmeal (cháo yến mạch), energy (năng lượng)",
+   "glossary": "omelette (trứng tráng), toast (bánh mì nướng), cream (kem sữa), instead (thay vào đó)",
    "items": [
     {
-     "q": "They need some milk, some bread and some ___.",
-     "a": "juice"
+     "q": "How many eggs does the woman think they have?",
+     "o": [
+      "Three",
+      "Six",
+      "None"
+     ],
+     "a": "Three"
     },
     {
-     "q": "What do they have a lot of at home?",
+     "q": "What ingredient is missing for the omelette?",
      "o": [
+      "Cheese",
       "Eggs",
-      "Butter",
-      "Apples"
+      "Bread"
      ],
-     "a": "Eggs"
+     "a": "Cheese"
     },
     {
-     "q": "There isn’t any butter at home.",
-     "a": "False",
+     "q": "What does the woman offer to do?",
      "o": [
-      "True",
-      "False"
+      "Go to the shop",
+      "Cook lunch",
+      "Wash the dishes"
      ],
-     "fixed": true,
-     "why": "The woman says **we have a little butter, but we need more**."
+     "a": "Go to the shop"
     },
     {
-     "q": "Which fruit do they need?",
+     "q": "What will the man have instead?",
      "o": [
-      "Apples",
-      "Bananas",
-      "Oranges"
+      "Toast",
+      "An omelette",
+      "Soup"
      ],
-     "a": "Apples"
+     "a": "Toast"
     },
     {
-     "q": "Hazal usually eats bread, eggs and ___ for breakfast.",
-     "a": "cheese"
-    },
-    {
-     "q": "What does Hazal say about eggs?",
+     "q": "What drink does the man offer?",
      "o": [
-      "They are easy to make",
-      "They are sweet",
-      "They are cheap"
+      "Coffee",
+      "Tea",
+      "Juice"
      ],
-     "a": "They are easy to make"
+     "a": "Coffee"
     },
     {
-     "q": "What does Hazal sometimes eat with fruit?",
+     "q": "What does the woman say about sugar?",
      "o": [
-      "Oatmeal",
-      "Bread",
-      "Ice cream"
+      "She doesn’t want any.",
+      "She wants a lot.",
+      "She wants two spoonfuls."
      ],
-     "a": "Oatmeal"
+     "a": "She doesn’t want any."
     },
     {
-     "q": "Why does Hazal drink coffee in the morning?",
+     "q": "What would she like a little of at first?",
      "o": [
-      "To wake up",
-      "To feel full",
-      "To stay warm"
+      "Cream",
+      "Lemon",
+      "Honey"
      ],
-     "a": "To wake up"
+     "a": "Cream"
+    },
+    {
+     "q": "What does she accept instead?",
+     "o": [
+      "Milk",
+      "Water",
+      "Chocolate"
+     ],
+     "a": "Milk"
     }
    ]
   },
@@ -257,112 +265,112 @@ window.A2_HOMEWORK[22] = {
    "icon": "📖",
    "instructions": "Choose True if the text agrees, False if it says the opposite or Not given if there is not enough information.",
    "text": {
-    "title": "The fridge on the street",
-    "icon": "🧊",
+    "title": "A lunch with fewer leftovers",
+    "icon": "📖",
     "paragraphs": [
-     "In 2015, a fridge appeared on a street in Galdakao, a town in the north of Spain. It had a small wooden fence around it, because people had to understand that it wasn’t rubbish. It was a fridge for everybody. Anyone could leave some food in it, and anyone could take some food home.",
-     "The idea came from Álvaro Saiz. Álvaro knew that some people were looking for food in rubbish bins, while restaurants and families were throwing good food away. Álvaro took the idea to the mayor, and the mayor liked it.",
-     "The fridge had some rules. There couldn’t be any raw meat, fish or eggs in it. Home-made food needed a label with the date, and it could only stay in the fridge for four days. In fact, nothing stayed there for four days, because the food disappeared so quickly. Local restaurants often left some food at night, and in the morning there wasn’t any left!",
-     "People also left fresh vegetables, cartons of milk and even ice cream. Other towns in Spain liked the idea and opened fridges, too, and soon there were more than twenty. What about your kitchen? Is there any good food that nobody is going to eat?"
+     "When our cooking club first sold lunch at school, we always made thirty sandwiches. Some days we sold every one, but on rainy days nearly half of them came back to the kitchen.",
+     "Our teacher suggested making fewer sandwiches every day. Instead, the students decided to ask people what they wanted before buying the food. On Wednesday, we put a list outside the library. People wrote their names and chose either a cheese sandwich or a bowl of vegetable soup. By Thursday afternoon, eighteen people had chosen sandwiches and twelve had chosen soup.",
+     "We needed two slices of bread for each sandwich, so we bought thirty-six slices. A local shop gave us a bag of carrots for the soup, and we already had some potatoes.",
+     "On Friday, two people were absent. Their friends collected the food for them, and at the end of lunch there was nothing left to throw away. Next month we plan to use the same system for a fruit breakfast."
     ]
    },
    "items": [
     {
-     "q": "People put a fence around the fridge to show that it wasn’t rubbish.",
+     "q": "The club sometimes had sandwiches left at the end of lunch.",
+     "o": [
+      "True",
+      "False",
+      "Not given"
+     ],
      "a": "True",
+     "fixed": true,
+     "ev": "When our cooking club first sold lunch at school, we always made thirty sandwiches. Some days we sold every one, but on rainy days nearly half of them came back to the kitchen."
+    },
+    {
+     "q": "Each sandwich cost the same as a bowl of soup.",
      "o": [
       "True",
       "False",
       "Not given"
      ],
-     "fixed": true,
-     "ev": "It had a small wooden fence around it, because people had to understand that it wasn’t rubbish."
-    },
-    {
-     "q": "Only poor people could take food from the fridge.",
-     "a": "False",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
-     "fixed": true,
-     "ev": "Anyone could leave some food in it, and anyone could take some food home."
-    },
-    {
-     "q": "The fridge was a present from a shop.",
      "a": "Not given",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
      "fixed": true
     },
     {
-     "q": "Álvaro Saiz was the mayor of the town.",
-     "a": "False",
+     "q": "The students followed the teacher’s suggestion straight away.",
      "o": [
       "True",
       "False",
       "Not given"
      ],
+     "a": "False",
      "fixed": true,
-     "ev": "Álvaro took the idea to the mayor, and the mayor liked it."
+     "ev": "Our teacher suggested making fewer sandwiches every day. Instead, the students decided to ask people what they wanted before buying the food."
     },
     {
-     "q": "You could leave some raw fish in the fridge.",
-     "a": "False",
+     "q": "People could choose between two lunches.",
      "o": [
       "True",
       "False",
       "Not given"
      ],
-     "fixed": true,
-     "ev": "There couldn’t be any raw meat, fish or eggs in it."
-    },
-    {
-     "q": "Home-made food needed a date on it.",
      "a": "True",
+     "fixed": true,
+     "ev": "On Wednesday, we put a list outside the library. People wrote their names and chose either a cheese sandwich or a bowl of vegetable soup."
+    },
+    {
+     "q": "More people ordered soup than sandwiches.",
      "o": [
       "True",
       "False",
       "Not given"
      ],
-     "fixed": true,
-     "ev": "Home-made food needed a label with the date"
-    },
-    {
-     "q": "The food in the fridge usually stayed there for more than four days.",
      "a": "False",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
      "fixed": true,
-     "ev": "nothing stayed there for four days, because the food disappeared so quickly"
+     "ev": "By Thursday afternoon, eighteen people had chosen sandwiches and twelve had chosen soup."
     },
     {
-     "q": "People took more milk than vegetables.",
-     "a": "Not given",
+     "q": "The club received some vegetables for free.",
      "o": [
       "True",
       "False",
       "Not given"
      ],
+     "a": "True",
+     "fixed": true,
+     "ev": "We needed two slices of bread for each sandwich, so we bought thirty-six slices. A local shop gave us a bag of carrots for the soup, and we already had some potatoes."
+    },
+    {
+     "q": "The potatoes came from the school garden.",
+     "o": [
+      "True",
+      "False",
+      "Not given"
+     ],
+     "a": "Not given",
      "fixed": true
     },
     {
-     "q": "Other Spanish towns copied the idea.",
-     "a": "True",
+     "q": "The two absent students’ meals were wasted.",
      "o": [
       "True",
       "False",
       "Not given"
      ],
+     "a": "False",
      "fixed": true,
-     "ev": "Other towns in Spain liked the idea and opened fridges, too"
+     "ev": "On Friday, two people were absent. Their friends collected the food for them, and at the end of lunch there was nothing left to throw away."
+    },
+    {
+     "q": "The club intends to take orders for another meal.",
+     "o": [
+      "True",
+      "False",
+      "Not given"
+     ],
+     "a": "True",
+     "fixed": true,
+     "ev": "Next month we plan to use the same system for a fruit breakfast."
     }
    ]
   },
@@ -370,45 +378,43 @@ window.A2_HOMEWORK[22] = {
    "id": "writing",
    "title": "Writing",
    "icon": "✍️",
-   "instructions": "Write 80–100 words. Follow the plan and check your work.",
+   "instructions": "Plan your ideas, write one paragraph and check the word count.",
    "auto": false,
    "type": "writing",
-   "task": "Write **one short paragraph** (**80–100 words**) about **the food in your kitchen at home**. Say what there is and what your family makes with it.",
+   "task": "Write **one short paragraph** (**80–100 words**) about **a picnic I would plan for my class**. Choose food and drinks for a small group and explain how much you need.",
    "plan": [
-    "**Topic sentence:** say what your family’s kitchen is like.",
-    "**In the fridge:** say what there is. *There is some … There are some …*",
-    "**In the cupboard:** name three more things and say what you use them for.",
-    "**Not today:** say what you haven’t got. *There isn’t any … There aren’t any …*",
-    "**Closing sentence:** say what your family is going to cook next."
+    "**Topic sentence:** Say how many people are coming and where you will eat.",
+    "Describe what you already have.",
+    "Give quantities for the food and drinks you need to buy.",
+    "**Closing sentence:** Explain why the menu works for your group."
+   ],
+   "checklist": [
+    "My first sentence introduces the topic.",
+    "I used some and any in suitable sentences.",
+    "I checked countable nouns and units such as slices or bottles.",
+    "I wrote one paragraph with 80–100 words."
    ],
    "min": 80,
-   "max": 100,
-   "checklist": [
-    "My first sentence gives the topic.",
-    "I used some and any correctly.",
-    "I used is with uncountable nouns and are with plural nouns.",
-    "I named at least eight kinds of food.",
-    "I wrote one paragraph with 80–100 words."
-   ]
+   "max": 100
   },
   {
    "id": "speaking",
    "title": "Speaking (voice note)",
    "icon": "🎙️",
-   "instructions": "Record yourself for about one minute. Listen, then send your recording to your teacher.",
+   "instructions": "Record yourself for about one minute. Listen again, then send your recording to your teacher.",
    "auto": false,
    "type": "speaking",
-   "task": "Three friends are coming to your house for a snack in ten minutes. Say what there is in your kitchen and what you can make with it.",
+   "task": "Tell a friend what to buy for a shared breakfast.",
    "prompts": [
-    "What is there in the fridge?",
-    "What haven’t you got?",
-    "What can you make in ten minutes?",
-    "What do you want your friends to bring?"
+    "How many people are coming?",
+    "What food have you got already?",
+    "What is missing and how much do you need?",
+    "What can your friend bring?"
    ],
    "checklist": [
-    "I used some and any.",
-    "I named at least five kinds of food.",
-    "I asked my friends to bring something."
+    "I included two quantities and two different kinds of noun.",
+    "I asked my friend a clear question.",
+    "I spoke for about one minute."
    ]
   }
  ]

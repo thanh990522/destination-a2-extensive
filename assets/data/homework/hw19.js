@@ -4,190 +4,186 @@ window.A2_HOMEWORK[19] = {
  "title": "How everyday things are made",
  "unitTitle": "Grammar · The passive",
  "heading": "Unit 19 ==homework==",
- "intro": "Complete all six parts. Check your answers in Parts 1–4, send your writing in Part 5 and record your voice in Part 6.",
+ "intro": "Check Parts 1–4. Then write one paragraph and record your voice note.",
  "audio": {
   "hw": {
-   "src": "https://elllo.org/Audio/ATLK/001TALKS/010-Mustapha-Morroco-Traditional-Food.mp3",
-   "page": "https://elllo.org/english/talks/001TLKS/010-Mustapha-Morroco-Traditional-Food.htm",
-   "length": "0:46",
-   "title": "A dish from Morocco",
-   "level": "B1",
-   "provider": "ELLLO Talks #10",
-   "speakers": "Mustapha"
+   "src": "https://elllo.org/Audio/SoundGrammar/B2-Audio4x/B2-01-4-Passive-Present-Chair.mp3",
+   "page": "https://elllo.org/book/B2/B2-01-Passive-Simple.html",
+   "length": "0:21",
+   "title": "A broken chair",
+   "level": "B2",
+   "provider": "ELLLO Sound Grammar B2-01 · Conversation 4",
+   "speakers": "A man and a woman"
   },
   "hw2": {
-   "src": "https://elllo.org/Audio/1ME-B1INT/B1-049-Sarah-England-Trash.mp3",
-   "page": "https://elllo.org/video/B1INT/B1-049-Sarah-England-Trash.htm",
-   "length": "1:10",
-   "title": "Is trash recycled in your country?",
-   "level": "B1",
-   "provider": "ELLLO One Minute English B1-049",
-   "speakers": "Sarah"
+   "src": "https://elllo.org/Audio/SoundGrammar/B2-Audio4x/B2-02-2-Past-Passive-Stadium.mp3",
+   "page": "https://elllo.org/book/B2/B2-02-Past-Passive.html",
+   "length": "0:22",
+   "title": "The old stadium",
+   "level": "B2",
+   "provider": "ELLLO Sound Grammar B2-02 · Conversation 2",
+   "speakers": "A man and a woman"
   }
  },
  "parts": [
   {
    "id": "forms",
-   "title": "Passive forms",
-   "icon": "📝",
-   "instructions": "Complete each sentence with the passive form of the verb given. The other words show you the time.",
+   "title": "Active or passive?",
+   "icon": "📚",
+   "instructions": "Choose the best answer.",
    "cols": true,
    "items": [
     {
-     "q": "The Eiffel Tower ___ to visitors in 1889.",
-     "a": "was opened",
-     "hint": "**open**"
-    },
-    {
-     "q": "Coffee ___ in more than fifty countries.",
-     "a": "is grown",
-     "hint": "**grow**"
-    },
-    {
-     "q": "My bike ___ last night, so I walked to school.",
-     "a": "was stolen",
-     "hint": "**steal**"
-    },
-    {
-     "q": "The winners’ names ___ at the party tomorrow.",
-     "a": [
-      "will be announced",
-      "are going to be announced",
-      "are being announced"
+     "q": "Our club ___ paper every week.",
+     "o": [
+      "collects",
+      "is collected",
+      "are collected"
      ],
-     "hint": "**announce**"
+     "a": "collects"
     },
     {
-     "q": "These old newspapers can ___.",
-     "a": "be recycled",
-     "hint": "**recycle**"
-    },
-    {
-     "q": "The kitchen floor must ___ before the guests arrive.",
-     "a": "be cleaned",
-     "hint": "**clean**"
-    },
-    {
-     "q": "The leaves in the park ___ every morning.",
-     "a": "are collected",
-     "hint": "**collect**"
-    },
-    {
-     "q": "We ___ to use our phones in yesterday’s test.",
-     "a": [
-      "weren’t allowed",
-      "were not allowed"
+     "q": "The paper ___ by colour first.",
+     "o": [
+      "is sorted",
+      "sorts",
+      "are sorted"
      ],
-     "hint": "**not / allow**"
+     "a": "is sorted"
     },
     {
-     "q": "___ at your uncle’s hotel?",
-     "a": "Is English spoken",
-     "hint": "**English / speak**"
+     "q": "These pages ___ from old books yesterday.",
+     "o": [
+      "were taken",
+      "took",
+      "was taken"
+     ],
+     "a": "were taken"
     },
     {
-     "q": "My last birthday cake ___ by my aunt.",
-     "a": "was made",
-     "hint": "**make**"
+     "q": "Who ___ the cover last night?",
+     "o": [
+      "made",
+      "was made",
+      "were made"
+     ],
+     "a": "made"
+    },
+    {
+     "q": "When ___ the photos printed?",
+     "o": [
+      "were",
+      "did",
+      "was"
+     ],
+     "a": "were"
+    },
+    {
+     "q": "Fresh flowers ___ to the shop at six every day.",
+     "o": [
+      "are delivered",
+      "delivers",
+      "was delivered"
+     ],
+     "a": "are delivered"
+    },
+    {
+     "q": "The work will ___ tomorrow.",
+     "o": [
+      "be finished",
+      "finished",
+      "finish by"
+     ],
+     "a": "be finished"
+    },
+    {
+     "q": "Small pieces can ___ again.",
+     "o": [
+      "be used",
+      "used",
+      "be use"
+     ],
+     "a": "be used"
+    },
+    {
+     "q": "This bowl was made ___ my uncle.",
+     "o": [
+      "by",
+      "at",
+      "from"
+     ],
+     "a": "by"
+    },
+    {
+     "q": "We must ___ the lids before we paint them.",
+     "o": [
+      "wash",
+      "be washed",
+      "washed"
+     ],
+     "a": "wash"
     }
    ]
   },
   {
    "id": "grammar",
-   "title": "Active or passive?",
-   "icon": "📚",
-   "instructions": "Choose the best answer. Think about who or what does the action.",
+   "title": "Build the passive",
+   "icon": "🧩",
+   "instructions": "Use the prompt to complete each sentence.",
    "cols": true,
    "items": [
     {
-     "q": "Paper ___ from wood.",
-     "o": [
-      "is made",
-      "makes",
-      "is making"
-     ],
-     "a": "is made"
+     "q": "The fruit ___ before it goes into the machine.",
+     "a": "is washed",
+     "hint": "**wash · present**"
     },
     {
-     "q": "Oh no! My brother ___ the window with a football.",
-     "o": [
-      "broke",
-      "was broken",
-      "is broken"
-     ],
-     "a": "broke"
+     "q": "These bags ___ at school last month.",
+     "a": "were made",
+     "hint": "**make**"
     },
     {
-     "q": "This photo ___ by my grandfather in 1980.",
-     "o": [
-      "was taken",
-      "took",
-      "is taking"
-     ],
-     "a": "was taken"
+     "q": "Our old sign ___ in the storm yesterday.",
+     "a": "was broken",
+     "hint": "**break**"
     },
     {
-     "q": "Breakfast ___ from seven to nine every day.",
-     "o": [
-      "is served",
-      "serves",
-      "is serving"
+     "q": "The cloth ___ in hot water.",
+     "a": [
+      "must not be washed",
+      "mustn’t be washed"
      ],
-     "a": "is served"
+     "hint": "**must / not / wash**"
     },
     {
-     "q": "A new library ___ near our school next year.",
-     "o": [
-      "will be built",
-      "will build",
-      "will be build"
-     ],
-     "a": "will be built"
+     "q": "How often ___ here?",
+     "a": "is bread baked",
+     "hint": "**bread / bake · present**"
     },
     {
-     "q": "Visitors ___ their shoes before they go into the temple.",
-     "o": [
-      "must take off",
-      "must be taken off",
-      "must taken off"
-     ],
-     "a": "must take off"
+     "q": "New shelves ___ on Friday.",
+     "a": "will be added",
+     "hint": "**will / add**"
     },
     {
-     "q": "Shoes ___ outside the door.",
-     "o": [
-      "must be left",
-      "must leave",
-      "must be leave"
-     ],
-     "a": "must be left"
+     "q": "The windows ___ every Monday.",
+     "a": "are cleaned",
+     "hint": "**clean**"
     },
     {
-     "q": "This letter ___ to the wrong house last week.",
-     "o": [
-      "was sent",
-      "sent",
-      "was send"
-     ],
-     "a": "was sent"
+     "q": "This toy ___ at home.",
+     "a": "can be repaired",
+     "hint": "**can / repair**"
     },
     {
-     "q": "Our two cats ___ twice a day.",
-     "o": [
-      "are fed",
-      "is fed",
-      "are feed"
-     ],
-     "a": "are fed"
+     "q": "___ by your class last term?",
+     "a": "Were the posters drawn",
+     "hint": "**the posters / draw**"
     },
     {
-     "q": "Come and eat! Tonight’s dinner ___ by my dad.",
-     "o": [
-      "was cooked",
-      "cooked",
-      "is cooking"
-     ],
-     "a": "was cooked"
+     "q": "The best picture ___ by the visitors tomorrow.",
+     "a": "will be chosen",
+     "hint": "**will / choose**"
     }
    ]
   },
@@ -195,78 +191,84 @@ window.A2_HOMEWORK[19] = {
    "id": "listening",
    "title": "Listening",
    "icon": "🎧",
-   "instructions": "Listen twice to each clip. Answer 1–4 for the first clip and 5–8 for the second.",
+   "instructions": "Listen twice. Questions 1–4 are about the first recording and 5–8 are about the second.",
    "audio": [
     "hw",
     "hw2"
    ],
-   "glossary": "container (đồ đựng, cái nồi), clay (đất sét), lamb (thịt cừu), trash (rác, tiếng Anh Mỹ), be fined (bị phạt tiền), cardboard (bìa cứng), separate (phân loại, tách riêng)",
+   "glossary": "maintenance (bộ phận bảo trì), fix (sửa), tear down (phá dỡ), hurricane (bão lớn), damage (hư hại)",
    "items": [
     {
-     "q": "Where does the name of the dish come from?",
+     "q": "What is wrong with the chair?",
      "o": [
-      "The pot it is cooked in",
-      "The town where it was first made",
-      "The man who made it first"
+      "It is broken.",
+      "It is wet.",
+      "It is missing."
      ],
-     "a": "The pot it is cooked in"
+     "a": "It is broken."
     },
     {
-     "q": "The pot is made of ___.",
-     "a": "clay"
-    },
-    {
-     "q": "What is the dish mostly made of?",
+     "q": "Does the man know who broke it?",
      "o": [
-      "Vegetables",
-      "Fish",
-      "Rice"
+      "No, it was already broken.",
+      "Yes, he did it.",
+      "Yes, he saw it happen."
      ],
-     "a": "Vegetables"
+     "a": "No, it was already broken."
     },
     {
-     "q": "In Morocco, this dish is eaten only on special days.",
-     "a": "False",
+     "q": "What does the woman first offer to do?",
      "o": [
-      "True",
-      "False"
+      "Throw it away",
+      "Paint it",
+      "Buy a table"
      ],
-     "fixed": true,
-     "why": "Mustapha says that many people eat it **almost every day**."
+     "a": "Throw it away"
     },
     {
-     "q": "People in the U.K. can be fined if they don’t recycle properly.",
-     "a": "True",
+     "q": "Who might be able to repair it?",
      "o": [
-      "True",
-      "False"
+      "Maintenance staff",
+      "A teacher",
+      "A neighbour"
      ],
-     "fixed": true
+     "a": "Maintenance staff"
     },
     {
-     "q": "Which three things does Sarah talk about?",
+     "q": "What building do they discuss in the second conversation?",
      "o": [
-      "Plastic, glass and cardboard",
-      "Paper, metal and food",
-      "Clothes, glass and batteries"
+      "A stadium",
+      "A cinema",
+      "A shop"
      ],
-     "a": "Plastic, glass and cardboard"
+     "a": "A stadium"
     },
     {
-     "q": "There are three trash cans in different ___.",
-     "a": [
-      "colors",
-      "colours"
-     ]
-    },
-    {
-     "q": "Why is the trash separated?",
+     "q": "What happened to it last year?",
      "o": [
-      "It’s easier to recycle",
-      "It’s cheaper to collect",
-      "It smells better"
+      "It was pulled down.",
+      "It was sold.",
+      "It was painted."
      ],
-     "a": "It’s easier to recycle"
+     "a": "It was pulled down."
+    },
+    {
+     "q": "What caused the damage?",
+     "o": [
+      "A hurricane",
+      "A fire",
+      "A football match"
+     ],
+     "a": "A hurricane"
+    },
+    {
+     "q": "When did the damage happen?",
+     "o": [
+      "Three years ago",
+      "Last week",
+      "Ten years ago"
+     ],
+     "a": "Three years ago"
     }
    ]
   },
@@ -276,112 +278,112 @@ window.A2_HOMEWORK[19] = {
    "icon": "📖",
    "instructions": "Choose True if the text agrees, False if it says the opposite or Not given if there is not enough information.",
    "text": {
-    "title": "Paper you can eat",
-    "icon": "🍚",
+    "title": "A second job for a school banner",
+    "icon": "📖",
     "paragraphs": [
-     "When my cousin Dũng told me we were going to a “paper village”, I took a notebook. I felt silly when we arrived, because the paper there is made of rice, and it is eaten, not written on! Rice paper is made by more than thirty families in the village, and Dũng’s family is one of them.",
-     "The work starts at three in the morning. The rice is left in water overnight and then made into a white liquid that looks like milk. A little of this liquid is put on a piece of cloth over a pot of boiling water, and it is covered for less than a minute. Then comes the hard part. The sheet is as thin as a leaf, and it has to be lifted off the cloth with a long bamboo stick. I was allowed to try. My first three sheets were broken, and the fourth one looked like a map! My aunt only laughed. Nothing is thrown away there, she said. Broken sheets are fried and eaten by the children.",
-     "At six o’clock, the sheets were carried outside. They must be dried in the sun, so the family checks the weather all day. If it suddenly rains, everybody runs outside, even the neighbours. Last year, a whole day’s work was lost in ten minutes.",
-     "My aunt also has a machine now. A thousand sheets can be made in an hour with it, but the handmade paper is still sold at a higher price. Many cooks say it tastes better. I took ten sheets home with me. My notebook is still empty, but I’ll never forget how that “paper” is made."
+     "At the end of our school sports day, a long banner was taken down from the front gate. It had been used only once, but the date was printed across the middle, so we could not put it up again next year. Our teacher asked us to suggest another use for it.",
+     "A vote was held on Friday. Most students chose pencil cases, although our teacher preferred shopping bags. Before cutting anything, we made a paper model and tried to fit our longest pencils inside. The first model was too short, so four centimetres were added to its length.",
+     "After the banner was washed, it was cut into twenty rectangles. Each piece was folded and sewn along two sides by a volunteer parent. Instead of buying new buttons, we collected old ones from families at school.",
+     "On Monday the cases were given to new members of the sports club. Each case had a different part of the old picture, so when the children stood together, they could make the school team’s name again."
     ]
    },
    "items": [
     {
-     "q": "Before the visit, the writer had the wrong idea about the village.",
+     "q": "The printed date made it hard to reuse the banner at another sports day.",
+     "o": [
+      "True",
+      "False",
+      "Not given"
+     ],
      "a": "True",
+     "fixed": true,
+     "ev": "At the end of our school sports day, a long banner was taken down from the front gate. It had been used only once, but the date was printed across the middle, so we could not put it up again next year."
+    },
+    {
+     "q": "The banner was bought from a local shop.",
      "o": [
       "True",
       "False",
       "Not given"
      ],
-     "fixed": true,
-     "ev": "I felt silly when we arrived, because the paper there is made of rice, and it is eaten, not written on!"
-    },
-    {
-     "q": "Only one family in the village makes rice paper.",
-     "a": "False",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
-     "fixed": true,
-     "ev": "Rice paper is made by more than thirty families in the village"
-    },
-    {
-     "q": "The rice is put in water before it is made into a liquid.",
-     "a": "True",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
-     "fixed": true,
-     "ev": "The rice is left in water overnight and then made into a white liquid that looks like milk."
-    },
-    {
-     "q": "Each sheet is cooked for several minutes.",
-     "a": "False",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
-     "fixed": true,
-     "ev": "it is covered for less than a minute"
-    },
-    {
-     "q": "Broken sheets are put in the bin.",
-     "a": "False",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
-     "fixed": true,
-     "ev": "Broken sheets are fried and eaten by the children."
-    },
-    {
-     "q": "The village sells its rice paper to other countries.",
      "a": "Not given",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
      "fixed": true
     },
     {
-     "q": "Bad weather can destroy a day’s work.",
-     "a": "True",
+     "q": "Most students voted for shopping bags.",
      "o": [
       "True",
       "False",
       "Not given"
      ],
+     "a": "False",
      "fixed": true,
-     "ev": "Last year, a whole day’s work was lost in ten minutes."
+     "ev": "A vote was held on Friday. Most students chose pencil cases, although our teacher preferred shopping bags."
     },
     {
-     "q": "The writer’s aunt bought her machine last year.",
-     "a": "Not given",
+     "q": "The team tested the size with a paper model.",
      "o": [
       "True",
       "False",
       "Not given"
      ],
+     "a": "True",
+     "fixed": true,
+     "ev": "Before cutting anything, we made a paper model and tried to fit our longest pencils inside."
+    },
+    {
+     "q": "The team made the final design shorter.",
+     "o": [
+      "True",
+      "False",
+      "Not given"
+     ],
+     "a": "False",
+     "fixed": true,
+     "ev": "The first model was too short, so four centimetres were added to its length."
+    },
+    {
+     "q": "A parent helped with the sewing.",
+     "o": [
+      "True",
+      "False",
+      "Not given"
+     ],
+     "a": "True",
+     "fixed": true,
+     "ev": "After the banner was washed, it was cut into twenty rectangles. Each piece was folded and sewn along two sides by a volunteer parent."
+    },
+    {
+     "q": "The parent worked in a clothes factory.",
+     "o": [
+      "True",
+      "False",
+      "Not given"
+     ],
+     "a": "Not given",
      "fixed": true
     },
     {
-     "q": "Handmade rice paper is more expensive than paper from the machine.",
-     "a": "True",
+     "q": "The group paid for new buttons.",
      "o": [
       "True",
       "False",
       "Not given"
      ],
+     "a": "False",
      "fixed": true,
-     "ev": "the handmade paper is still sold at a higher price"
+     "ev": "Instead of buying new buttons, we collected old ones from families at school."
+    },
+    {
+     "q": "The children could put the parts of the design together.",
+     "o": [
+      "True",
+      "False",
+      "Not given"
+     ],
+     "a": "True",
+     "fixed": true,
+     "ev": "On Monday the cases were given to new members of the sports club. Each case had a different part of the old picture, so when the children stood together, they could make the school team’s name again."
     }
    ]
   },
@@ -389,45 +391,43 @@ window.A2_HOMEWORK[19] = {
    "id": "writing",
    "title": "Writing",
    "icon": "✍️",
-   "instructions": "Write 80–100 words. Follow the plan and check your work.",
+   "instructions": "Plan your ideas, write one paragraph and check the word count.",
    "auto": false,
    "type": "writing",
-   "task": "Write **one short paragraph** (**80–100 words**) about **a product from your area**. Say how it is made and how it is used.",
+   "task": "Write **one short paragraph** (**80–100 words**) about **how an old object can be used again**. Choose one item you could turn into something useful.",
    "plan": [
-    "**Topic sentence:** name the product and the place. *My area is famous for …*",
-    "**Materials:** say what it is made of.",
-    "**Steps:** explain three or four steps in order.",
-    "**Use:** say where it is sold and how it is used or eaten.",
-    "**Closing sentence:** say why people like it."
+    "**Topic sentence:** Identify the old object and the new one.",
+    "Describe how it is prepared and changed.",
+    "Say how it can be used and by whom.",
+    "**Closing sentence:** Explain why this is worth doing."
+   ],
+   "checklist": [
+    "My first sentence introduces the topic.",
+    "I included at least three passive forms.",
+    "I used first, next and finally or similar words.",
+    "I wrote one paragraph with 80–100 words."
    ],
    "min": 80,
-   "max": 100,
-   "checklist": [
-    "My first sentence names the product.",
-    "I used at least five passive verbs.",
-    "I used is made of or is made from.",
-    "I put the steps in the right order.",
-    "I wrote one paragraph with 80–100 words."
-   ]
+   "max": 100
   },
   {
    "id": "speaking",
    "title": "Speaking (voice note)",
    "icon": "🎙️",
-   "instructions": "Record yourself for about one minute. Listen, then send your recording to your teacher.",
+   "instructions": "Record yourself for about one minute. Listen again, then send your recording to your teacher.",
    "auto": false,
    "type": "speaking",
-   "task": "A visitor from another country wants to know about a dish from your country. Describe it.",
+   "task": "Explain how a snack is prepared at home. Imagine a friend wants to make it.",
    "prompts": [
-    "What is the dish called and where is it from?",
-    "What is it made of?",
-    "How is it cooked? Explain two or three steps.",
-    "When is it usually eaten?"
+    "What ingredients are needed?",
+    "What is done first?",
+    "What happens next?",
+    "How is the snack served?"
    ],
    "checklist": [
-    "I used is made of or is made from.",
-    "I used at least four passive verbs.",
-    "I spoke clearly for about one minute."
+    "I used passive forms for three actions.",
+    "I described the steps in order.",
+    "I spoke for about one minute."
    ]
   }
  ]

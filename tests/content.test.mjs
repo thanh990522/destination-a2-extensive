@@ -194,8 +194,11 @@ test('the text of a numbered task step stays in one piece', () => {
   const ui = { window: {}, location: { search: '?u=20' }, URLSearchParams, document: { addEventListener() {} } };
   vm.createContext(ui);
   for (const name of ['core', 'cards']) vm.runInContext(read(`assets/js/${name}.js`), ui);
-  const U = ctx.window.A2_UNITS[20], html = ui.window.A2.renderCard(U.cards.find(c => c.type === 'speak'), U, 'slides');
-  assert.match(html, /<li><span>Give four directions\. Use <i>a<\/i> for a new place and <i>the<\/i> when your partner knows it\.<\/span><\/li>/);
+  for (const n of [17, 18, 19, 20, 21, 22, 23, 24]) for (const c of ctx.window.A2_UNITS[n].cards.filter(c => c.type === 'speak' && c.steps)) {
+    const list = ui.window.A2.renderCard(c, ctx.window.A2_UNITS[n], 'slides').match(/<ol class="steps">(.*?)<\/ol>/s)[1];
+    assert.equal(list.match(/<li><span>.*?<\/span><\/li>/gs).join(''), list, `${n} ${c.id}`);
+    assert.equal(list.match(/<li>/g).length, c.steps.length, `${n} ${c.id}`);
+  }
   for (const file of ['cards', 'homework']) assert.doesNotMatch(read(`assets/js/${file}.js`), /class="steps">[^`]*`<li>\$\{/, 'a step is one flex item, so its markup needs a wrapper');
 });
 
@@ -217,7 +220,7 @@ test('every picture in the lessons and homework has its own 3D icon', () => {
   const missing = new Set(); let pictures = 0;
   const walk = o => {
     if (o && typeof o === 'object') Object.values(o).forEach(walk);
-    else if (typeof o === 'string' && /^\p{Extended_Pictographic}/u.test(o) && Array.from(o).length <= 4) { pictures++; if (!ctx.window.A2_ICONS[key(o)]) missing.add(o); }
+    else if (typeof o === 'string' && /^[\p{Extended_Pictographic}\p{Regional_Indicator}]/u.test(o) && !/[\p{L}\p{N}\s]/u.test(o)) { pictures++; if (!ctx.window.A2_ICONS[key(o)]) missing.add(o); }
   };
   walk(ctx.window.A2_UNITS); walk(ctx.window.A2_HOMEWORK);
   assert.ok(pictures > 1000, 'icons, word cards, text cards and warm-up pictures are all checked'); assert.deepEqual([...missing], []);
@@ -435,4 +438,28 @@ test('the marker takes a right correction with the words around it, but never th
     for (const a of keys(it).filter(a => a.split(' ').length < 5 && !/[.!?]$/.test(a))) assert.ok(A2.isCorrect(it, it.q.replace(/\*\*.+?\*\*/, () => a)), a + ' in: ' + it.q); /* longer keys are whole sentences */
   }
   assert.ok(seen > 150, seen + ' items');
+});
+
+test('Review 7 keeps all 50 one-mark questions on pages 88–89 separate from extra practice', () => {
+  const ui = { window: {}, location: { search: '?u=107' }, URLSearchParams, document: { addEventListener() {} } };
+  vm.createContext(ui);
+  for (const name of ['core', 'cards']) vm.runInContext(read('assets/js/' + name + '.js'), ui);
+  const { A2 } = ui.window, U = ctx.window.A2_UNITS[107], H = ctx.window.A2_HOMEWORK[107];
+  const book = U.cards.filter(c => c.book);
+  assert.deepEqual(Array.from(book, c => [c.book, c.page, c.numStart, c.items.length]), [
+    ['A', 88, 1, 6], ['B', 88, 7, 8], ['C', 88, 15, 10],
+    ['D', 89, 25, 8], ['E', 89, 33, 8], ['F', 89, 41, 10]
+  ]);
+  for (const s of ['vocab', 'grammar']) {
+    const extra = U.cards.filter(c => c.stage === s && !c.book);
+    assert.deepEqual(Array.from(extra, c => c.items.length), [10, 10, 10]);
+  }
+  const prompts = [...U.cards, ...H.parts].flatMap(c => (c.items || []).filter(i => i.q).map(i => norm(i.q)));
+  assert.equal(new Set(prompts).size, prompts.length);
+  const answers = Object.fromEntries(Object.entries(A2.itemsIndex(U)).map(([id, it]) => [id, keys(it)[0]]));
+  assert.deepEqual({ ...A2.bookScore(U, answers) }, { earned: 50, total: 50, answered: 50, count: 50 });
+  answers['xg1-1'] = 'wrong';
+  answers['exF-10'] = 'wrong';
+  delete answers['exA-1'];
+  assert.deepEqual({ ...A2.bookScore(U, answers) }, { earned: 48, total: 50, answered: 49, count: 50 });
 });

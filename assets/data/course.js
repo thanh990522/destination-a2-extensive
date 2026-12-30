@@ -289,8 +289,8 @@ window.COURSE = {
    "The passive",
    "How everyday things are made",
    "Production and process verbs",
-   "A short product-process text",
-   "ELLLO Sound Grammar B2-01 (Four quick questions), B2-02 (Places that changed) (verified)",
+   "Making paper and sewing bags",
+   "ELLLO Sound Grammar B2-01 and B2-02 · Restaurant service and a remodelled subway",
    "Explain a familiar process",
    "A short paragraph: how something is made",
    78
@@ -301,8 +301,8 @@ window.COURSE = {
    "Articles",
    "Finding the right place",
    "a / an / the and zero-article contexts",
-   "A local visitor guide",
-   "ELLLO Sound Grammar A1-16 (Where is it?), A1-24 (My new house) (verified)",
+   "A market map and a mix-up over street names",
+   "ELLLO Sound Grammar A1-24 and A1-21 · A house and a park",
    "Describe a route and identify a place",
    "A short paragraph: a place in my town that visitors should see",
    81
@@ -313,8 +313,8 @@ window.COURSE = {
    "Customs and traditions",
    "A celebration to share",
    "The Unit’s customs vocabulary and lexical categories",
-   "A celebration invitation",
-   "ELLLO One Minute English A2-043 (A year in Peru), Views 936 (New Year with Santi) (verified)",
+   "A Lantern Night invitation and a family tradition",
+   "ELLLO One Minute English 1475 and A2-043 · Holidays in Viet Nam and Peru",
    "Explain a familiar celebration",
    "A short paragraph: a celebration I love",
    84
@@ -325,8 +325,8 @@ window.COURSE = {
    "Countable and uncountable nouns 1",
    "Food for a small gathering",
    "Food nouns and the Unit’s quantifiers",
-   "A simple shopping list and recipe",
-   "ELLLO Sound Grammar A1-25 (Do we have any eggs?), Views 209 (What’s in John’s fridge?) (verified)",
+   "A shopping list, a sandwich recipe and extra soup",
+   "ELLLO Sound Grammar A2-23 and A2-22 · Groceries and leftovers",
    "Plan what to buy",
    "A short paragraph: a meal I like to make for friends",
    94

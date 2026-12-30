@@ -126,6 +126,11 @@ html,body{height:100%;overflow:hidden;background:#0B1F5C}
 .slide .split.read{grid-template-columns:1.12fr .88fr;align-items:stretch}
 .slide .split.read>.side,.slide .split.read>.main{overflow-y:auto;min-height:0;scrollbar-width:thin}
 .slide .split.read>.main{padding-right:6px}
+.slide .split.read .items:has(>.item:nth-child(8)){gap:6px}
+.slide .split.read .items:has(>.item:nth-child(8)) .item{padding:5px 10px}
+.slide .split.read .items:has(>.item:nth-child(8)) .qtext{margin:0;line-height:1.25}
+.slide .split.read .items:has(>.item:nth-child(8)) .opts{margin-top:4px}
+.slide .split.read .items:has(>.item:nth-child(8)) .opt{padding:5px 10px}
 .slide .split.read .text-card p{font-size:24px;line-height:1.6;margin-bottom:12px}
 .slide .split.read .text-card h3{font-size:27px}
 .slide .split.read .text-card .pn{width:30px;height:30px;font-size:15px}

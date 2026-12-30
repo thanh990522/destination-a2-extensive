@@ -4,183 +4,186 @@ window.A2_HOMEWORK[21] = {
  "title": "A celebration to share",
  "unitTitle": "Vocabulary · Customs and traditions",
  "heading": "Unit 21 ==homework==",
- "intro": "Complete all six parts. Check your answers in Parts 1–4, send your writing in Part 5 and record your voice in Part 6.",
+ "intro": "Check Parts 1–4. Then write one paragraph and record your voice note.",
  "audio": {
   "hw": {
-   "src": "https://elllo.org/Audio/1ME-B1INT/B1-031-Lilit-Fun-Party.mp3",
-   "page": "https://elllo.org/video/B1INT/B1-031-Lilit-Fun-Party.htm",
-   "length": "1:23",
-   "title": "A fun party",
+   "src": "https://elllo.org/Audio/1ME-1451/1474-Adopted-Holiday.mp3",
+   "page": "https://elllo.org/video/1451/1474-Adopted-Holiday.html",
+   "length": "1:16",
+   "title": "Two international holidays",
    "level": "B1",
-   "provider": "ELLLO One Minute English B1-031",
-   "speakers": "Lilit"
+   "provider": "ELLLO One Minute English 1474",
+   "speakers": "Ty"
   },
   "hw2": {
-   "src": "https://elllo.org/Audio/ATLK/001TALKS/031-USA-Carlton-40th-bday.mp3",
-   "page": "https://elllo.org/english/talks/001TLKS/031-USA-Carlton-40th-bday.htm",
-   "length": "0:40",
-   "title": "A birthday surprise",
+   "src": "https://elllo.org/Audio/A0051/083-Yoko-Festival.mp3",
+   "page": "https://elllo.org/english/0051/083-Yoko-Festival.htm",
+   "length": "1:48",
+   "title": "At a Japanese festival",
    "level": "B1",
-   "provider": "ELLLO Talks #31",
-   "speakers": "Carlton"
+   "provider": "ELLLO Views 83",
+   "speakers": "Yoko and Todd"
   }
  },
  "parts": [
   {
    "id": "nouns",
-   "title": "Party words in context",
-   "icon": "📝",
-   "instructions": "Use the clues to complete each sentence. Type only the missing words.",
+   "title": "Celebrations and customs",
+   "icon": "📚",
+   "instructions": "Choose the best answer.",
    "cols": true,
    "items": [
     {
-     "q": "My mask is made of ___. Mum cut it out of an old box.",
-     "a": "cardboard",
-     "hint": "**c…**"
+     "q": "The band marched at the head of the ___.",
+     "o": [
+      "parade",
+      "voice",
+      "sword"
+     ],
+     "a": "parade"
     },
     {
-     "q": "We laughed at the clowns when we went to the ___.",
-     "a": "circus",
-     "hint": "**c…**"
+     "q": "Everyone listened to the mayor’s ___.",
+     "o": [
+      "speech",
+      "mood",
+      "habit"
+     ],
+     "a": "speech"
     },
     {
-     "q": "The mayor gave a long ___ when the new library opened.",
-     "a": "speech",
-     "hint": "**s…**"
+     "q": "We made our masks out of ___.",
+     "o": [
+      "cardboard",
+      "treasure",
+      "laughter"
+     ],
+     "a": "cardboard"
     },
     {
-     "q": "Don’t ask Dad now. He’s in a bad ___.",
-     "a": "mood",
-     "hint": "**m…**"
+     "q": "The event will take ___ in the square.",
+     "o": [
+      "place",
+      "photos",
+      "part"
+     ],
+     "a": "place"
     },
     {
-     "q": "I’m going to the party as a pirate. My ___ has a big black hat.",
-     "a": "costume",
-     "hint": "**c…**"
+     "q": "Do you want to put ___ the lights tonight?",
+     "o": [
+      "up",
+      "at",
+      "after"
+     ],
+     "a": "up"
     },
     {
-     "q": "The pirates hid their ___ on a small island.",
-     "a": "treasure",
-     "hint": "**t…**"
+     "q": "The concert went ___ until ten.",
+     "o": [
+      "on",
+      "of",
+      "past"
+     ],
+     "a": "on"
     },
     {
-     "q": "The ___ took an hour to walk down our street, and there were six drummers in it.",
-     "a": "parade",
-     "hint": "**p…**"
+     "q": "I’m looking forward ___ the family meal.",
+     "o": [
+      "to",
+      "for",
+      "on"
+     ],
+     "a": "to"
     },
     {
-     "q": "In the play, the king carried a long silver ___.",
-     "a": "sword",
-     "hint": "**s…**"
+     "q": "We cheered as soon ___ the dancers arrived.",
+     "o": [
+      "as",
+      "of",
+      "to"
+     ],
+     "a": "as"
     },
     {
-     "q": "There was so much ___ next door that I couldn’t sleep.",
-     "a": "noise",
-     "hint": "**n…**"
+     "q": "My cousin was invited ___ the party.",
+     "o": [
+      "to",
+      "at",
+      "with"
+     ],
+     "a": "to"
     },
     {
-     "q": "Going to bed late is a bad ___.",
-     "a": "habit",
-     "hint": "**h…**"
+     "q": "The girls laughed ___ my story.",
+     "o": [
+      "at",
+      "to",
+      "past"
+     ],
+     "a": "at"
     }
    ]
   },
   {
    "id": "vocab",
-   "title": "Verbs, phrases and word families",
-   "icon": "📚",
-   "instructions": "Choose the best answer in each situation.",
+   "title": "Word families",
+   "icon": "🧩",
+   "instructions": "Use the prompt to complete each sentence.",
    "cols": true,
    "items": [
     {
-     "q": "The cat was ___ about the big box, so it jumped in.",
-     "o": [
-      "curious",
-      "common",
-      "crowded"
-     ],
-     "a": "curious"
+     "q": "We watched a ___ dance from the village.",
+     "a": "traditional",
+     "hint": "**TRADITION**"
     },
     {
-     "q": "Are you looking forward ___ the school trip?",
-     "o": [
-      "to",
-      "at",
-      "of"
-     ],
-     "a": "to"
+     "q": "Our club made paper ___ for the stage.",
+     "a": "decorations",
+     "hint": "**DECORATE**"
     },
     {
-     "q": "It isn’t nice to laugh ___ other people’s mistakes.",
-     "o": [
-      "at",
-      "to",
-      "as"
-     ],
-     "a": "at"
+     "q": "The square was so ___ that we could hardly move.",
+     "a": "crowded",
+     "hint": "**CROWD**"
     },
     {
-     "q": "The concert will take ___ in the park on Sunday.",
-     "o": [
-      "place",
-      "part",
-      "photos"
-     ],
-     "a": "place"
+     "q": "The little girl felt ___ by the huge mask.",
+     "a": "frightened",
+     "hint": "**FRIGHTEN**"
     },
     {
-     "q": "Nam ___ to be ill because he didn’t want to do the test.",
-     "o": [
-      "pretended",
-      "guessed",
-      "amazed"
-     ],
-     "a": "pretended"
+     "q": "The school ___ asked me a question for the newspaper.",
+     "a": "reporter",
+     "hint": "**REPORT**"
     },
     {
-     "q": "The music ___ on all night, so our neighbours were angry.",
-     "o": [
-      "went",
-      "ran",
-      "put"
-     ],
-     "a": "went"
+     "q": "The hall became very ___ when the band arrived.",
+     "a": "noisy",
+     "hint": "**NOISE**"
     },
     {
-     "q": "I couldn’t sleep after that film. It was really ___.",
-     "o": [
-      "frightening",
-      "frightened",
-      "frighten"
-     ],
-     "a": "frightening"
+     "q": "Please pay ___ to the safety rules.",
+     "a": "attention",
+     "hint": "**ATTEND**"
     },
     {
-     "q": "I fell off my bike. ___, I wasn’t hurt.",
-     "o": [
-      "Luckily",
-      "Lucky",
-      "Luck"
+     "q": "The main ___ thanked all the helpers.",
+     "a": [
+      "organiser",
+      "organizer"
      ],
-     "a": "Luckily"
+     "hint": "**ORGANISE**"
     },
     {
-     "q": "Can I have your ___, please? The show is about to start.",
-     "o": [
-      "attention",
-      "attend",
-      "attending"
-     ],
-     "a": "attention"
+     "q": "The fireworks were absolutely ___.",
+     "a": "amazing",
+     "hint": "**AMAZE**"
     },
     {
-     "q": "It rained the ___ week, so the fair was cancelled.",
-     "o": [
-      "whole",
-      "common",
-      "traditional"
-     ],
-     "a": "whole"
+     "q": "We heard a lot of ___ after his joke.",
+     "a": "laughter",
+     "hint": "**LAUGH**"
     }
    ]
   },
@@ -188,79 +191,84 @@ window.A2_HOMEWORK[21] = {
    "id": "listening",
    "title": "Listening",
    "icon": "🎧",
-   "instructions": "Listen twice to each clip. Answer 1–4 for the first clip and 5–8 for the second.",
+   "instructions": "Listen twice. Questions 1–4 are about the first recording and 5–8 are about the second.",
    "audio": [
     "hw",
     "hw2"
    ],
-   "glossary": "attend (tham dự), pavilion (chòi nghỉ), sunbathe (tắm nắng), barbecue (tiệc nướng ngoài trời), complain (phàn nàn), milestone (cột mốc quan trọng), have no idea (không hề biết)",
+   "glossary": "adopt (đón nhận), trick or treat (đi xin kẹo dịp Halloween), harvest (vụ mùa), carry (khiêng), temple (đền, chùa), sweet (ngọt)",
    "items": [
     {
-     "q": "Whose birthday party did Lilit go to?",
+     "q": "Which holidays does Ty discuss?",
      "o": [
-      "A friend’s",
-      "A cousin’s",
-      "A neighbour’s"
+      "Halloween and Christmas",
+      "Easter and New Year",
+      "Christmas and Easter"
      ],
-     "a": "A friend’s"
+     "a": "Halloween and Christmas"
     },
     {
-     "q": "Where was the house?",
+     "q": "What activity does Ty associate with Halloween?",
      "o": [
-      "In the countryside",
-      "In the city centre",
-      "By the sea"
+      "Meeting friends",
+      "Taking a school exam",
+      "Making a large meal"
      ],
-     "a": "In the countryside"
+     "a": "Meeting friends"
     },
     {
-     "q": "They swam in the ___ all morning.",
-     "a": "pool"
-    },
-    {
-     "q": "Why was it OK to play loud music?",
+     "q": "What does he describe in the city centre?",
      "o": [
-      "There were no neighbours near the house",
-      "It wasn’t very late",
-      "The neighbours were at the party"
+      "Large Christmas trees",
+      "A beach",
+      "A boat race"
      ],
-     "a": "There were no neighbours near the house"
+     "a": "Large Christmas trees"
     },
     {
-     "q": "Who was Carlton’s surprise party for?",
+     "q": "How often does he say people celebrate both events?",
      "o": [
-      "Carlton’s wife",
-      "Carlton’s mother",
-      "Carlton’s best friend"
+      "Every year",
+      "Once every ten years",
+      "Only at weekends"
      ],
-     "a": "Carlton’s wife"
+     "a": "Every year"
     },
     {
-     "q": "It was her ___ birthday.",
-     "a": [
-      "40th",
-      "fortieth",
-      "40"
-     ]
-    },
-    {
-     "q": "She already knew about the party.",
-     "a": "False",
+     "q": "Which season does Yoko connect with many festivals?",
      "o": [
-      "True",
-      "False"
+      "Autumn",
+      "Spring",
+      "Winter"
      ],
-     "fixed": true,
-     "why": "Carlton says **she had no idea**."
+     "a": "Autumn"
     },
     {
-     "q": "What does Carlton want to do in the future?",
+     "q": "What does the object people carry look like to her?",
      "o": [
-      "Make more good memories",
-      "Cook more dinners at home",
-      "Have a smaller party"
+      "A large box",
+      "A paper bird",
+      "A long boat"
      ],
-     "a": "Make more good memories"
+     "a": "A large box"
+    },
+    {
+     "q": "Has Yoko carried it herself?",
+     "o": [
+      "No, she has never tried.",
+      "Yes, every year.",
+      "Yes, once as a child."
+     ],
+     "a": "No, she has never tried."
+    },
+    {
+     "q": "What does she say about the Japanese pancake she describes?",
+     "o": [
+      "It is not sweet.",
+      "It contains only fruit.",
+      "It is made of sugar."
+     ],
+     "a": "It is not sweet."
     }
    ]
   },
@@ -270,112 +278,112 @@ window.A2_HOMEWORK[21] = {
    "icon": "📖",
    "instructions": "Choose True if the text agrees, False if it says the opposite or Not given if there is not enough information.",
    "text": {
-    "title": "The parade that came from a film",
-    "icon": "🎬",
+    "title": "The last seat at our table",
+    "icon": "📖",
     "paragraphs": [
-     "On the first two days of November, families in Mexico remember relatives who have died. The Day of the Dead is a very old tradition, but it isn’t only a sad one. At home, people put photos, candles and bright orange flowers on a special table. They prepare their relatives’ favourite food, and many families visit the cemetery together.",
-     "There is also a huge parade in the centre of Mexico City, with giant skeletons, loud music and dancers in amazing costumes. It looks like a very old custom. In fact, the first one took place in 2016.",
-     "The idea came from *Spectre*, a James Bond film from 2015. At the beginning of the film, Bond walks through a big Day of the Dead parade in a crowded street. The scene was filmed in Mexico City, but the city didn’t have a parade like that. The film makers invented it!",
-     "Millions of people saw the film, and many expected to find a real parade in the city. So the next year, the city organised one. More than a thousand dancers, actors and acrobats were in it, and some of the giant skeletons from the film were there, too. Some people say that the parade isn’t a real tradition, but huge crowds still come to see it."
+     "Every year, the families in our building organise a meal in the courtyard. Each family brings one dish, and children decorate the tables with paper flowers. There is always one extra chair. When I was small, I thought it was for somebody who was late.",
+     "Last summer I helped my grandmother prepare the tables. She explained that when she first moved into the building, she knew nobody. A neighbour noticed her watching the meal from a window and invited her downstairs. There were no free seats, so two children ran upstairs to fetch a chair from their kitchen.",
+     "The following year, Grandma suggested keeping an empty seat for anyone who wanted to join in. The neighbours liked the idea, and it became a tradition.",
+     "This year a new student from the top floor used the chair. He taught us a card game after dinner, and we stayed outside until it was dark. Next year he wants to help put up the decorations."
     ]
    },
    "items": [
     {
-     "q": "The Day of the Dead lasts for two days.",
-     "a": "True",
+     "q": "Every family is asked to bring several dishes.",
      "o": [
       "True",
       "False",
       "Not given"
      ],
-     "fixed": true,
-     "ev": "On the first two days of November, families in Mexico remember relatives who have died."
-    },
-    {
-     "q": "It is only a sad time for Mexican families.",
      "a": "False",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
      "fixed": true,
-     "ev": "The Day of the Dead is a very old tradition, but it isn’t only a sad one."
+     "ev": "Every year, the families in our building organise a meal in the courtyard. Each family brings one dish, and children decorate the tables with paper flowers."
     },
     {
-     "q": "Most families buy their orange flowers at a market.",
-     "a": "Not given",
+     "q": "The writer once believed the extra chair was for a late guest.",
      "o": [
       "True",
       "False",
       "Not given"
      ],
+     "a": "True",
+     "fixed": true,
+     "ev": "There is always one extra chair. When I was small, I thought it was for somebody who was late."
+    },
+    {
+     "q": "Grandma was invited by someone who already lived there.",
+     "o": [
+      "True",
+      "False",
+      "Not given"
+     ],
+     "a": "True",
+     "fixed": true,
+     "ev": "Last summer I helped my grandmother prepare the tables. She explained that when she first moved into the building, she knew nobody. A neighbour noticed her watching the meal from a window and invited her downstairs."
+    },
+    {
+     "q": "Grandma moved into the building in June.",
+     "o": [
+      "True",
+      "False",
+      "Not given"
+     ],
+     "a": "Not given",
      "fixed": true
     },
     {
-     "q": "The parade in Mexico City is hundreds of years old.",
-     "a": "False",
+     "q": "Grandma had to stand for the entire meal.",
      "o": [
       "True",
       "False",
       "Not given"
      ],
+     "a": "False",
      "fixed": true,
-     "ev": "In fact, the first one took place in 2016."
+     "ev": "There were no free seats, so two children ran upstairs to fetch a chair from their kitchen."
     },
     {
-     "q": "The city had a parade like the one in *Spectre* before the film was made.",
-     "a": "False",
+     "q": "The custom was Grandma’s suggestion.",
      "o": [
       "True",
       "False",
       "Not given"
      ],
+     "a": "True",
      "fixed": true,
-     "ev": "The scene was filmed in Mexico City, but the city didn’t have a parade like that."
+     "ev": "The following year, Grandma suggested keeping an empty seat for anyone who wanted to join in. The neighbours liked the idea, and it became a tradition."
     },
     {
-     "q": "The film makers spent a lot of money on the costumes.",
+     "q": "All the neighbours voted on the idea.",
+     "o": [
+      "True",
+      "False",
+      "Not given"
+     ],
      "a": "Not given",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
      "fixed": true
     },
     {
-     "q": "The city organised its first parade a year after the film.",
-     "a": "True",
+     "q": "The new guest showed everyone how to play a game.",
      "o": [
       "True",
       "False",
       "Not given"
      ],
+     "a": "True",
      "fixed": true,
-     "ev": "So the next year, the city organised one."
+     "ev": "This year a new student from the top floor used the chair. He taught us a card game after dinner, and we stayed outside until it was dark."
     },
     {
-     "q": "People could see things from the film in the first parade.",
-     "a": "True",
+     "q": "The student plans to help with the food next year.",
      "o": [
       "True",
       "False",
       "Not given"
      ],
+     "a": "False",
      "fixed": true,
-     "ev": "some of the giant skeletons from the film were there, too"
-    },
-    {
-     "q": "People have different opinions about the parade.",
-     "a": "True",
-     "o": [
-      "True",
-      "False",
-      "Not given"
-     ],
-     "fixed": true,
-     "ev": "Some people say that the parade isn’t a real tradition, but huge crowds still come to see it."
+     "ev": "Next year he wants to help put up the decorations."
     }
    ]
   },
@@ -383,45 +391,43 @@ window.A2_HOMEWORK[21] = {
    "id": "writing",
    "title": "Writing",
    "icon": "✍️",
-   "instructions": "Write 80–100 words. Follow the plan and check your work.",
+   "instructions": "Plan your ideas, write one paragraph and check the word count.",
    "auto": false,
    "type": "writing",
-   "task": "Write **one short paragraph** (**80–100 words**) about **a party you will always remember**. Say what people wore, ate and did.",
+   "task": "Write **one short paragraph** (**80–100 words**) about **a family custom I want to keep**. Choose a real or imagined custom that matters to your family.",
    "plan": [
-    "**Topic sentence:** say which party it was and when it took place.",
-    "**Before the party:** say who organised it and how you prepared.",
-    "**At the party:** describe what people wore, ate and did.",
-    "**A special moment:** describe one funny or surprising thing.",
-    "**Closing sentence:** say why you will always remember it."
+    "**Topic sentence:** Name the custom.",
+    "Explain who takes part, when and where.",
+    "Describe two things people do and a memory you have.",
+    "**Closing sentence:** Say why you want this custom to continue."
+   ],
+   "checklist": [
+    "My first sentence introduces the topic.",
+    "I included three words from the Unit.",
+    "I used a time expression to link ideas.",
+    "I wrote one paragraph with 80–100 words."
    ],
    "min": 80,
-   "max": 100,
-   "checklist": [
-    "My first sentence gives the topic.",
-    "I used the past simple.",
-    "I put the events in order.",
-    "I used at least five words from this Unit.",
-    "I wrote one paragraph with 80–100 words."
-   ]
+   "max": 100
   },
   {
    "id": "speaking",
    "title": "Speaking (voice note)",
    "icon": "🎙️",
-   "instructions": "Record yourself for about one minute. Listen, then send your recording to your teacher.",
+   "instructions": "Record yourself for about one minute. Listen again, then send your recording to your teacher.",
    "auto": false,
    "type": "speaking",
-   "task": "A friend from another country is going to visit you. Talk about one celebration in your town and invite your friend to it.",
+   "task": "Introduce a celebration to a classmate visiting your town.",
    "prompts": [
     "When and where does it take place?",
-    "What do people wear, eat and do?",
-    "What is the best part?",
-    "What should your friend bring?"
+    "What will visitors see or hear?",
+    "How can they join in?",
+    "What should they ask before doing?"
    ],
    "checklist": [
-    "I explained two customs.",
-    "I used at least five words from this Unit.",
-    "I invited my friend politely."
+    "I explained a custom and its meaning.",
+    "I gave a useful tip for a visitor.",
+    "I spoke for about one minute."
    ]
   }
  ]
