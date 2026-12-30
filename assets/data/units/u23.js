@@ -1321,7 +1321,7 @@ window.A2_UNITS[23] = {
    "items": [
     {
      "t": "match",
-     "q": "How many people are coming?",
+     "q": "How many guests will there be?",
      "a": "About twenty, I think."
     },
     {
@@ -1395,7 +1395,7 @@ window.A2_UNITS[23] = {
       "You’ve got 100,000 dong. A bottle of juice is 30,000, ten cups are 10,000 and a bag of ice is 10,000."
      ],
      "ask": [
-      "How many people are coming?",
+      "How many guests will there be?",
       "How many chairs are there in the hall?",
       "What else do we need?"
      ]

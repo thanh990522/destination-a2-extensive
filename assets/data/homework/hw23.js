@@ -397,9 +397,9 @@ window.A2_HOMEWORK[23] = {
    "instructions": "Record yourself for about one minute. Listen, then send your recording to your teacher.",
    "auto": false,
    "type": "speaking",
-   "task": "Your group of ten is going on a picnic tomorrow. Tell your group what you have got and what you still need.",
+   "task": "Your group of ten is going to the beach tomorrow. Tell your group what you have got and what you still need.",
    "prompts": [
-    "How many people are coming?",
+    "How many people are in your group?",
     "What have you got a lot of?",
     "What haven’t you got much of or many of?",
     "Who should bring the other things?"
