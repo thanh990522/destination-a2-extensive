@@ -6,14 +6,14 @@ Teacher: **Mr. Hà Chí Thanh**
 
 One book Unit = one integrated learning Unit. The book’s number, order and language scope stay the same. Every Unit adds a familiar situation and all four skills, with speaking throughout. Pacing is flexible: the programme is organised by Unit, not by session.
 
-### Vocabulary Units (model: Units 3, 6, 9, 12, 15, 18, 21 and 24)
+### Vocabulary Units (model: Units 3, 6, 9, 12, 15, 18, 21, 24 and 27)
 Follow the categories that the book Unit actually uses (Unit 3: nouns, verbs and phrasal verbs, phrases, adjectives and adverbs, word formation). Each category is taught with **flip cards** (3–8 items per slide, Vietnamese meaning and example on the back), and is followed at once by **the book’s own exercises for that category, quoted exactly** (Unit 3: A–B after nouns, C–D after verbs, E after phrases, F–G after adjectives and adverbs, H–I after the word-family tables). Then the skills, each with its own pre-stage words.
 
-### Grammar Units (model: Units 1, 2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19, 20, 22 and 23)
+### Grammar Units (model: Units 1, 2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19, 20, 22, 23, 25, 26 and 28)
 Teach the whole grammar of the Unit first from the book’s theory page (sentence formulas in highlighted frames, uses, helpful hints, watch-out notes, a Vietnamese box), then do the **book’s own grammar exercises, quoted exactly** (Unit 1: A–F, pp. 7–8; Unit 2: A–F, pp. 10–11), then move to the skills. New words are taught in the **pre-stage of each skill** (pre → while → post), not in a separate vocabulary block. One card = one slide.
 
 ### Reviews (model: Review 1)
-Book review exercises only, quoted exactly and numbered as in the book (Review 1: A–F, questions 1–50, pp. 16–17). The vocabulary exercises come first and are followed by **three extra challenge exercises for vocabulary** (word families in a text, tricky-word multiple choice, key-word sentence transformation); then the grammar exercises, followed by **three extra challenge exercises for grammar** (simple or continuous text, error correction, question formation). No skills block. Homework has two auto-checked parts only: **50 vocabulary questions** and **50 grammar questions**, grouped in labelled sections. Reviews keep the book’s order: Review 2 starts with grammar (A–B) and then vocabulary (C–F), so its grammar extra comes first. Review 3 (pp. 40–41) starts with vocabulary (A–C) followed by grammar (D–F). Its 44 questions carry 50 marks because questions 13–18 earn two marks each. The Finish card totals the book answers separately from the six extra exercises. Review 4 (pp. 52–53) starts with grammar (A–B) followed by vocabulary (C–F), with three extra challenges per section. Each of its 50 book answers earns one mark. Reviews 5 (pp. 64–65) and 6 (pp. 76–77) place all vocabulary exercises first, then all grammar exercises. The book prints some vocabulary exercises after the grammar (E in Review 5, E–F in Review 6); they keep their question numbers. Each Review has 42 questions and 50 marks: questions 35–42 in Review 5 and 21–28 in Review 6 earn two marks each. Review 7 (pp. 88–89) keeps the book’s order: vocabulary (A–C), then grammar (D–F). Each of its 50 answers earns one mark. Reviews use the numbers 101–114 inside the site (Review 1 = 101).
+Book review exercises only, quoted exactly and numbered as in the book (Review 1: A–F, questions 1–50, pp. 16–17). The vocabulary exercises come first and are followed by **three extra challenge exercises for vocabulary** (word families in a text, tricky-word multiple choice, key-word sentence transformation); then the grammar exercises, followed by **three extra challenge exercises for grammar** (simple or continuous text, error correction, question formation). No skills block. Homework has two auto-checked parts only: **50 vocabulary questions** and **50 grammar questions**, grouped in labelled sections. Reviews keep the book’s order: Review 2 starts with grammar (A–B) and then vocabulary (C–F), so its grammar extra comes first. Review 3 (pp. 40–41) starts with vocabulary (A–C) followed by grammar (D–F). Its 44 questions carry 50 marks because questions 13–18 earn two marks each. The Finish card totals the book answers separately from the six extra exercises. Review 4 (pp. 52–53) starts with grammar (A–B) followed by vocabulary (C–F), with three extra challenges per section. Each of its 50 book answers earns one mark. Reviews 5 (pp. 64–65) and 6 (pp. 76–77) place all vocabulary exercises first, then all grammar exercises. The book prints some vocabulary exercises after the grammar (E in Review 5, E–F in Review 6); they keep their question numbers. Each Review has 42 questions and 50 marks: questions 35–42 in Review 5 and 21–28 in Review 6 earn two marks each. Review 7 (pp. 88–89) keeps the book’s order: vocabulary (A–C), then grammar (D–F). Each of its 50 answers earns one mark. Review 9 (pp. 116–117) starts with grammar (A–B), then vocabulary (C–E). Questions 9–16 count double, giving 50 marks for 42 questions. Reviews use the numbers 101–114 inside the site (Review 1 = 101).
 
 ### Skills
 - **Listening**: a real recording on the closest topic (checked script and audio). Key words are taught first on flip cards; then one detail task and a speaking follow-up with suggested structures. Task types vary across a Unit (note completion, True/False, multiple choice, “Who…?”). The card shows only one small play button in the top corner. The questions fill the space below it in two columns (one column on a phone).
@@ -191,9 +191,21 @@ Unit 19 uses short examples of the present and past passive. Teach the key words
 
 Each new Unit has two classroom recordings, two different homework recordings and two original classroom readings. Each model paragraph is followed by a 70–90 word paragraph task. Homework includes 37 automatically marked answers, an 80–100 word paragraph and a one-minute recording.
 
+**Units 25–28 and Review 9**
+
+| Unit | Book | Listening | Reading | Speaking → writing |
+| --- | --- | --- | --- | --- |
+| 25 · 30 slides | Comparatives, A–F | A new phone and an online class | A Saturday outing and a backpack for a camera | Compare two choices and agree → Which of two places is better for a day out |
+| 26 · 30 slides | Superlatives, A–F | Airport transport and a coastal trip | Three birthday venues and a study spot survey | Choose the best option from three → The best place in my town |
+| 27 · 42 slides | Places, A–I | A hotel and a gym near landmarks | A riverside walk and a missing blue door | Recommend places to a visitor → A good neighbourhood for visitors |
+| Review 9 · 13 slides | A–B, then C–E | — | — | 42 book questions (50 marks), 60 additional questions, 100 homework questions |
+| 28 · 30 slides | Adverbs, A–F | Journeys to work and a meeting | A bakery routine and a calmer school morning | Describe habits and explain preferences → How I do things every day |
+
+In Unit 25, partners share travel costs and return times before choosing a trip. Unit 26 adds a third option and a limit on group size. In Unit 27, the visitor draws the route before the partners compare their maps. In Unit 28, partners agree on a practice routine and a way to check improvement. The six answers in Unit 28 C are personal. Use the examples to discuss adverb position.
+
 ## Paragraph topics
 
-Every writing task is one short paragraph about the topic of the Unit. The numbers are word limits. Units 25–42 will follow the same rule (see the writing column in the full Unit map).
+Every writing task is one short paragraph about the topic of the Unit. The numbers are word limits. Units 29–42 will follow the same rule (see the writing column in the full Unit map).
 
 | Unit | In the lesson | Homework | Type of paragraph |
 | --- | --- | --- | --- |
@@ -221,6 +233,10 @@ Every writing task is one short paragraph about the topic of the Unit. The numbe
 | 22 | A meal I like to make for friends (70–90) | A picnic I would plan for my class (80–100) | Recipe and planning |
 | 23 | A party with enough for everyone (70–90) | What I eat and drink in a normal week (80–100) | Plan, then habits |
 | 24 | My favourite clothes (70–90) | The clothes I wear to school (80–100) | Description, then opinion |
+| 25 | Which of two places is better for a day out (70–90) | Two ways to spend a free evening (80–100) | Comparison and choice |
+| 26 | The best place in my town (70–90) | The most useful place at my school (80–100) | Recommendation |
+| 27 | A good neighbourhood for visitors (70–90) | A walk from my school to a nearby place (80–100) | Description and directions |
+| 28 | How I do things every day (70–90) | How I practise a skill after school (80–100) | Habits and progress |
 
 ## Homework
 
@@ -228,7 +244,7 @@ Six parts per Unit: four auto-checked parts (vocabulary, grammar or word formati
 
 ## Full Unit map
 
-The interactive Programme page contains the complete mapping of book focus, language preparation and four-skill outcomes. The table below gives the Unit context and main speaking product. Units 1–24, Reviews 1–8 and Progress Test 1 are built. Listening topics for Units 25–42 are planning notes.
+The interactive Programme page contains the complete mapping of book focus, language preparation and four-skill outcomes. The table below gives the Unit context and main speaking product. Units 1–28, Reviews 1–9 and Progress Test 1 are built. Listening topics for Units 29–42 are planning notes.
 
 | Unit | Source focus | Context | Reading | Listening topic | Speaking outcome | Writing outcome |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -256,10 +272,10 @@ The interactive Programme page contains the complete mapping of book focus, lang
 | 22 | Countable and uncountable nouns 1 | Food for a small gathering | A shopping list, a sandwich recipe and extra soup | ELLLO Sound Grammar A2-23 and A2-22 · Groceries and leftovers | Plan what to buy | A short paragraph: a meal I like to make for friends |
 | 23 | Countable and uncountable nouns 2 | Enough for everyone | Catering options | Quantities and needs | Compare needs and agree on supplies | A short paragraph: a party with enough for everyone |
 | 24 | Fashion | Clothes for the occasion | A clothing description | Clothes and preferences | Choose an outfit and explain it | A short paragraph: my favourite clothes |
-| 25 | Comparatives | Which option suits us? | Two place or product descriptions | Comparing everyday options | Compare two choices and agree | A short paragraph: which of two places is better for a day out |
-| 26 | Superlatives | The best choice | Three short reviews | Favourite places and reasons | Choose the best option from three | A short paragraph: the best place in my town |
-| 27 | Places | A neighbourhood guide | A neighbourhood guide | Places and local facilities | Recommend places to a visitor | A short paragraph: a good neighbourhood for visitors |
-| 28 | Adverbs | How we do things | A description of someone’s habits | How people do everyday activities | Describe habits and explain preferences | A short paragraph: how I do things every day |
+| 25 | Comparatives | Which option suits us? | A Saturday outing and a backpack for a camera | ELLLO Sound Grammar A2-09 · A new phone and an online class | Compare two choices and agree | A short paragraph: which of two places is better for a day out |
+| 26 | Superlatives | The best choice | Three birthday venues and a study spot survey | ELLLO Sound Grammar A2-10 · Airport transport and a coastal trip | Choose the best option from three | A short paragraph: the best place in my town |
+| 27 | Places | A neighbourhood guide | A riverside walk and a missing blue door | ELLLO Sound Grammar A1-16 · A hotel and a gym near landmarks | Recommend places to a visitor | A short paragraph: a good neighbourhood for visitors |
+| 28 | Adverbs | How we do things | A bakery routine and a calmer school morning | ELLLO Sound Grammar A1-20 and A2-16 · Journeys to work and a meeting | Describe habits and explain preferences | A short paragraph: how I do things every day |
 | 29 | Prepositions of place, movement and time | Getting there on time | A map description and event notice | Directions and meeting times | Give directions and confirm a meeting | A short paragraph: my way to school |
 | 30 | Travel | A journey together | A travel information page | Travel arrangements or problems | Handle a travel situation | A short paragraph: a journey I remember |
 | 31 | First conditional | If things change | A plan with alternatives | Plans and likely problems | Make a practical backup plan | A short paragraph: what I will do if my plan changes |

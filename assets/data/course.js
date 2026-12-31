@@ -29,6 +29,10 @@ window.COURSE = {
   22,
   23,
   24,
+  25,
+  26,
+  27,
+  28,
   101,
   102,
   103,
@@ -37,6 +41,7 @@ window.COURSE = {
   106,
   107,
   108,
+  109,
   201
  ],
  "principles": [
@@ -65,7 +70,7 @@ window.COURSE = {
    "Writing is always one short paragraph about the topic of the Unit: a topic sentence, details and a closing sentence. Use a model, a plan and a checklist."
   ]
  ],
- "note": "Units 1–24, Reviews 1–8 and Progress Test 1 are complete. Each Unit includes a lesson, slides and six homework parts. Each Review includes book exercises, extra practice and 100 homework questions. Units 25–42 are planned.",
+ "note": "Units 1–28, Reviews 1–9 and Progress Test 1 are complete. Each Unit includes a lesson, slides and six homework parts. Each Review includes book exercises, extra practice and 100 homework questions. Units 29–42 are planned.",
  "units": [
   [
    1,
@@ -361,8 +366,8 @@ window.COURSE = {
    "Comparatives",
    "Which option suits us?",
    "Comparison adjectives and than",
-   "Two place or product descriptions",
-   "Comparing everyday options",
+   "A Saturday outing and a backpack for a camera",
+   "ELLLO Sound Grammar A2-09 · A new phone and an online class",
    "Compare two choices and agree",
    "A short paragraph: which of two places is better for a day out",
    106
@@ -373,8 +378,8 @@ window.COURSE = {
    "Superlatives",
    "The best choice",
    "Superlative forms and choice criteria",
-   "Three short reviews",
-   "Favourite places and reasons",
+   "Three birthday venues and a study spot survey",
+   "ELLLO Sound Grammar A2-10 · Airport transport and a coastal trip",
    "Choose the best option from three",
    "A short paragraph: the best place in my town",
    109
@@ -385,8 +390,8 @@ window.COURSE = {
    "Places",
    "A neighbourhood guide",
    "The Unit’s place words and lexical categories",
-   "A neighbourhood guide",
-   "Places and local facilities",
+   "A riverside walk and a missing blue door",
+   "ELLLO Sound Grammar A1-16 · A hotel and a gym near landmarks",
    "Recommend places to a visitor",
    "A short paragraph: a good neighbourhood for visitors",
    112
@@ -397,8 +402,8 @@ window.COURSE = {
    "Adverbs",
    "How we do things",
    "Manner, degree and frequency from the Unit",
-   "A description of someone’s habits",
-   "How people do everyday activities",
+   "A bakery routine and a calmer school morning",
+   "ELLLO Sound Grammar A1-20 and A2-16 · Journeys to work and a meeting",
    "Describe habits and explain preferences",
    "A short paragraph: how I do things every day",
    118
@@ -581,7 +586,7 @@ window.COURSE = {
   "Book Review 6 (pp. 76–77) · 42 questions, 50 marks · extra vocabulary and grammar challenges · 100 homework questions.",
   "Book Review 7 (pp. 88–89) · 50 questions, 50 marks · extra vocabulary and grammar challenges · 100 homework questions.",
   "Book Review 8 (pp. 104–105) · 50 questions, 50 marks · extra vocabulary and grammar challenges · 100 homework questions.",
-  "Compare places and give a recommendation.",
+  "Book Review 9 (pp. 116–117) · 42 questions, 50 marks · extra grammar and vocabulary challenges · 100 homework questions.",
   "Plan a journey and explain the route.",
   "Discuss health choices and possible outcomes.",
   "Compare technology habits and confirm shared preferences.",

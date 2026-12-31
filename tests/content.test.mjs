@@ -34,7 +34,7 @@ function checkItem(it, where) {
 test('the programme keeps the 42 Units, 14 Reviews, 2 Progress Tests and lists the built Units', () => {
   assert.equal(C.units.length, 42); assert.equal(C.reviews.length, 14); assert.deepEqual(Array.from(C.tests, t => t[0]), ['Units 1–21', 'Units 22–42']);
   C.units.forEach((u, i) => { assert.equal(u[0], i + 1); assert.equal(u.length, 10); });
-  assert.deepEqual([...C.built], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 101, 102, 103, 104, 105, 106, 107, 108, 201]);
+  assert.deepEqual([...C.built], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 101, 102, 103, 104, 105, 106, 107, 108, 109, 201]);
   assert.match(C.units[0][2], /Present simple/); assert.match(C.units[1][2], /Present continuous/); assert.match(C.units[2][2], /Family and friends/);
 });
 
@@ -122,7 +122,7 @@ for (const n of C.built.filter(n => n > 100 && n < 200)) {
       assert.ok(cs.slice(firstExtra).length >= 2, st + ': extra challenge exercises');
     });
     const bookItems = U.cards.filter(c => c.book).reduce((s, c) => s + c.items.length, 0);
-    assert.equal(bookItems, { 103: 44, 105: 42, 106: 42 }[n] ?? 50, 'keep the printed question count');
+    assert.equal(bookItems, { 103: 44, 105: 42, 106: 42, 109: 42 }[n] ?? 50, 'keep the printed question count');
     const bookMarks = U.cards.filter(c => c.book).flatMap(c => c.items).reduce((sum, item) => sum + (item.points ?? 1), 0);
     assert.equal(bookMarks, 50, 'each review is marked out of 50');
     let numbered = 1;
@@ -185,7 +185,7 @@ test('every writing task is one short paragraph about the topic of the Unit', ()
     assert.match(U.goals.at(-1), /paragraph/); assert.match(U.cards.find(c => c.type === 'wrap').cando.at(-1), /paragraph/);
     assert.equal(C.units[n - 1][8], `A short paragraph: ${low}`);
   }
-  assert.equal(topics.size, 48);
+  assert.equal(topics.size, 56);
   C.units.forEach(u => assert.match(u[8], /^A short paragraph: \S/, 'Unit ' + u[0]));
   assert.equal(new Set(C.units.map(u => u[8])).size, 42);
 });
@@ -194,7 +194,7 @@ test('the text of a numbered task step stays in one piece', () => {
   const ui = { window: {}, location: { search: '?u=20' }, URLSearchParams, document: { addEventListener() {} } };
   vm.createContext(ui);
   for (const name of ['core', 'cards']) vm.runInContext(read(`assets/js/${name}.js`), ui);
-  for (const n of [17, 18, 19, 20, 21, 22, 23, 24]) for (const c of ctx.window.A2_UNITS[n].cards.filter(c => c.type === 'speak' && c.steps)) {
+  for (const n of [17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28]) for (const c of ctx.window.A2_UNITS[n].cards.filter(c => c.type === 'speak' && c.steps)) {
     const list = ui.window.A2.renderCard(c, ctx.window.A2_UNITS[n], 'slides').match(/<ol class="steps">(.*?)<\/ol>/s)[1];
     assert.equal(list.match(/<li><span>.*?<\/span><\/li>/gs).join(''), list, `${n} ${c.id}`);
     assert.equal(list.match(/<li>/g).length, c.steps.length, `${n} ${c.id}`);
@@ -275,7 +275,7 @@ test('Review 3 book score counts current answers, doubles C and excludes extra p
   assert.deepEqual(score(), { earned: 47, total: 50, answered: 43, count: 44 });
 });
 
-test('Units 10–24 follow the printed exercises, with separate listening for class and homework', () => {
+test('Units 10–28 follow the printed exercises, with separate listening for class and homework', () => {
   const expected = [
     [10, 43, 'ABC', 'DEF'],
     [11, 46, 'ABC', 'DEF'],
@@ -291,7 +291,11 @@ test('Units 10–24 follow the printed exercises, with separate listening for cl
     [21, 85, 'ABC', 'DEFG', 'HIJ'],
     [22, 95, 'ABC', 'DEF'],
     [23, 98, 'ABC', 'DEF'],
-    [24, 101, 'ABC', 'DEF', 'GHI']
+    [24, 101, 'ABC', 'DEF', 'GHI'],
+    [25, 107, 'ABC', 'DEF'],
+    [26, 110, 'ABC', 'DEF'],
+    [27, 113, 'ABC', 'DEF', 'GHI'],
+    [28, 119, 'ABC', 'DEF']
   ];
   const recordings = new Set();
   for (const [n, start, ...pages] of expected) {
@@ -319,7 +323,7 @@ test('Units 10–24 follow the printed exercises, with separate listening for cl
       }
     }
   }
-  assert.equal(recordings.size, 60);
+  assert.equal(recordings.size, 76);
 });
 
 test('Review 4 follows pp. 52–53 with a separate 50-mark book total', () => {
@@ -364,7 +368,8 @@ for (const [n, pages, rows, double] of [
   [105, 'pp. 64–65', [['A', 64, 1, 6], ['B', 64, 7, 9], ['C', 64, 16, 10], ['D', 65, 26, 9], ['E', 65, 35, 8]], 'E'],
   [106, 'pp. 76–77', [['A', 76, 1, 6], ['B', 76, 7, 8], ['C', 76, 15, 6], ['D', 77, 21, 8], ['E', 77, 29, 8], ['F', 77, 37, 6]], 'D'],
   [107, 'pp. 88–89', [['A', 88, 1, 6], ['B', 88, 7, 8], ['C', 88, 15, 10], ['D', 89, 25, 8], ['E', 89, 33, 8], ['F', 89, 41, 10]], null],
-  [108, 'pp. 104–105', [['A', 104, 1, 9], ['B', 104, 10, 9], ['C', 104, 19, 10], ['D', 105, 29, 8], ['E', 105, 37, 8], ['F', 105, 45, 6]], null]
+  [108, 'pp. 104–105', [['A', 104, 1, 9], ['B', 104, 10, 9], ['C', 104, 19, 10], ['D', 105, 29, 8], ['E', 105, 37, 8], ['F', 105, 45, 6]], null],
+  [109, 'pp. 116–117', [['A', 116, 1, 8], ['B', 116, 9, 8], ['C', 117, 17, 10], ['D', 117, 27, 9], ['E', 117, 36, 7]], 'B']
 ]) {
   const count = rows.reduce((sum, row) => sum + row[3], 0);
   test(`Review ${n - 100} follows ${pages}: ${count} questions, 50 marks${double ? `, exercise ${double} counts double` : ', one mark each'}`, () => {
