@@ -48,6 +48,11 @@ Giảng viên: **Mr. Hà Chí Thanh**
 | [27 · A neighbourhood guide](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=27) | Vocabulary | Places · A–I · tr. 113–115 | 42 | 123 | ELLLO A1-16 |
 | **[Review 9](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=109)** · Units 25–27 | Review | A–E · tr. 116–117 · 42 câu, 50 điểm sách, 3 bài Extra mỗi phần | 13 | 102 + 100 homework | – |
 | [28 · How we do things](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=28) | Grammar | Adverbs · A–F · tr. 119–120 | 30 | 103 | ELLLO A1-20, A2-16 |
+| [29 · Getting there on time](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=29) | Grammar | Prepositions of place, movement and time · A–F · tr. 122–123 | 30 | 114 | ELLLO B1-24 |
+| [30 · A journey together](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=30) | Vocabulary | Travel · A–I · tr. 125–127 | 43 | 136 | ELLLO A2-05, B1-12 |
+| **[Review 10](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=110)** · Units 28–30 | Review | A–F · tr. 128–129 · 42 câu, 50 điểm sách, 3 bài Extra mỗi phần | 14 | 102 + 100 homework | – |
+| [31 · If things change](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=31) | Grammar | First conditional · A–F · tr. 131–132 | 30 | 110 | ELLLO B1-10 |
+| [32 · A different life](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=32) | Grammar | Second conditional · A–F · tr. 134–135 | 30 | 110 | ELLLO B1-15 |
 
 [Review 3](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=103) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=103) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=103). Mục **Finish** tính điểm từ câu trả lời hiện tại của học viên. Mỗi câu đúng ở bài C được 2 điểm, các câu khác được 1 điểm. Tổng điểm sách là 50, tách riêng 65 câu Extra.
 
@@ -61,6 +66,8 @@ Giảng viên: **Mr. Hà Chí Thanh**
 
 [Review 8](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=108) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=108) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=108). Phần Grammar (A, D) đứng trước Vocabulary (B, C, E, F). Số câu giữ đúng như sách. Mỗi câu đúng được 1 điểm. Tổng điểm sách là 50, tính riêng với 60 câu luyện thêm.
 
+
+[Review 10](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=110) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=110) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=110). Phần Vocabulary gồm A và E. Phần Grammar gồm B, C, D và F. Câu 21–28 ở phần D được 2 điểm mỗi câu. Các câu còn lại được 1 điểm mỗi câu. Trang Finish tính riêng 50 điểm sách và không cộng 60 câu luyện thêm.
 [Review 9](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=109) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=109) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=109). Câu 1–16 ôn ngữ pháp, câu 17–42 ôn từ vựng. Mỗi câu ở phần B (9–16) được 2 điểm, các câu còn lại được 1 điểm. Điểm sách tính riêng với 60 câu luyện thêm.
 
 **Progress Test 1** có hai bản, dùng cùng 60 câu của sách:
@@ -70,7 +77,7 @@ Giảng viên: **Mr. Hà Chí Thanh**
 
 Nên mở bản chấm điểm trước và để công tắc Bài học, Slide tắt cho đến khi cả lớp làm xong. Câu trả lời được lưu trên thiết bị của học viên, nên muốn làm lại từ đầu thì mở bài bằng trình duyệt khác hoặc cửa sổ ẩn danh rồi nhập lại tên (bảng kết quả sẽ có thêm một dòng cùng tên). Nút **↺ Clear this test on this device** chỉ hiện trên thiết bị giáo viên, để thầy làm thử rồi xoá. Sách không in thang điểm và file PDF không có đáp án: điểm 1/câu và đáp án là của khoá học này.
 
-Mỗi Unit có: **bài học** (`lesson.html?u=1`), **slide trình chiếu 16:9** (`slides.html?u=1`) dùng cùng dữ liệu, và **homework 6 phần** (`homework.html?u=1`). Units 29–42 có sẵn khung chương trình (xem `PROGRAMME.md`).
+Mỗi Unit có: **bài học** (`lesson.html?u=1`), **slide trình chiếu 16:9** (`slides.html?u=1`) dùng cùng dữ liệu, và **homework 6 phần** (`homework.html?u=1`). Units 33–42 có sẵn khung chương trình (xem `PROGRAMME.md`).
 
 ## Cách phân bổ trong mỗi Unit
 

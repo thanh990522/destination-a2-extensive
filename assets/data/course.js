@@ -33,6 +33,10 @@ window.COURSE = {
   26,
   27,
   28,
+  29,
+  30,
+  31,
+  32,
   101,
   102,
   103,
@@ -42,6 +46,7 @@ window.COURSE = {
   107,
   108,
   109,
+  110,
   201
  ],
  "principles": [
@@ -70,7 +75,7 @@ window.COURSE = {
    "Writing is always one short paragraph about the topic of the Unit: a topic sentence, details and a closing sentence. Use a model, a plan and a checklist."
   ]
  ],
- "note": "Units 1–28, Reviews 1–9 and Progress Test 1 are complete. Each Unit includes a lesson, slides and six homework parts. Each Review includes book exercises, extra practice and 100 homework questions. Units 29–42 are planned.",
+ "note": "Units 1–32, Reviews 1–10 and Progress Test 1 are complete. Each Unit includes a lesson, slides and six homework parts. Each Review includes book exercises, extra practice and 100 homework questions. Units 33–42 are planned.",
  "units": [
   [
    1,
@@ -414,8 +419,8 @@ window.COURSE = {
    "Prepositions of place, movement and time",
    "Getting there on time",
    "Position, routes and time phrases",
-   "A map description and event notice",
-   "Directions and meeting times",
+   "A route to the art room and an outdoor film night",
+   "ELLLO Sound Grammar B1-24 · Finding the library and an urgent meeting",
    "Give directions and confirm a meeting",
    "A short paragraph: my way to school",
    121
@@ -426,8 +431,8 @@ window.COURSE = {
    "Travel",
    "A journey together",
    "The Unit’s travel words and lexical categories",
-   "A travel information page",
-   "Travel arrangements or problems",
+   "An island ticket and two similar suitcases",
+   "ELLLO Sound Grammar A2-05 and B1-12 · Holiday plans and a rainy day at the beach",
    "Handle a travel situation",
    "A short paragraph: a journey I remember",
    124
@@ -438,8 +443,8 @@ window.COURSE = {
    "First conditional",
    "If things change",
    "Possible situations and their results",
-   "A plan with alternatives",
-   "Plans and likely problems",
+   "A picnic and plans for the last bus",
+   "ELLLO Sound Grammar B1-10 · A football game and a party",
    "Make a practical backup plan",
    "A short paragraph: what I will do if my plan changes",
    130
@@ -450,8 +455,8 @@ window.COURSE = {
    "Second conditional",
    "A different life",
    "Imagined situations and preferences",
-   "A short hypothetical interview",
-   "Imagined choices",
+   "An island interview and two ideas for an empty shop",
+   "ELLLO Sound Grammar B1-15 · Studying again and winning the lottery",
    "Discuss what you would do and why",
    "A short paragraph: my life in a different place",
    133
@@ -587,7 +592,7 @@ window.COURSE = {
   "Book Review 7 (pp. 88–89) · 50 questions, 50 marks · extra vocabulary and grammar challenges · 100 homework questions.",
   "Book Review 8 (pp. 104–105) · 50 questions, 50 marks · extra vocabulary and grammar challenges · 100 homework questions.",
   "Book Review 9 (pp. 116–117) · 42 questions, 50 marks · extra grammar and vocabulary challenges · 100 homework questions.",
-  "Plan a journey and explain the route.",
+  "Book Review 10 (pp. 128–129) · 42 questions, 50 marks · extra grammar and vocabulary challenges · 100 homework questions.",
   "Discuss health choices and possible outcomes.",
   "Compare technology habits and confirm shared preferences.",
   "Describe a past nature experience with clear sequencing.",

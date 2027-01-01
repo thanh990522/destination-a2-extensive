@@ -211,6 +211,38 @@ window.A2_SETTINGS = {
    "note": "",
    "passMark": ""
   },
+  "29": {
+   "lesson": false,
+   "slides": false,
+   "homework": false,
+   "due": "",
+   "note": "",
+   "passMark": ""
+  },
+  "30": {
+   "lesson": false,
+   "slides": false,
+   "homework": false,
+   "due": "",
+   "note": "",
+   "passMark": ""
+  },
+  "31": {
+   "lesson": false,
+   "slides": false,
+   "homework": false,
+   "due": "",
+   "note": "",
+   "passMark": ""
+  },
+  "32": {
+   "lesson": false,
+   "slides": false,
+   "homework": false,
+   "due": "",
+   "note": "",
+   "passMark": ""
+  },
   "101": {
    "lesson": false,
    "slides": false,
@@ -268,6 +300,14 @@ window.A2_SETTINGS = {
    "passMark": ""
   },
   "109": {
+   "lesson": false,
+   "slides": false,
+   "homework": false,
+   "due": "",
+   "note": "",
+   "passMark": ""
+  },
+  "110": {
    "lesson": false,
    "slides": false,
    "homework": false,
