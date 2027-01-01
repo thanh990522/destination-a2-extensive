@@ -6,14 +6,14 @@ Teacher: **Mr. Hà Chí Thanh**
 
 One book Unit = one integrated learning Unit. The book’s number, order and language scope stay the same. Every Unit adds a familiar situation and all four skills, with speaking throughout. Pacing is flexible: the programme is organised by Unit, not by session.
 
-### Vocabulary Units (model: Units 3, 6, 9, 12, 15, 18, 21, 24, 27 and 30)
+### Vocabulary Units (model: Units 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33 and 36)
 Follow the categories that the book Unit actually uses (Unit 3: nouns, verbs and phrasal verbs, phrases, adjectives and adverbs, word formation). Each category is taught with **flip cards** (3–8 items per slide, Vietnamese meaning and example on the back), and is followed at once by **the book’s own exercises for that category, quoted exactly** (Unit 3: A–B after nouns, C–D after verbs, E after phrases, F–G after adjectives and adverbs, H–I after the word-family tables). Then the skills, each with its own pre-stage words.
 
-### Grammar Units (model: Units 1, 2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19, 20, 22, 23, 25, 26, 28, 29, 31 and 32)
+### Grammar Units (model: Units 1, 2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19, 20, 22, 23, 25, 26, 28, 29, 31, 32, 34 and 35)
 Teach the whole grammar of the Unit first from the book’s theory page (sentence formulas in highlighted frames, uses, helpful hints, watch-out notes, a Vietnamese box), then do the **book’s own grammar exercises, quoted exactly** (Unit 1: A–F, pp. 7–8; Unit 2: A–F, pp. 10–11), then move to the skills. New words are taught in the **pre-stage of each skill** (pre → while → post), not in a separate vocabulary block. One card = one slide.
 
 ### Reviews (model: Review 1)
-Book review exercises only, quoted exactly and numbered as in the book (Review 1: A–F, questions 1–50, pp. 16–17). The vocabulary exercises come first and are followed by **three extra challenge exercises for vocabulary** (word families in a text, tricky-word multiple choice, key-word sentence transformation); then the grammar exercises, followed by **three extra challenge exercises for grammar** (simple or continuous text, error correction, question formation). No skills block. Homework has two auto-checked parts only: **50 vocabulary questions** and **50 grammar questions**, grouped in labelled sections. Reviews keep the book’s order: Review 2 starts with grammar (A–B) and then vocabulary (C–F), so its grammar extra comes first. Review 3 (pp. 40–41) starts with vocabulary (A–C) followed by grammar (D–F). Its 44 questions carry 50 marks because questions 13–18 earn two marks each. The Finish card totals the book answers separately from the six extra exercises. Review 4 (pp. 52–53) starts with grammar (A–B) followed by vocabulary (C–F), with three extra challenges per section. Each of its 50 book answers earns one mark. Reviews 5 (pp. 64–65) and 6 (pp. 76–77) place all vocabulary exercises first, then all grammar exercises. The book prints some vocabulary exercises after the grammar (E in Review 5, E–F in Review 6); they keep their question numbers. Each Review has 42 questions and 50 marks: questions 35–42 in Review 5 and 21–28 in Review 6 earn two marks each. Review 7 (pp. 88–89) keeps the book’s order: vocabulary (A–C), then grammar (D–F). Each of its 50 answers earns one mark. Review 9 (pp. 116–117) starts with grammar (A–B), then vocabulary (C–E). Questions 9–16 count double, giving 50 marks for 42 questions. Review 10 (pp. 128–129) groups vocabulary (A, E) and grammar (B, C, D, F) by skill while keeping the printed numbers. Questions 21–28 earn two marks each. Reviews use the numbers 101–114 inside the site (Review 1 = 101).
+Book review exercises only, quoted exactly and numbered as in the book (Review 1: A–F, questions 1–50, pp. 16–17). The vocabulary exercises come first and are followed by **three extra challenge exercises for vocabulary** (word families in a text, tricky-word multiple choice, key-word sentence transformation); then the grammar exercises, followed by **three extra challenge exercises for grammar** (simple or continuous text, error correction, question formation). No skills block. Homework has two auto-checked parts only: **50 vocabulary questions** and **50 grammar questions**, grouped in labelled sections. Reviews keep the book’s order: Review 2 starts with grammar (A–B) and then vocabulary (C–F), so its grammar extra comes first. Review 3 (pp. 40–41) starts with vocabulary (A–C) followed by grammar (D–F). Its 44 questions carry 50 marks because questions 13–18 earn two marks each. The Finish card totals the book answers separately from the six extra exercises. Review 4 (pp. 52–53) starts with grammar (A–B) followed by vocabulary (C–F), with three extra challenges per section. Each of its 50 book answers earns one mark. Reviews 5 (pp. 64–65) and 6 (pp. 76–77) place all vocabulary exercises first, then all grammar exercises. The book prints some vocabulary exercises after the grammar (E in Review 5, E–F in Review 6); they keep their question numbers. Each Review has 42 questions and 50 marks: questions 35–42 in Review 5 and 21–28 in Review 6 earn two marks each. Review 7 (pp. 88–89) keeps the book’s order: vocabulary (A–C), then grammar (D–F). Each of its 50 answers earns one mark. Review 9 (pp. 116–117) starts with grammar (A–B), then vocabulary (C–E). Questions 9–16 count double, giving 50 marks for 42 questions. Review 10 (pp. 128–129) groups vocabulary (A, E) and grammar (B, C, D, F) by skill while keeping the printed numbers. Questions 21–28 earn two marks each. Reviews 11 (pp. 140–141) and 12 (pp. 152–153) each award one mark per book answer. In Review 12, F retains numbers 45–50 in the vocabulary section. Reviews use the numbers 101–114 inside the site (Review 1 = 101).
 
 ### Skills
 - **Listening**: a real recording on the closest topic (checked script and audio). Key words are taught first on flip cards; then one detail task and a speaking follow-up with suggested structures. Task types vary across a Unit (note completion, True/False, multiple choice, “Who…?”). The card shows only one small play button in the top corner. The questions fill the space below it in two columns (one column on a phone).
@@ -215,9 +215,22 @@ In Unit 25, partners share travel costs and return times before choosing a trip.
 
 In Unit 29, partners draw and check the route to a meeting point. In Unit 30, the passenger and ticket clerk find a train that meets both an arrival deadline and a budget. In Unit 31, the team captain and hall manager plan for rain and changes in team size. In Unit 32, partners compare two homes, decide where they would live and express one wish.
 
+**Units 33–36 and Reviews 11–12**
+
+| Unit | Book | Listening | Reading | Speaking → writing |
+| --- | --- | --- | --- | --- |
+| 33 · 43 slides | Health and fitness, A–I | Exercise routines and a visit to the doctor | A lunchtime walking club and a change of evening habits | Describe a problem and agree on advice → A healthy routine |
+| Review 11 · 14 slides | A–C, then D–F | — | — | 50 book questions (50 marks), 60 additional questions, 100 homework questions |
+| 34 · 31 slides | so and such, either and neither, A–G | A restaurant and pets in common | Two arts centre tickets and a surprise club choice | Find shared tastes and choose an activity → What my friend and I have in common |
+| 35 · 30 slides | Question tags, A–F | Finding keys and checking party details | A rehearsal room change and a radio interview | Confirm details politely → A classmate I know well |
+| 36 · 42 slides | Technology, A–I | Comparing computers and using a laminator | A talking photo album and a blank projector screen | Explain a problem and offer help → A useful app or device |
+| Review 12 · 14 slides | A–C and F, then D–E | — | — | 50 book questions (50 marks), 60 additional questions, 100 homework questions |
+
+In Unit 33, a club organiser and a new member find an activity that fits a short break. Unit 34 adds prices and starting times to a choice of arts activities. In Unit 35, partners check conflicting rehearsal notes using question tags. Unit 36 asks one learner to solve a sound problem by talking to a partner who cannot see the device.
+
 ## Paragraph topics
 
-Every writing task is one short paragraph about the topic of the Unit. The numbers are word limits. Units 33–42 will follow the same rule (see the writing column in the full Unit map).
+Every writing task is one short paragraph about the topic of the Unit. The numbers are word limits. Units 37–42 will follow the same rule (see the writing column in the full Unit map).
 
 | Unit | In the lesson | Homework | Type of paragraph |
 | --- | --- | --- | --- |
@@ -253,6 +266,10 @@ Every writing task is one short paragraph about the topic of the Unit. The numbe
 | 30 | A journey I remember (70–90) | A travel problem and how I solved it (80–100) | Travel and problem solving |
 | 31 | What I will do if my plan changes (70–90) | How our class will organise an outdoor activity (80–100) | Backup plans |
 | 32 | My life in a different place (70–90) | One change I would make to my neighbourhood (80–100) | Imagined changes |
+| 33 | A healthy routine (70–90) | A small change to my daily habits (80–100) | Habits and routines |
+| 34 | What my friend and I have in common (70–90) | An activity two different people can enjoy (80–100) | Shared interests |
+| 35 | A classmate I know well (70–90) | A time I checked a detail with someone (80–100) | Checking facts |
+| 36 | A useful app or device (70–90) | How I solved a problem with a device (80–100) | Everyday problem solving |
 
 ## Homework
 
@@ -260,7 +277,7 @@ Six parts per Unit: four auto-checked parts (vocabulary, grammar or word formati
 
 ## Full Unit map
 
-The interactive Programme page contains the complete mapping of book focus, language preparation and four-skill outcomes. The table below gives the Unit context and main speaking product. Units 1–32, Reviews 1–10 and Progress Test 1 are built. Listening topics for Units 33–42 are planning notes.
+The interactive Programme page contains the complete mapping of book focus, language preparation and four-skill outcomes. The table below gives the Unit context and main speaking product. Units 1–36, Reviews 1–12 and Progress Test 1 are built. Listening topics for Units 37–42 are planning notes.
 
 | Unit | Source focus | Context | Reading | Listening topic | Speaking outcome | Writing outcome |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -296,10 +313,10 @@ The interactive Programme page contains the complete mapping of book focus, lang
 | 30 | Travel | A journey together | An island ticket and two similar suitcases | ELLLO Sound Grammar A2-05 and B1-12 · Holiday plans and a rainy day at the beach | Handle a travel situation | A short paragraph: a journey I remember |
 | 31 | First conditional | If things change | A picnic and plans for the last bus | ELLLO Sound Grammar B1-10 · A football game and a party | Make a practical backup plan | A short paragraph: what I will do if my plan changes |
 | 32 | Second conditional | A different life | An island interview and two ideas for an empty shop | ELLLO Sound Grammar B1-15 · Studying again and winning the lottery | Discuss what you would do and why | A short paragraph: my life in a different place |
-| 33 | Health and fitness | Feeling better | Simple health and fitness advice | Health habits or a consultation | Describe a problem and agree on advice | A short paragraph: a healthy routine |
-| 34 | so and such, either and neither | Shared tastes | Messages about likes and dislikes | Opinions and shared preferences | Find shared tastes and choose an activity | A short paragraph: what my friend and I have in common |
-| 35 | Question tags | Checking what we know | A short dialogue | Checking and confirming information | Confirm details politely | A short paragraph: a classmate I know well |
-| 36 | Technology | Helpful everyday technology | A simple device guide | Technology habits and problems | Explain a problem and offer help | A short paragraph: a useful app or device |
+| 33 | Health and fitness | Feeling better | A lunchtime walking club and a change of evening habits | ELLLO Sound Grammar A2-01 and B1-05 · Exercise routines and a visit to the doctor | Describe a problem and agree on advice | A short paragraph: a healthy routine |
+| 34 | so and such, either and neither | Shared tastes | Two arts centre tickets and a surprise club choice | ELLLO Sound Grammar A2-13 and A2-19 · A restaurant and pets in common | Find shared tastes and choose an activity | A short paragraph: what my friend and I have in common |
+| 35 | Question tags | Checking what we know | A rehearsal room change and a radio interview | ELLLO Sound Grammar B1-24 and A2-20 · Finding keys and checking party details | Confirm details politely | A short paragraph: a classmate I know well |
+| 36 | Technology | Helpful everyday technology | A talking photo album and a blank projector screen | ELLLO Sound Grammar B1-22 and B1-24 · Comparing computers and using a laminator | Explain a problem and offer help | A short paragraph: a useful app or device |
 | 37 | Relative pronouns and relative clauses | People, places and things | Descriptions for a guessing game | Descriptions and identifying details | Describe something for a partner to identify | A short paragraph: a person I admire |
 | 38 | Past perfect | Before that happened | A short story with a cause | Events in chronological order | Explain what had happened earlier | A short paragraph: a day that went wrong |
 | 39 | Nature | Time outdoors | A nature-visit guide | An outdoor place or experience | Plan a nature visit | A short paragraph: a day in nature |

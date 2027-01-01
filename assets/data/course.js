@@ -37,6 +37,10 @@ window.COURSE = {
   30,
   31,
   32,
+  33,
+  34,
+  35,
+  36,
   101,
   102,
   103,
@@ -47,6 +51,8 @@ window.COURSE = {
   108,
   109,
   110,
+  111,
+  112,
   201
  ],
  "principles": [
@@ -75,7 +81,7 @@ window.COURSE = {
    "Writing is always one short paragraph about the topic of the Unit: a topic sentence, details and a closing sentence. Use a model, a plan and a checklist."
   ]
  ],
- "note": "Units 1–32, Reviews 1–10 and Progress Test 1 are complete. Each Unit includes a lesson, slides and six homework parts. Each Review includes book exercises, extra practice and 100 homework questions. Units 33–42 are planned.",
+ "note": "Units 1–36, Reviews 1–12 and Progress Test 1 are complete. Each Unit includes a lesson, slides and six homework parts. Each Review includes book exercises, extra practice and 100 homework questions. Units 37–42 are planned.",
  "units": [
   [
    1,
@@ -467,8 +473,8 @@ window.COURSE = {
    "Health and fitness",
    "Feeling better",
    "The Unit’s health words and lexical categories",
-   "Simple health and fitness advice",
-   "Health habits or a consultation",
+   "A lunchtime walking club and a change of evening habits",
+   "ELLLO Sound Grammar A2-01 and B1-05 · Exercise routines and a visit to the doctor",
    "Describe a problem and agree on advice",
    "A short paragraph: a healthy routine",
    136
@@ -479,8 +485,8 @@ window.COURSE = {
    "so and such, either and neither",
    "Shared tastes",
    "Reactions, preferences and agreement",
-   "Messages about likes and dislikes",
-   "Opinions and shared preferences",
+   "Two arts centre tickets and a surprise club choice",
+   "ELLLO Sound Grammar A2-13 and A2-19 · A restaurant and pets in common",
    "Find shared tastes and choose an activity",
    "A short paragraph: what my friend and I have in common",
    142
@@ -491,8 +497,8 @@ window.COURSE = {
    "Question tags",
    "Checking what we know",
    "Tag forms and conversational intonation",
-   "A short dialogue",
-   "Checking and confirming information",
+   "A rehearsal room change and a radio interview",
+   "ELLLO Sound Grammar B1-24 and A2-20 · Finding keys and checking party details",
    "Confirm details politely",
    "A short paragraph: a classmate I know well",
    145
@@ -503,8 +509,8 @@ window.COURSE = {
    "Technology",
    "Helpful everyday technology",
    "The Unit’s technology words and lexical categories",
-   "A simple device guide",
-   "Technology habits and problems",
+   "A talking photo album and a blank projector screen",
+   "ELLLO Sound Grammar B1-22 and B1-24 · Comparing computers and using a laminator",
    "Explain a problem and offer help",
    "A short paragraph: a useful app or device",
    148
@@ -593,8 +599,8 @@ window.COURSE = {
   "Book Review 8 (pp. 104–105) · 50 questions, 50 marks · extra vocabulary and grammar challenges · 100 homework questions.",
   "Book Review 9 (pp. 116–117) · 42 questions, 50 marks · extra grammar and vocabulary challenges · 100 homework questions.",
   "Book Review 10 (pp. 128–129) · 42 questions, 50 marks · extra grammar and vocabulary challenges · 100 homework questions.",
-  "Discuss health choices and possible outcomes.",
-  "Compare technology habits and confirm shared preferences.",
+  "Book Review 11 (pp. 140–141) · 50 questions, 50 marks · extra grammar and vocabulary challenges · 100 homework questions.",
+  "Book Review 12 (pp. 152–153) · 50 questions, 50 marks · extra grammar and vocabulary challenges · 100 homework questions.",
   "Describe a past nature experience with clear sequencing.",
   "Discuss a global issue and report an agreed action."
  ],

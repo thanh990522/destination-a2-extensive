@@ -53,6 +53,12 @@ Giảng viên: **Mr. Hà Chí Thanh**
 | **[Review 10](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=110)** · Units 28–30 | Review | A–F · tr. 128–129 · 42 câu, 50 điểm sách, 3 bài Extra mỗi phần | 14 | 102 + 100 homework | – |
 | [31 · If things change](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=31) | Grammar | First conditional · A–F · tr. 131–132 | 30 | 110 | ELLLO B1-10 |
 | [32 · A different life](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=32) | Grammar | Second conditional · A–F · tr. 134–135 | 30 | 110 | ELLLO B1-15 |
+| [33 · Feeling better](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=33) | Vocabulary | Health and fitness · A–I · tr. 137–139 | 43 | 123 | ELLLO A2-01, B1-05 |
+| **[Review 11](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=111)** · Units 31–33 | Review | A–F · tr. 140–141 · 50 câu, 50 điểm sách, 3 bài Extra mỗi phần | 14 | 110 + 100 homework | – |
+| [34 · Shared tastes](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=34) | Grammar | so and such, either and neither · A–G · tr. 143–144 | 31 | 105 | ELLLO A2-13, A2-19 |
+| [35 · Checking what we know](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=35) | Grammar | Question tags · A–F · tr. 146–147 | 30 | 100 | ELLLO B1-24, A2-20 |
+| [36 · Helpful everyday technology](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=36) | Vocabulary | Technology · A–I · tr. 149–151 | 42 | 121 | ELLLO B1-22, B1-24 |
+| **[Review 12](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=112)** · Units 34–36 | Review | A–F · tr. 152–153 · 50 câu, 50 điểm sách, 3 bài Extra mỗi phần | 14 | 110 + 100 homework | – |
 
 [Review 3](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=103) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=103) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=103). Mục **Finish** tính điểm từ câu trả lời hiện tại của học viên. Mỗi câu đúng ở bài C được 2 điểm, các câu khác được 1 điểm. Tổng điểm sách là 50, tách riêng 65 câu Extra.
 
@@ -66,9 +72,13 @@ Giảng viên: **Mr. Hà Chí Thanh**
 
 [Review 8](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=108) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=108) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=108). Phần Grammar (A, D) đứng trước Vocabulary (B, C, E, F). Số câu giữ đúng như sách. Mỗi câu đúng được 1 điểm. Tổng điểm sách là 50, tính riêng với 60 câu luyện thêm.
 
+[Review 9](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=109) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=109) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=109). Câu 1–16 ôn ngữ pháp, câu 17–42 ôn từ vựng. Mỗi câu ở phần B (9–16) được 2 điểm, các câu còn lại được 1 điểm. Điểm sách tính riêng với 60 câu luyện thêm.
 
 [Review 10](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=110) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=110) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=110). Phần Vocabulary gồm A và E. Phần Grammar gồm B, C, D và F. Câu 21–28 ở phần D được 2 điểm mỗi câu. Các câu còn lại được 1 điểm mỗi câu. Trang Finish tính riêng 50 điểm sách và không cộng 60 câu luyện thêm.
-[Review 9](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=109) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=109) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=109). Câu 1–16 ôn ngữ pháp, câu 17–42 ôn từ vựng. Mỗi câu ở phần B (9–16) được 2 điểm, các câu còn lại được 1 điểm. Điểm sách tính riêng với 60 câu luyện thêm.
+
+[Review 11](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=111) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=111) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=111). Phần Vocabulary gồm A–C, phần Grammar gồm D–F. Mỗi câu trong sách được 1 điểm. Các đoạn về sức khỏe dùng để luyện tiếng Anh.
+
+[Review 12](https://thanh990522.github.io/destination-a2-extensive/lesson.html?u=112) · [Slide](https://thanh990522.github.io/destination-a2-extensive/slides.html?u=112) · [Homework](https://thanh990522.github.io/destination-a2-extensive/homework.html?u=112). Phần Vocabulary gồm A–C và F, phần Grammar gồm D–E. Câu 45–50 giữ số thứ tự trong sách. Mỗi bài Review có 50 điểm sách, 60 câu luyện thêm và 100 câu homework tính riêng.
 
 **Progress Test 1** có hai bản, dùng cùng 60 câu của sách:
 
@@ -77,7 +87,7 @@ Giảng viên: **Mr. Hà Chí Thanh**
 
 Nên mở bản chấm điểm trước và để công tắc Bài học, Slide tắt cho đến khi cả lớp làm xong. Câu trả lời được lưu trên thiết bị của học viên, nên muốn làm lại từ đầu thì mở bài bằng trình duyệt khác hoặc cửa sổ ẩn danh rồi nhập lại tên (bảng kết quả sẽ có thêm một dòng cùng tên). Nút **↺ Clear this test on this device** chỉ hiện trên thiết bị giáo viên, để thầy làm thử rồi xoá. Sách không in thang điểm và file PDF không có đáp án: điểm 1/câu và đáp án là của khoá học này.
 
-Mỗi Unit có: **bài học** (`lesson.html?u=1`), **slide trình chiếu 16:9** (`slides.html?u=1`) dùng cùng dữ liệu, và **homework 6 phần** (`homework.html?u=1`). Units 33–42 có sẵn khung chương trình (xem `PROGRAMME.md`).
+Mỗi Unit có: **bài học** (`lesson.html?u=1`), **slide trình chiếu 16:9** (`slides.html?u=1`) dùng cùng dữ liệu, và **homework 6 phần** (`homework.html?u=1`). Units 37–42 có sẵn khung chương trình (xem `PROGRAMME.md`).
 
 ## Cách phân bổ trong mỗi Unit
 
